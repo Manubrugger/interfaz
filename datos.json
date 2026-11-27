@@ -1,62 +1,142 @@
 {
- "fetchedAt": "2026-11-27T20:41:00Z",
- "source": "https://trends.google.com/trending?geo=MX&hours=24",
+ "fetchedAt": "2026-11-27T21:31:43Z",
+ "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "tecate comuna 2026",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-27T21:20:00Z",
+   "active": true,
+   "startedH": 0.2
+  },
+  {
+   "name": "promocion cinepolis",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-27T21:20:00Z",
+   "active": true,
+   "startedH": 0.2
+  },
+  {
+   "name": "kevin costner",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-27T21:20:00Z",
+   "active": true,
+   "startedH": 0.2
+  },
+  {
+   "name": "jaylen warren",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-27T21:10:00Z",
+   "active": true,
+   "startedH": 0.36
+  },
+  {
+   "name": "bolo fest 2026",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-27T21:10:00Z",
+   "active": true,
+   "startedH": 0.36
+  },
+  {
+   "name": "secuestro",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-11-27T21:00:00Z",
+   "active": true,
+   "startedH": 0.53
+  },
+  {
+   "name": "epicentro temblor hoy",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-11-27T21:00:00Z",
+   "active": true,
+   "startedH": 0.53
+  },
+  {
+   "name": "gran premio de catar",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-27T21:00:00Z",
+   "active": true,
+   "startedH": 0.53
+  },
+  {
+   "name": "clima para mañana",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-11-27T21:00:00Z",
+   "active": true,
+   "startedH": 0.53
+  },
+  {
+   "name": "danny welbeck",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-27T21:00:00Z",
+   "active": true,
+   "startedH": 0.53
+  },
   {
    "name": "pachuca - guadalajara",
    "vol": "1M+",
    "inc": 1000,
    "started": "2026-11-27T00:41:00Z",
-   "active": true,
-   "startedH": 20
+   "active": false,
+   "startedH": 20.85
   },
   {
    "name": "león - cruz azul",
    "vol": "500K+",
    "inc": 1000,
    "started": "2026-11-27T02:41:00Z",
-   "active": true,
-   "startedH": 18
+   "active": false,
+   "startedH": 18.85
   },
   {
    "name": "steelers - broncos",
    "vol": "20K+",
    "inc": 1000,
    "started": "2026-11-27T19:41:00Z",
-   "active": true,
-   "startedH": 1
+   "active": false,
+   "startedH": 1.85
   },
   {
    "name": "nottingham forest - chelsea",
    "vol": "20K+",
    "inc": 1000,
    "started": "2026-11-27T19:41:00Z",
-   "active": true,
-   "startedH": 1
+   "active": false,
+   "startedH": 1.85
   },
   {
    "name": "venezuela sub-17 - méxico sub-17",
    "vol": "50K+",
    "inc": 1000,
    "started": "2026-11-27T15:41:00Z",
-   "active": true,
-   "startedH": 5
+   "active": false,
+   "startedH": 5.85
   },
   {
    "name": "aguinaldo",
    "vol": "50K+",
    "inc": 1000,
    "started": "2026-11-27T06:41:00Z",
-   "active": true,
-   "startedH": 14
+   "active": false,
+   "startedH": 14.85
   },
   {
    "name": "entrenador",
    "vol": "20K+",
    "inc": 1000,
    "started": "2026-11-27T05:41:00Z",
-   "active": true,
-   "startedH": 15
+   "active": false,
+   "startedH": 15.85
   },
   {
    "name": "clima",
@@ -64,143 +144,63 @@
    "inc": 50,
    "started": "2026-11-27T12:41:00Z",
    "active": false,
-   "startedH": 8
+   "startedH": 8.85
   },
   {
    "name": "levante - racing de santander",
    "vol": "2K+",
    "inc": 1000,
    "started": "2026-11-27T19:41:00Z",
-   "active": true,
-   "startedH": 1
+   "active": false,
+   "startedH": 1.85
   },
   {
    "name": "gerardo fernández noroña",
    "vol": "10K+",
    "inc": 1000,
    "started": "2026-11-27T01:41:00Z",
-   "active": true,
-   "startedH": 19
+   "active": false,
+   "startedH": 19.85
   },
   {
    "name": "werder bremen - mönchengladbach",
    "vol": "2K+",
    "inc": 1000,
    "started": "2026-11-27T19:41:00Z",
-   "active": true,
-   "startedH": 1
+   "active": false,
+   "startedH": 1.85
   },
   {
    "name": "extradición",
    "vol": "5K+",
    "inc": 1000,
    "started": "2026-11-27T03:41:00Z",
-   "active": true,
-   "startedH": 17
+   "active": false,
+   "startedH": 17.85
   },
   {
    "name": "carlos salcedo",
    "vol": "5K+",
    "inc": 1000,
    "started": "2026-11-27T10:41:00Z",
-   "active": true,
-   "startedH": 10
+   "active": false,
+   "startedH": 10.85
   },
   {
    "name": "tasa de cambio",
    "vol": "2K+",
    "inc": 1000,
    "started": "2026-11-27T17:41:00Z",
-   "active": true,
-   "startedH": 3
+   "active": false,
+   "startedH": 3.85
   },
   {
    "name": "venezia - bolonia",
    "vol": "1K+",
    "inc": 1000,
    "started": "2026-11-27T19:41:00Z",
-   "active": true,
-   "startedH": 1
-  },
-  {
-   "name": "embajador",
-   "vol": "2K+",
-   "inc": 600,
-   "started": "2026-11-27T03:41:00Z",
-   "active": true,
-   "startedH": 17
-  },
-  {
-   "name": "francia - venezuela",
-   "vol": "1K+",
-   "inc": 1000,
-   "started": "2026-11-27T19:51:12Z",
-   "active": true,
-   "startedH": 0.83
-  },
-  {
-   "name": "agujero de la capa de ozono",
-   "vol": "2K+",
-   "inc": 900,
-   "started": "2026-11-27T09:41:00Z",
-   "active": true,
-   "startedH": 11
-  },
-  {
-   "name": "walmart usa",
-   "vol": "10K+",
-   "inc": 75,
-   "started": "2026-11-27T05:41:00Z",
-   "active": true,
-   "startedH": 15
-  },
-  {
-   "name": "ingvar jónsson",
-   "vol": "5K+",
-   "inc": 600,
-   "started": "2026-11-26T22:41:00Z",
-   "active": true,
-   "startedH": 22
-  },
-  {
-   "name": "stade brestois - paris fc",
-   "vol": "1K+",
-   "inc": 1000,
-   "started": "2026-11-27T19:41:00Z",
-   "active": true,
-   "startedH": 1
-  },
-  {
-   "name": "tiempo de mañana",
-   "vol": "1M+",
-   "inc": 75,
-   "started": "2026-11-27T03:41:00Z",
    "active": false,
-   "startedH": 17
-  },
-  {
-   "name": "burj khalifa",
-   "vol": "2K+",
-   "inc": 300,
-   "started": "2026-11-27T01:41:00Z",
-   "active": true,
-   "startedH": 19
-  },
-  {
-   "name": "clima morelia",
-   "vol": "2K+",
-   "inc": 200,
-   "started": "2026-11-27T11:41:00Z",
-   "active": true,
-   "startedH": 9
-  },
-  {
-   "name": "groningen vs",
-   "vol": "1K+",
-   "inc": 900,
-   "started": "2026-11-27T19:41:00Z",
-   "active": true,
-   "startedH": 1
+   "startedH": 1.85
   }
  ]
 }
