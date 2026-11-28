@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-11-28T03:21:10Z",
+ "fetchedAt": "2026-11-28T13:07:22Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "clima",
+   "vol": "200K+",
+   "inc": 0,
+   "started": "2026-11-28T12:40:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "al nassr",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-28T12:40:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "championship",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T12:40:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "real betis - rayo vallecano",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-11-28T12:30:00Z",
+   "active": true,
+   "startedH": 0.62
+  },
+  {
+   "name": "hacker",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T12:30:00Z",
+   "active": true,
+   "startedH": 0.62
+  },
+  {
+   "name": "álvaro fidalgo",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T12:20:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "mundial sub-17 2026",
+   "vol": "10K+",
+   "inc": 0,
+   "started": "2026-11-28T12:20:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "selección femenina de fútbol de los estados unidos",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-11-28T11:20:00Z",
+   "active": true,
+   "startedH": 1.79
+  },
+  {
+   "name": "patrimonio cultural",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T11:20:00Z",
+   "active": true,
+   "startedH": 1.79
+  },
+  {
+   "name": "empresario",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-28T11:10:00Z",
+   "active": true,
+   "startedH": 1.96
+  },
   {
    "name": "clippers - pelicans",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-28T03:00:00Z",
-   "active": true,
-   "startedH": 0.35
+   "active": false,
+   "startedH": 10.12
   },
   {
    "name": "jazz - nuggets",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-28T02:50:00Z",
-   "active": true,
-   "startedH": 0.52
+   "active": false,
+   "startedH": 10.29
   },
   {
    "name": "película",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-28T02:50:00Z",
-   "active": true,
-   "startedH": 0.52
+   "active": false,
+   "startedH": 10.29
   },
   {
    "name": "como vs juventus",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-28T02:50:00Z",
-   "active": true,
-   "startedH": 0.52
+   "active": false,
+   "startedH": 10.29
   },
   {
    "name": "tiempo de mañana",
    "vol": "1M+",
    "inc": 0,
    "started": "2026-11-28T02:40:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 10.46
   },
   {
    "name": "real salt lake - whitecaps",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-11-28T02:40:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 10.46
   },
   {
    "name": "luchador bronson reed",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-11-28T02:40:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 10.46
   },
   {
    "name": "usa vs el salvador",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-28T02:40:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 10.46
   },
   {
    "name": "lyon vs monaco",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-28T02:40:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 10.46
   },
   {
    "name": "feyenoord vs ajax",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-28T02:40:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 10.46
   },
   {
    "name": "tecate comuna 2026",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-11-27T21:20:00Z",
    "active": false,
-   "startedH": 6.02
+   "startedH": 15.79
   },
   {
    "name": "promocion cinepolis",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-11-27T21:20:00Z",
    "active": false,
-   "startedH": 6.02
+   "startedH": 15.79
   },
   {
    "name": "kevin costner",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-11-27T21:20:00Z",
    "active": false,
-   "startedH": 6.02
+   "startedH": 15.79
   },
   {
    "name": "jaylen warren",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-11-27T21:10:00Z",
    "active": false,
-   "startedH": 6.19
+   "startedH": 15.96
   },
   {
    "name": "bolo fest 2026",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-11-27T21:10:00Z",
    "active": false,
-   "startedH": 6.19
-  },
-  {
-   "name": "secuestro",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-11-27T21:00:00Z",
-   "active": false,
-   "startedH": 6.35
-  },
-  {
-   "name": "epicentro temblor hoy",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-11-27T21:00:00Z",
-   "active": false,
-   "startedH": 6.35
-  },
-  {
-   "name": "gran premio de catar",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-27T21:00:00Z",
-   "active": false,
-   "startedH": 6.35
-  },
-  {
-   "name": "clima para mañana",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-11-27T21:00:00Z",
-   "active": false,
-   "startedH": 6.35
-  },
-  {
-   "name": "danny welbeck",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-27T21:00:00Z",
-   "active": false,
-   "startedH": 6.35
-  },
-  {
-   "name": "steelers - broncos",
-   "vol": "20K+",
-   "inc": 1000,
-   "started": "2026-11-27T19:41:00Z",
-   "active": false,
-   "startedH": 7.67
-  },
-  {
-   "name": "nottingham forest - chelsea",
-   "vol": "20K+",
-   "inc": 1000,
-   "started": "2026-11-27T19:41:00Z",
-   "active": false,
-   "startedH": 7.67
-  },
-  {
-   "name": "venezuela sub-17 - méxico sub-17",
-   "vol": "50K+",
-   "inc": 1000,
-   "started": "2026-11-27T15:41:00Z",
-   "active": false,
-   "startedH": 11.67
-  },
-  {
-   "name": "aguinaldo",
-   "vol": "50K+",
-   "inc": 1000,
-   "started": "2026-11-27T06:41:00Z",
-   "active": false,
-   "startedH": 20.67
-  },
-  {
-   "name": "entrenador",
-   "vol": "20K+",
-   "inc": 1000,
-   "started": "2026-11-27T05:41:00Z",
-   "active": false,
-   "startedH": 21.67
+   "startedH": 15.96
   }
  ]
 }
