@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-11-28T13:07:22Z",
+ "fetchedAt": "2026-11-28T20:58:56Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "josé manuel lópez",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T20:50:00Z",
+   "active": true,
+   "startedH": 0.15
+  },
+  {
+   "name": "ramón sosa",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T20:50:00Z",
+   "active": true,
+   "startedH": 0.15
+  },
+  {
+   "name": "cablebús",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T20:40:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "nice",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T20:40:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "ezequiel piovi",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-28T20:30:00Z",
+   "active": true,
+   "startedH": 0.48
+  },
+  {
+   "name": "ciudad de méxico",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-11-28T20:30:00Z",
+   "active": true,
+   "startedH": 0.48
+  },
+  {
+   "name": "brahim díaz",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-28T20:30:00Z",
+   "active": true,
+   "startedH": 0.48
+  },
+  {
+   "name": "le havre - racing de estrasburgo",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-28T20:30:00Z",
+   "active": true,
+   "startedH": 0.48
+  },
+  {
+   "name": "thibaut courtois",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-28T20:30:00Z",
+   "active": true,
+   "startedH": 0.48
+  },
+  {
+   "name": "a que hora es survivor series 2026",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-28T20:30:00Z",
+   "active": true,
+   "startedH": 0.48
+  },
   {
    "name": "clima",
    "vol": "200K+",
    "inc": 0,
    "started": "2026-11-28T12:40:00Z",
-   "active": true,
-   "startedH": 0.46
+   "active": false,
+   "startedH": 8.32
   },
   {
    "name": "al nassr",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-28T12:40:00Z",
-   "active": true,
-   "startedH": 0.46
+   "active": false,
+   "startedH": 8.32
   },
   {
    "name": "championship",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-28T12:40:00Z",
-   "active": true,
-   "startedH": 0.46
+   "active": false,
+   "startedH": 8.32
   },
   {
    "name": "real betis - rayo vallecano",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-11-28T12:30:00Z",
-   "active": true,
-   "startedH": 0.62
+   "active": false,
+   "startedH": 8.48
   },
   {
    "name": "hacker",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-28T12:30:00Z",
-   "active": true,
-   "startedH": 0.62
+   "active": false,
+   "startedH": 8.48
   },
   {
    "name": "álvaro fidalgo",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-28T12:20:00Z",
-   "active": true,
-   "startedH": 0.79
+   "active": false,
+   "startedH": 8.65
   },
   {
    "name": "mundial sub-17 2026",
    "vol": "10K+",
    "inc": 0,
    "started": "2026-11-28T12:20:00Z",
-   "active": true,
-   "startedH": 0.79
+   "active": false,
+   "startedH": 8.65
   },
   {
    "name": "selección femenina de fútbol de los estados unidos",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-11-28T11:20:00Z",
-   "active": true,
-   "startedH": 1.79
+   "active": false,
+   "startedH": 9.65
   },
   {
    "name": "patrimonio cultural",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-28T11:20:00Z",
-   "active": true,
-   "startedH": 1.79
+   "active": false,
+   "startedH": 9.65
   },
   {
    "name": "empresario",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-28T11:10:00Z",
-   "active": true,
-   "startedH": 1.96
+   "active": false,
+   "startedH": 9.82
   },
   {
    "name": "clippers - pelicans",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-11-28T03:00:00Z",
    "active": false,
-   "startedH": 10.12
+   "startedH": 17.98
   },
   {
    "name": "jazz - nuggets",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-11-28T02:50:00Z",
    "active": false,
-   "startedH": 10.29
+   "startedH": 18.15
   },
   {
    "name": "película",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-11-28T02:50:00Z",
    "active": false,
-   "startedH": 10.29
+   "startedH": 18.15
   },
   {
    "name": "como vs juventus",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-11-28T02:50:00Z",
    "active": false,
-   "startedH": 10.29
+   "startedH": 18.15
   },
   {
    "name": "tiempo de mañana",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-11-28T02:40:00Z",
    "active": false,
-   "startedH": 10.46
-  },
-  {
-   "name": "real salt lake - whitecaps",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-11-28T02:40:00Z",
-   "active": false,
-   "startedH": 10.46
-  },
-  {
-   "name": "luchador bronson reed",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-11-28T02:40:00Z",
-   "active": false,
-   "startedH": 10.46
-  },
-  {
-   "name": "usa vs el salvador",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-28T02:40:00Z",
-   "active": false,
-   "startedH": 10.46
-  },
-  {
-   "name": "lyon vs monaco",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-28T02:40:00Z",
-   "active": false,
-   "startedH": 10.46
-  },
-  {
-   "name": "feyenoord vs ajax",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-28T02:40:00Z",
-   "active": false,
-   "startedH": 10.46
-  },
-  {
-   "name": "tecate comuna 2026",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-27T21:20:00Z",
-   "active": false,
-   "startedH": 15.79
-  },
-  {
-   "name": "promocion cinepolis",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-27T21:20:00Z",
-   "active": false,
-   "startedH": 15.79
-  },
-  {
-   "name": "kevin costner",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-27T21:20:00Z",
-   "active": false,
-   "startedH": 15.79
-  },
-  {
-   "name": "jaylen warren",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-27T21:10:00Z",
-   "active": false,
-   "startedH": 15.96
-  },
-  {
-   "name": "bolo fest 2026",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-27T21:10:00Z",
-   "active": false,
-   "startedH": 15.96
+   "startedH": 18.32
   }
  ]
 }
