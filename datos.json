@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-11-29T19:20:44Z",
+ "fetchedAt": "2026-11-30T01:57:41Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "santiago sandoval",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-11-30T01:50:00Z",
+   "active": true,
+   "startedH": 0.13
+  },
+  {
+   "name": "kings - timberwolves",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-30T01:50:00Z",
+   "active": true,
+   "startedH": 0.13
+  },
+  {
+   "name": "organización de países exportadores de petróleo",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-11-30T01:50:00Z",
+   "active": true,
+   "startedH": 0.13
+  },
+  {
+   "name": "marcador chivas hoy",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-30T01:40:00Z",
+   "active": true,
+   "startedH": 0.29
+  },
+  {
+   "name": "luis romo",
+   "vol": "5K+",
+   "inc": 0,
+   "started": "2026-11-30T01:30:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "chuvas",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-30T01:30:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "partido",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-11-30T01:30:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "piojo alvarado",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-11-30T01:20:00Z",
+   "active": true,
+   "startedH": 0.63
+  },
+  {
+   "name": "estadísticas de chivas contra club de fútbol pachuca",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-11-30T01:10:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "cruz azul leon",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-11-30T01:10:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
   {
    "name": "como - juventus",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-11-29T19:00:00Z",
-   "active": true,
-   "startedH": 0.35
+   "active": false,
+   "startedH": 6.96
   },
   {
    "name": "chris rodríguez jr.",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-29T19:00:00Z",
-   "active": true,
-   "startedH": 0.35
+   "active": false,
+   "startedH": 6.96
   },
   {
    "name": "saints vs bengals",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-29T19:00:00Z",
-   "active": true,
-   "startedH": 0.35
+   "active": false,
+   "startedH": 6.96
   },
   {
    "name": "liga premier inglesa",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-29T18:30:00Z",
-   "active": true,
-   "startedH": 0.85
+   "active": false,
+   "startedH": 7.46
   },
   {
    "name": "coritiba - flamengo",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-11-29T18:20:00Z",
-   "active": true,
-   "startedH": 1.01
+   "active": false,
+   "startedH": 7.63
   },
   {
    "name": "vitória - santos",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-11-29T18:10:00Z",
-   "active": true,
-   "startedH": 1.18
+   "active": false,
+   "startedH": 7.79
   },
   {
    "name": "vikings vs falcons",
    "vol": "500+",
    "inc": 0,
    "started": "2026-11-29T18:10:00Z",
-   "active": true,
-   "startedH": 1.18
+   "active": false,
+   "startedH": 7.79
   },
   {
    "name": "agua",
    "vol": "500+",
    "inc": 0,
    "started": "2026-11-29T18:10:00Z",
-   "active": true,
-   "startedH": 1.18
+   "active": false,
+   "startedH": 7.79
   },
   {
    "name": "popocatépetl",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-29T18:10:00Z",
-   "active": true,
-   "startedH": 1.18
+   "active": false,
+   "startedH": 7.79
   },
   {
    "name": "jaguars - titans",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-11-29T17:50:00Z",
-   "active": true,
-   "startedH": 1.51
+   "active": false,
+   "startedH": 8.13
   },
   {
    "name": "selección de fútbol sub-17 de méxico",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-11-29T09:50:00Z",
    "active": false,
-   "startedH": 9.51
+   "startedH": 16.13
   },
   {
    "name": "película quasimodo netflix",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-11-29T08:30:00Z",
    "active": false,
-   "startedH": 10.85
+   "startedH": 17.46
   },
   {
    "name": "j",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-11-29T08:30:00Z",
    "active": false,
-   "startedH": 10.85
+   "startedH": 17.46
   },
   {
    "name": "christian martinoli",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-11-29T08:20:00Z",
    "active": false,
-   "startedH": 11.01
+   "startedH": 17.63
   },
   {
    "name": "multa",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-11-29T08:10:00Z",
    "active": false,
-   "startedH": 11.18
-  },
-  {
-   "name": "nathan fielder",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-29T06:10:00Z",
-   "active": false,
-   "startedH": 13.18
-  },
-  {
-   "name": "como vs juventus",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-29T05:50:00Z",
-   "active": false,
-   "startedH": 13.51
-  },
-  {
-   "name": "valencia vs osasuna",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-29T05:50:00Z",
-   "active": false,
-   "startedH": 13.51
-  },
-  {
-   "name": "chivas vs monterrey",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-29T05:30:00Z",
-   "active": false,
-   "startedH": 13.85
-  },
-  {
-   "name": "afganistán",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-29T05:30:00Z",
-   "active": false,
-   "startedH": 13.85
-  },
-  {
-   "name": "club deportivo guadalajara",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-11-29T02:00:00Z",
-   "active": false,
-   "startedH": 17.35
-  },
-  {
-   "name": "the rock",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-11-29T02:00:00Z",
-   "active": false,
-   "startedH": 17.35
-  },
-  {
-   "name": "kevin álvarez",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-29T02:00:00Z",
-   "active": false,
-   "startedH": 17.35
-  },
-  {
-   "name": "luís esteves",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-29T01:50:00Z",
-   "active": false,
-   "startedH": 17.51
-  },
-  {
-   "name": "penta",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-11-29T01:50:00Z",
-   "active": false,
-   "startedH": 17.51
+   "startedH": 17.79
   }
  ]
 }
