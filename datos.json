@@ -1,206 +1,166 @@
 {
- "fetchedAt": "2026-11-30T11:43:58Z",
+ "fetchedAt": "2026-12-01T02:21:08Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "haloti ngata",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-01T02:10:00Z",
+   "active": true,
+   "startedH": 0.19
+  },
+  {
+   "name": "martimiércoles chedraui",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-01T02:00:00Z",
+   "active": true,
+   "startedH": 0.35
+  },
+  {
+   "name": "chuba hubbard",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-01T02:00:00Z",
+   "active": true,
+   "startedH": 0.35
+  },
+  {
+   "name": "bryce young",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-01T01:50:00Z",
+   "active": true,
+   "startedH": 0.52
+  },
+  {
+   "name": "john collins",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-01T01:40:00Z",
+   "active": true,
+   "startedH": 0.69
+  },
+  {
+   "name": "deuda pública",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-01T01:30:00Z",
+   "active": true,
+   "startedH": 0.85
+  },
+  {
+   "name": "gta online",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-01T01:20:00Z",
+   "active": true,
+   "startedH": 1.02
+  },
+  {
+   "name": "shai gilgeous-alexander",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-01T01:20:00Z",
+   "active": true,
+   "startedH": 1.02
+  },
+  {
+   "name": "boletos avenged sevenfold",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-01T01:10:00Z",
+   "active": true,
+   "startedH": 1.19
+  },
+  {
+   "name": "whatsapp stickers",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-01T01:10:00Z",
+   "active": true,
+   "startedH": 1.19
+  },
   {
    "name": "méxico",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-30T11:30:00Z",
-   "active": true,
-   "startedH": 0.23
+   "active": false,
+   "startedH": 14.85
   },
   {
    "name": "clima nuevo laredo",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-30T11:30:00Z",
-   "active": true,
-   "startedH": 0.23
+   "active": false,
+   "startedH": 14.85
   },
   {
    "name": "la jornada",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-30T11:30:00Z",
-   "active": true,
-   "startedH": 0.23
+   "active": false,
+   "startedH": 14.85
   },
   {
    "name": "henry martín",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-30T11:20:00Z",
-   "active": true,
-   "startedH": 0.4
+   "active": false,
+   "startedH": 15.02
   },
   {
    "name": "clima merida",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-30T10:20:00Z",
-   "active": true,
-   "startedH": 1.4
+   "active": false,
+   "startedH": 16.02
   },
   {
    "name": "carlos slim domit",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-30T10:20:00Z",
-   "active": true,
-   "startedH": 1.4
+   "active": false,
+   "startedH": 16.02
   },
   {
    "name": "año escolar",
    "vol": "500+",
    "inc": 0,
    "started": "2026-11-30T09:50:00Z",
-   "active": true,
-   "startedH": 1.9
+   "active": false,
+   "startedH": 16.52
   },
   {
    "name": "la patrona quien es la mascara",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-30T09:20:00Z",
-   "active": true,
-   "startedH": 2.4
+   "active": false,
+   "startedH": 17.02
   },
   {
    "name": "ozuna",
    "vol": "200+",
    "inc": 0,
    "started": "2026-11-30T06:50:00Z",
-   "active": true,
-   "startedH": 4.9
+   "active": false,
+   "startedH": 19.52
   },
   {
    "name": "clima en tijuana",
    "vol": "100+",
    "inc": 0,
    "started": "2026-11-30T06:50:00Z",
-   "active": true,
-   "startedH": 4.9
-  },
-  {
-   "name": "santiago sandoval",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-11-30T01:50:00Z",
    "active": false,
-   "startedH": 9.9
-  },
-  {
-   "name": "kings - timberwolves",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-30T01:50:00Z",
-   "active": false,
-   "startedH": 9.9
-  },
-  {
-   "name": "organización de países exportadores de petróleo",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-30T01:50:00Z",
-   "active": false,
-   "startedH": 9.9
-  },
-  {
-   "name": "marcador chivas hoy",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-30T01:40:00Z",
-   "active": false,
-   "startedH": 10.07
-  },
-  {
-   "name": "luis romo",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-11-30T01:30:00Z",
-   "active": false,
-   "startedH": 10.23
-  },
-  {
-   "name": "chuvas",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-30T01:30:00Z",
-   "active": false,
-   "startedH": 10.23
-  },
-  {
-   "name": "partido",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-11-30T01:30:00Z",
-   "active": false,
-   "startedH": 10.23
-  },
-  {
-   "name": "piojo alvarado",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-30T01:20:00Z",
-   "active": false,
-   "startedH": 10.4
-  },
-  {
-   "name": "estadísticas de chivas contra club de fútbol pachuca",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-11-30T01:10:00Z",
-   "active": false,
-   "startedH": 10.57
-  },
-  {
-   "name": "cruz azul leon",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-11-30T01:10:00Z",
-   "active": false,
-   "startedH": 10.57
-  },
-  {
-   "name": "como - juventus",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-11-29T19:00:00Z",
-   "active": false,
-   "startedH": 16.73
-  },
-  {
-   "name": "chris rodríguez jr.",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-11-29T19:00:00Z",
-   "active": false,
-   "startedH": 16.73
-  },
-  {
-   "name": "saints vs bengals",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-29T19:00:00Z",
-   "active": false,
-   "startedH": 16.73
-  },
-  {
-   "name": "liga premier inglesa",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-11-29T18:30:00Z",
-   "active": false,
-   "startedH": 17.23
-  },
-  {
-   "name": "coritiba - flamengo",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-11-29T18:20:00Z",
-   "active": false,
-   "startedH": 17.4
+   "startedH": 19.52
   }
  ]
 }
