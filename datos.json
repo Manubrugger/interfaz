@@ -1,166 +1,166 @@
 {
- "fetchedAt": "2026-12-04T10:17:28Z",
+ "fetchedAt": "2026-12-04T19:44:35Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "alavés - rcd espanyol",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-04T19:30:00Z",
+   "active": true,
+   "startedH": 0.24
+  },
+  {
+   "name": "roma vs",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-04T19:30:00Z",
+   "active": true,
+   "startedH": 0.24
+  },
+  {
+   "name": "noah codjo-evora",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-04T19:30:00Z",
+   "active": true,
+   "startedH": 0.24
+  },
+  {
+   "name": "telstar vs",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-04T19:30:00Z",
+   "active": true,
+   "startedH": 0.24
+  },
+  {
+   "name": "paderborn vs. schalke 04",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-04T19:20:00Z",
+   "active": true,
+   "startedH": 0.41
+  },
+  {
+   "name": "bolonia - roma",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-04T19:10:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "bayern vs. hertha berlin",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-04T19:10:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "toulouse - psg",
+   "vol": "5K+",
+   "inc": 0,
+   "started": "2026-12-04T19:00:00Z",
+   "active": true,
+   "startedH": 0.74
+  },
+  {
+   "name": "morena",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-04T18:50:00Z",
+   "active": true,
+   "startedH": 0.91
+  },
+  {
+   "name": "leo",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-04T18:40:00Z",
+   "active": true,
+   "startedH": 1.08
+  },
   {
    "name": "clima tijuana",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-04T10:10:00Z",
-   "active": true,
-   "startedH": 0.12
+   "active": false,
+   "startedH": 9.58
   },
   {
    "name": "apple",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-04T09:10:00Z",
-   "active": true,
-   "startedH": 1.12
+   "active": false,
+   "startedH": 10.58
   },
   {
    "name": "lil wayne",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-04T07:10:00Z",
-   "active": true,
-   "startedH": 3.12
+   "active": false,
+   "startedH": 12.58
   },
   {
    "name": "arresto",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-04T06:50:00Z",
-   "active": true,
-   "startedH": 3.46
+   "active": false,
+   "startedH": 12.91
   },
   {
    "name": "jorge álvarez máynez",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-04T06:30:00Z",
-   "active": true,
-   "startedH": 3.79
+   "active": false,
+   "startedH": 13.24
   },
   {
    "name": "becas aprovechamiento académico",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-04T06:00:00Z",
-   "active": true,
-   "startedH": 4.29
+   "active": false,
+   "startedH": 13.74
   },
   {
    "name": "alaves vs espanyol",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-04T05:40:00Z",
-   "active": true,
-   "startedH": 4.62
+   "active": false,
+   "startedH": 14.08
   },
   {
    "name": "andre jardine",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-04T05:10:00Z",
-   "active": true,
-   "startedH": 5.12
+   "active": false,
+   "startedH": 14.58
   },
   {
    "name": "el zócalo",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-04T04:50:00Z",
-   "active": true,
-   "startedH": 5.46
+   "active": false,
+   "startedH": 14.91
   },
   {
    "name": "aldo de nigris",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-04T04:40:00Z",
-   "active": true,
-   "startedH": 5.62
-  },
-  {
-   "name": "tottenham - fulham",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-03T19:20:00Z",
    "active": false,
-   "startedH": 14.96
-  },
-  {
-   "name": "juventus - sassuolo",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-03T19:20:00Z",
-   "active": false,
-   "startedH": 14.96
-  },
-  {
-   "name": "roda jc",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-03T19:20:00Z",
-   "active": false,
-   "startedH": 14.96
-  },
-  {
-   "name": "sunderland afc vs. tottenham",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-03T19:20:00Z",
-   "active": false,
-   "startedH": 14.96
-  },
-  {
-   "name": "kenia os concierto boletos",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-03T19:00:00Z",
-   "active": false,
-   "startedH": 15.29
-  },
-  {
-   "name": "chad lowe",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-03T18:10:00Z",
-   "active": false,
-   "startedH": 16.12
-  },
-  {
-   "name": "joji cdmx",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-03T18:00:00Z",
-   "active": false,
-   "startedH": 16.29
-  },
-  {
-   "name": "atlético paso - sevilla",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-03T17:50:00Z",
-   "active": false,
-   "startedH": 16.46
-  },
-  {
-   "name": "real ávila - getafe",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-03T17:50:00Z",
-   "active": false,
-   "startedH": 16.46
-  },
-  {
-   "name": "estatua",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-03T17:30:00Z",
-   "active": false,
-   "startedH": 16.79
+   "startedH": 15.08
   }
  ]
 }
