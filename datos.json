@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-05T20:36:17Z",
+ "fetchedAt": "2026-12-06T02:23:15Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "isaiah joe",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-06T02:10:00Z",
+   "active": true,
+   "startedH": 0.22
+  },
+  {
+   "name": "pilar eyre",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-06T02:00:00Z",
+   "active": true,
+   "startedH": 0.39
+  },
+  {
+   "name": "incendios",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-06T01:50:00Z",
+   "active": true,
+   "startedH": 0.55
+  },
+  {
+   "name": "marlon",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-06T01:50:00Z",
+   "active": true,
+   "startedH": 0.55
+  },
+  {
+   "name": "daniss jenkins",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-06T01:40:00Z",
+   "active": true,
+   "startedH": 0.72
+  },
+  {
+   "name": "ucla vs indiana",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-06T01:30:00Z",
+   "active": true,
+   "startedH": 0.89
+  },
+  {
+   "name": "club américa sub-17",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-06T01:20:00Z",
+   "active": true,
+   "startedH": 1.05
+  },
+  {
+   "name": "sebastián rulli",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-06T01:20:00Z",
+   "active": true,
+   "startedH": 1.05
+  },
+  {
+   "name": "cruz azul - toluca",
+   "vol": "20K+",
+   "inc": 0,
+   "started": "2026-12-06T01:10:00Z",
+   "active": true,
+   "startedH": 1.22
+  },
+  {
+   "name": "jamaica vs canada",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-06T01:00:00Z",
+   "active": true,
+   "startedH": 1.39
+  },
   {
    "name": "knotfest",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-05T20:30:00Z",
-   "active": true,
-   "startedH": 0.1
+   "active": false,
+   "startedH": 5.89
   },
   {
    "name": "posiciones de clube desportivo santa clara contra fc porto",
    "vol": "5K+",
    "inc": 0,
    "started": "2026-12-05T20:20:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 6.05
   },
   {
    "name": "jesse bisiwu",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-05T20:20:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 6.05
   },
   {
    "name": "paris fc - le mans football club",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-05T20:20:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 6.05
   },
   {
    "name": "porto fc",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-05T20:10:00Z",
-   "active": true,
-   "startedH": 0.44
+   "active": false,
+   "startedH": 6.22
   },
   {
    "name": "diego cocca",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-05T20:10:00Z",
-   "active": true,
-   "startedH": 0.44
+   "active": false,
+   "startedH": 6.22
   },
   {
    "name": "lens vs",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-05T20:00:00Z",
-   "active": true,
-   "startedH": 0.6
+   "active": false,
+   "startedH": 6.39
   },
   {
    "name": "ian garry",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-05T20:00:00Z",
-   "active": true,
-   "startedH": 0.6
+   "active": false,
+   "startedH": 6.39
   },
   {
    "name": "monaco vs",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-05T19:50:00Z",
-   "active": true,
-   "startedH": 0.77
+   "active": false,
+   "startedH": 6.55
   },
   {
    "name": "lens - le havre",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-05T19:50:00Z",
-   "active": true,
-   "startedH": 0.77
+   "active": false,
+   "startedH": 6.55
   },
   {
    "name": "josé ramón fernández",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-05T09:50:00Z",
    "active": false,
-   "startedH": 10.77
+   "startedH": 16.55
   },
   {
    "name": "sabrina carpenter",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-05T06:20:00Z",
    "active": false,
-   "startedH": 14.27
+   "startedH": 20.05
   },
   {
    "name": "sorteo lotería nacional",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-05T05:50:00Z",
    "active": false,
-   "startedH": 14.77
+   "startedH": 20.55
   },
   {
    "name": "de'aaron fox",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-05T05:30:00Z",
    "active": false,
-   "startedH": 15.1
+   "startedH": 20.89
   },
   {
    "name": "daniel gafford",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-05T05:00:00Z",
    "active": false,
-   "startedH": 15.6
-  },
-  {
-   "name": "stephon castle",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-05T05:00:00Z",
-   "active": false,
-   "startedH": 15.6
-  },
-  {
-   "name": "crimen",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-05T04:50:00Z",
-   "active": false,
-   "startedH": 15.77
-  },
-  {
-   "name": "jef united - kashima",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-05T04:50:00Z",
-   "active": false,
-   "startedH": 15.77
-  },
-  {
-   "name": "kyrie irving",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-05T04:40:00Z",
-   "active": false,
-   "startedH": 15.94
-  },
-  {
-   "name": "alianza del pacífico",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-05T04:30:00Z",
-   "active": false,
-   "startedH": 16.1
-  },
-  {
-   "name": "aaron wiggins",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-05T02:20:00Z",
-   "active": false,
-   "startedH": 18.27
-  },
-  {
-   "name": "texas tech vs utah",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-05T02:20:00Z",
-   "active": false,
-   "startedH": 18.27
-  },
-  {
-   "name": "estadísticas de jugadores de partidos de atlanta hawks contra 76ers",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-05T02:10:00Z",
-   "active": false,
-   "startedH": 18.44
-  },
-  {
-   "name": "tyrese maxey",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-05T02:10:00Z",
-   "active": false,
-   "startedH": 18.44
-  },
-  {
-   "name": "dyson daniels",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-05T02:10:00Z",
-   "active": false,
-   "startedH": 18.44
+   "startedH": 21.39
   }
  ]
 }
