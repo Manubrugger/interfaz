@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-06T20:37:36Z",
+ "fetchedAt": "2026-12-07T02:36:02Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "matias almeyda",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-07T02:20:00Z",
+   "active": true,
+   "startedH": 0.27
+  },
+  {
+   "name": "la granja vip votar primer finalista",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-07T02:20:00Z",
+   "active": true,
+   "startedH": 0.27
+  },
+  {
+   "name": "luis cárdenas",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-07T02:10:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "aldo de nigris",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-07T02:10:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "piojo alvarado",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-07T02:10:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "primevideo",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-07T01:50:00Z",
+   "active": true,
+   "startedH": 0.77
+  },
+  {
+   "name": "ziaire williams",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-07T01:40:00Z",
+   "active": true,
+   "startedH": 0.93
+  },
+  {
+   "name": "steelers",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-07T01:30:00Z",
+   "active": true,
+   "startedH": 1.1
+  },
+  {
+   "name": "nuggets - kings",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-07T01:30:00Z",
+   "active": true,
+   "startedH": 1.1
+  },
+  {
+   "name": "guadalajara - monterrey",
+   "vol": "500K+",
+   "inc": 0,
+   "started": "2026-12-07T01:20:00Z",
+   "active": true,
+   "startedH": 1.27
+  },
   {
    "name": "girona - valladolid",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-06T20:30:00Z",
-   "active": true,
-   "startedH": 0.13
+   "active": false,
+   "startedH": 6.1
   },
   {
    "name": "broncos - dolphins",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-06T20:20:00Z",
-   "active": true,
-   "startedH": 0.29
+   "active": false,
+   "startedH": 6.27
   },
   {
    "name": "cardinals - eagles",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-06T20:20:00Z",
-   "active": true,
-   "startedH": 0.29
+   "active": false,
+   "startedH": 6.27
   },
   {
    "name": "andy dalton",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-06T20:20:00Z",
-   "active": true,
-   "startedH": 0.29
+   "active": false,
+   "startedH": 6.27
   },
   {
    "name": "milan",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-06T20:00:00Z",
-   "active": true,
-   "startedH": 0.63
+   "active": false,
+   "startedH": 6.6
   },
   {
    "name": "rockets - suns",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-06T20:00:00Z",
-   "active": true,
-   "startedH": 0.63
+   "active": false,
+   "startedH": 6.6
   },
   {
    "name": "fc dallas - st. louis city sc",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-06T20:00:00Z",
-   "active": true,
-   "startedH": 0.63
+   "active": false,
+   "startedH": 6.6
   },
   {
    "name": "george russell",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-06T20:00:00Z",
-   "active": true,
-   "startedH": 0.63
+   "active": false,
+   "startedH": 6.6
   },
   {
    "name": "posiciones de getafe cf contra valencia c. f.",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-06T19:40:00Z",
-   "active": true,
-   "startedH": 0.96
+   "active": false,
+   "startedH": 6.93
   },
   {
    "name": "shedeur sanders",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-06T19:40:00Z",
-   "active": true,
-   "startedH": 0.96
+   "active": false,
+   "startedH": 6.93
   },
   {
    "name": "genoa - torino",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-06T11:10:00Z",
    "active": false,
-   "startedH": 9.46
+   "startedH": 15.43
   },
   {
    "name": "earthquake",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-06T09:20:00Z",
    "active": false,
-   "startedH": 11.29
+   "startedH": 17.27
   },
   {
    "name": "sismo san jose del cabo",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-06T09:10:00Z",
    "active": false,
-   "startedH": 11.46
+   "startedH": 17.43
   },
   {
    "name": "t",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-06T07:50:00Z",
    "active": false,
-   "startedH": 12.79
+   "startedH": 18.77
   },
   {
    "name": "bbc news mundo",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-06T07:10:00Z",
    "active": false,
-   "startedH": 13.46
-  },
-  {
-   "name": "jazz - bucks",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-06T06:30:00Z",
-   "active": false,
-   "startedH": 14.13
-  },
-  {
-   "name": "mansion vip 2",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-06T06:20:00Z",
-   "active": false,
-   "startedH": 14.29
-  },
-  {
-   "name": "everton vs fulham",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-06T06:20:00Z",
-   "active": false,
-   "startedH": 14.29
-  },
-  {
-   "name": "autobús",
-   "vol": "10K+",
-   "inc": 0,
-   "started": "2026-12-06T06:10:00Z",
-   "active": false,
-   "startedH": 14.46
-  },
-  {
-   "name": "tottenham vs arsenal",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-06T05:50:00Z",
-   "active": false,
-   "startedH": 14.79
-  },
-  {
-   "name": "isaiah joe",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-06T02:10:00Z",
-   "active": false,
-   "startedH": 18.46
-  },
-  {
-   "name": "pilar eyre",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-06T02:00:00Z",
-   "active": false,
-   "startedH": 18.63
-  },
-  {
-   "name": "incendios",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-06T01:50:00Z",
-   "active": false,
-   "startedH": 18.79
-  },
-  {
-   "name": "marlon",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-06T01:50:00Z",
-   "active": false,
-   "startedH": 18.79
-  },
-  {
-   "name": "daniss jenkins",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-06T01:40:00Z",
-   "active": false,
-   "startedH": 18.96
+   "startedH": 19.43
   }
  ]
 }
