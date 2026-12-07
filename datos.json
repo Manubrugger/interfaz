@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-07T02:36:02Z",
+ "fetchedAt": "2026-12-07T13:38:55Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "7 de diciembre",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-07T13:20:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "calendario de pagos beca benito juárez diciembre 2026",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-07T13:10:00Z",
+   "active": true,
+   "startedH": 0.48
+  },
+  {
+   "name": "lotería nacional sorteo zodiaco",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-07T13:10:00Z",
+   "active": true,
+   "startedH": 0.48
+  },
+  {
+   "name": "pronóstico",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-07T12:50:00Z",
+   "active": true,
+   "startedH": 0.82
+  },
+  {
+   "name": "clima chihuahua",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-07T12:40:00Z",
+   "active": true,
+   "startedH": 0.98
+  },
+  {
+   "name": "el cronista",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-07T12:30:00Z",
+   "active": true,
+   "startedH": 1.15
+  },
+  {
+   "name": "evangelio de hoy",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-07T12:30:00Z",
+   "active": true,
+   "startedH": 1.15
+  },
+  {
+   "name": "méxico",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-07T12:20:00Z",
+   "active": true,
+   "startedH": 1.32
+  },
+  {
+   "name": "melate 4301",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-07T12:20:00Z",
+   "active": true,
+   "startedH": 1.32
+  },
+  {
+   "name": "supermercado",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-07T12:10:00Z",
+   "active": true,
+   "startedH": 1.48
+  },
   {
    "name": "matias almeyda",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-07T02:20:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 11.32
   },
   {
    "name": "la granja vip votar primer finalista",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-07T02:20:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 11.32
   },
   {
    "name": "luis cárdenas",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-07T02:10:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 11.48
   },
   {
    "name": "aldo de nigris",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-07T02:10:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 11.48
   },
   {
    "name": "piojo alvarado",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-07T02:10:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 11.48
   },
   {
    "name": "primevideo",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-07T01:50:00Z",
-   "active": true,
-   "startedH": 0.77
+   "active": false,
+   "startedH": 11.82
   },
   {
    "name": "ziaire williams",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-07T01:40:00Z",
-   "active": true,
-   "startedH": 0.93
+   "active": false,
+   "startedH": 11.98
   },
   {
    "name": "steelers",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-07T01:30:00Z",
-   "active": true,
-   "startedH": 1.1
+   "active": false,
+   "startedH": 12.15
   },
   {
    "name": "nuggets - kings",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-07T01:30:00Z",
-   "active": true,
-   "startedH": 1.1
+   "active": false,
+   "startedH": 12.15
   },
   {
    "name": "guadalajara - monterrey",
    "vol": "500K+",
    "inc": 0,
    "started": "2026-12-07T01:20:00Z",
-   "active": true,
-   "startedH": 1.27
+   "active": false,
+   "startedH": 12.32
   },
   {
    "name": "girona - valladolid",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-06T20:30:00Z",
    "active": false,
-   "startedH": 6.1
+   "startedH": 17.15
   },
   {
    "name": "broncos - dolphins",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-06T20:20:00Z",
    "active": false,
-   "startedH": 6.27
+   "startedH": 17.32
   },
   {
    "name": "cardinals - eagles",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-06T20:20:00Z",
    "active": false,
-   "startedH": 6.27
+   "startedH": 17.32
   },
   {
    "name": "andy dalton",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-06T20:20:00Z",
    "active": false,
-   "startedH": 6.27
+   "startedH": 17.32
   },
   {
    "name": "milan",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-06T20:00:00Z",
    "active": false,
-   "startedH": 6.6
-  },
-  {
-   "name": "rockets - suns",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-06T20:00:00Z",
-   "active": false,
-   "startedH": 6.6
-  },
-  {
-   "name": "fc dallas - st. louis city sc",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-06T20:00:00Z",
-   "active": false,
-   "startedH": 6.6
-  },
-  {
-   "name": "george russell",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-06T20:00:00Z",
-   "active": false,
-   "startedH": 6.6
-  },
-  {
-   "name": "posiciones de getafe cf contra valencia c. f.",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-06T19:40:00Z",
-   "active": false,
-   "startedH": 6.93
-  },
-  {
-   "name": "shedeur sanders",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-06T19:40:00Z",
-   "active": false,
-   "startedH": 6.93
-  },
-  {
-   "name": "genoa - torino",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-06T11:10:00Z",
-   "active": false,
-   "startedH": 15.43
-  },
-  {
-   "name": "earthquake",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-06T09:20:00Z",
-   "active": false,
-   "startedH": 17.27
-  },
-  {
-   "name": "sismo san jose del cabo",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-06T09:10:00Z",
-   "active": false,
-   "startedH": 17.43
-  },
-  {
-   "name": "t",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-06T07:50:00Z",
-   "active": false,
-   "startedH": 18.77
-  },
-  {
-   "name": "bbc news mundo",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-06T07:10:00Z",
-   "active": false,
-   "startedH": 19.43
+   "startedH": 17.65
   }
  ]
 }
