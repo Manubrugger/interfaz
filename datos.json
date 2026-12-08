@@ -1,206 +1,166 @@
 {
- "fetchedAt": "2026-12-07T13:38:55Z",
+ "fetchedAt": "2026-12-08T03:35:00Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "doña alegria",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-08T03:10:00Z",
+   "active": true,
+   "startedH": 0.42
+  },
+  {
+   "name": "becas aprovechamiento académico",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-08T03:00:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "randy arozarena",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-08T03:00:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "emanuel wilson",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-08T02:50:00Z",
+   "active": true,
+   "startedH": 0.75
+  },
+  {
+   "name": "jalen green",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-08T02:40:00Z",
+   "active": true,
+   "startedH": 0.92
+  },
+  {
+   "name": "nasa",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-08T02:40:00Z",
+   "active": true,
+   "startedH": 0.92
+  },
+  {
+   "name": "miguel herrera",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-08T02:30:00Z",
+   "active": true,
+   "startedH": 1.08
+  },
+  {
+   "name": "sam darnold",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-08T02:20:00Z",
+   "active": true,
+   "startedH": 1.25
+  },
+  {
+   "name": "vaqueros de dallas",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-08T02:20:00Z",
+   "active": true,
+   "startedH": 1.25
+  },
+  {
+   "name": "cooper kupp",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-08T02:20:00Z",
+   "active": true,
+   "startedH": 1.25
+  },
   {
    "name": "7 de diciembre",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-07T13:20:00Z",
-   "active": true,
-   "startedH": 0.32
+   "active": false,
+   "startedH": 14.25
   },
   {
    "name": "calendario de pagos beca benito juárez diciembre 2026",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-07T13:10:00Z",
-   "active": true,
-   "startedH": 0.48
+   "active": false,
+   "startedH": 14.42
   },
   {
    "name": "lotería nacional sorteo zodiaco",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-07T13:10:00Z",
-   "active": true,
-   "startedH": 0.48
+   "active": false,
+   "startedH": 14.42
   },
   {
    "name": "pronóstico",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-07T12:50:00Z",
-   "active": true,
-   "startedH": 0.82
+   "active": false,
+   "startedH": 14.75
   },
   {
    "name": "clima chihuahua",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-07T12:40:00Z",
-   "active": true,
-   "startedH": 0.98
+   "active": false,
+   "startedH": 14.92
   },
   {
    "name": "el cronista",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-07T12:30:00Z",
-   "active": true,
-   "startedH": 1.15
+   "active": false,
+   "startedH": 15.08
   },
   {
    "name": "evangelio de hoy",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-07T12:30:00Z",
-   "active": true,
-   "startedH": 1.15
+   "active": false,
+   "startedH": 15.08
   },
   {
    "name": "méxico",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-07T12:20:00Z",
-   "active": true,
-   "startedH": 1.32
+   "active": false,
+   "startedH": 15.25
   },
   {
    "name": "melate 4301",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-07T12:20:00Z",
-   "active": true,
-   "startedH": 1.32
+   "active": false,
+   "startedH": 15.25
   },
   {
    "name": "supermercado",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-07T12:10:00Z",
-   "active": true,
-   "startedH": 1.48
-  },
-  {
-   "name": "matias almeyda",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-07T02:20:00Z",
    "active": false,
-   "startedH": 11.32
-  },
-  {
-   "name": "la granja vip votar primer finalista",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-07T02:20:00Z",
-   "active": false,
-   "startedH": 11.32
-  },
-  {
-   "name": "luis cárdenas",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-07T02:10:00Z",
-   "active": false,
-   "startedH": 11.48
-  },
-  {
-   "name": "aldo de nigris",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-07T02:10:00Z",
-   "active": false,
-   "startedH": 11.48
-  },
-  {
-   "name": "piojo alvarado",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-07T02:10:00Z",
-   "active": false,
-   "startedH": 11.48
-  },
-  {
-   "name": "primevideo",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-07T01:50:00Z",
-   "active": false,
-   "startedH": 11.82
-  },
-  {
-   "name": "ziaire williams",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-07T01:40:00Z",
-   "active": false,
-   "startedH": 11.98
-  },
-  {
-   "name": "steelers",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-07T01:30:00Z",
-   "active": false,
-   "startedH": 12.15
-  },
-  {
-   "name": "nuggets - kings",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-07T01:30:00Z",
-   "active": false,
-   "startedH": 12.15
-  },
-  {
-   "name": "guadalajara - monterrey",
-   "vol": "500K+",
-   "inc": 0,
-   "started": "2026-12-07T01:20:00Z",
-   "active": false,
-   "startedH": 12.32
-  },
-  {
-   "name": "girona - valladolid",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-06T20:30:00Z",
-   "active": false,
-   "startedH": 17.15
-  },
-  {
-   "name": "broncos - dolphins",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-06T20:20:00Z",
-   "active": false,
-   "startedH": 17.32
-  },
-  {
-   "name": "cardinals - eagles",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-06T20:20:00Z",
-   "active": false,
-   "startedH": 17.32
-  },
-  {
-   "name": "andy dalton",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-06T20:20:00Z",
-   "active": false,
-   "startedH": 17.32
-  },
-  {
-   "name": "milan",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-06T20:00:00Z",
-   "active": false,
-   "startedH": 17.65
+   "startedH": 15.42
   }
  ]
 }
