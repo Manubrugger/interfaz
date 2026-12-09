@@ -1,94 +1,166 @@
 {
- "fetchedAt": "2026-12-08T15:34:40Z",
+ "fetchedAt": "2026-12-09T01:53:36Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "grizzlies - spurs",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-09T01:40:00Z",
+   "active": true,
+   "startedH": 0.23
+  },
+  {
+   "name": "doña alegria",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-09T01:40:00Z",
+   "active": true,
+   "startedH": 0.23
+  },
+  {
+   "name": "árbitro",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-09T01:20:00Z",
+   "active": true,
+   "startedH": 0.56
+  },
+  {
+   "name": "liga colombiana",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-09T01:20:00Z",
+   "active": true,
+   "startedH": 0.56
+  },
+  {
+   "name": "jhon arias",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-09T01:10:00Z",
+   "active": true,
+   "startedH": 0.73
+  },
+  {
+   "name": "paloma cuevas",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-09T01:10:00Z",
+   "active": true,
+   "startedH": 0.73
+  },
+  {
+   "name": "millonarios - deportivo cali",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-09T01:00:00Z",
+   "active": true,
+   "startedH": 0.89
+  },
+  {
+   "name": "américa - bucaramanga",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-09T00:40:00Z",
+   "active": true,
+   "startedH": 1.23
+  },
+  {
+   "name": "j. k. rowling",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-09T00:40:00Z",
+   "active": true,
+   "startedH": 1.23
+  },
+  {
+   "name": "juegos olímpicos",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-09T00:20:00Z",
+   "active": true,
+   "startedH": 1.56
+  },
   {
    "name": "al gharafa - al-nassr",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-08T15:10:00Z",
-   "active": true,
-   "startedH": 0.41
+   "active": false,
+   "startedH": 10.73
   },
   {
    "name": "nintendo switch juegos gratis",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-08T15:00:00Z",
-   "active": true,
-   "startedH": 0.58
+   "active": false,
+   "startedH": 10.89
   },
   {
    "name": "preventa banamex backstreet boys",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-08T15:00:00Z",
-   "active": true,
-   "startedH": 0.58
+   "active": false,
+   "startedH": 10.89
   },
   {
    "name": "ticket master",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-08T14:50:00Z",
-   "active": true,
-   "startedH": 0.74
+   "active": false,
+   "startedH": 11.06
   },
   {
    "name": "real madrid vs arsenal",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-08T14:50:00Z",
-   "active": true,
-   "startedH": 0.74
+   "active": false,
+   "startedH": 11.06
   },
   {
    "name": "ticketmaster",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-08T14:40:00Z",
-   "active": true,
-   "startedH": 0.91
+   "active": false,
+   "startedH": 11.23
   },
   {
    "name": "panteon rococo",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-08T14:30:00Z",
-   "active": true,
-   "startedH": 1.08
+   "active": false,
+   "startedH": 11.39
   },
   {
    "name": "masa de aire",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-08T14:20:00Z",
-   "active": true,
-   "startedH": 1.24
+   "active": false,
+   "startedH": 11.56
   },
   {
    "name": "8 de diciembre",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-08T14:20:00Z",
-   "active": true,
-   "startedH": 1.24
+   "active": false,
+   "startedH": 11.56
   },
   {
    "name": "aislinn derbez",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-08T14:00:00Z",
-   "active": true,
-   "startedH": 1.58
-  },
-  {
-   "name": "doña alegria",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-08T03:10:00Z",
    "active": false,
-   "startedH": 12.41
+   "startedH": 11.89
   },
   {
    "name": "becas aprovechamiento académico",
@@ -96,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-08T03:00:00Z",
    "active": false,
-   "startedH": 12.58
+   "startedH": 22.89
   },
   {
    "name": "randy arozarena",
@@ -104,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-08T03:00:00Z",
    "active": false,
-   "startedH": 12.58
+   "startedH": 22.89
   },
   {
    "name": "emanuel wilson",
@@ -112,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-08T02:50:00Z",
    "active": false,
-   "startedH": 12.74
+   "startedH": 23.06
   },
   {
    "name": "jalen green",
@@ -120,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-08T02:40:00Z",
    "active": false,
-   "startedH": 12.91
+   "startedH": 23.23
   },
   {
    "name": "nasa",
@@ -128,39 +200,7 @@
    "inc": 0,
    "started": "2026-12-08T02:40:00Z",
    "active": false,
-   "startedH": 12.91
-  },
-  {
-   "name": "miguel herrera",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-08T02:30:00Z",
-   "active": false,
-   "startedH": 13.08
-  },
-  {
-   "name": "sam darnold",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-08T02:20:00Z",
-   "active": false,
-   "startedH": 13.24
-  },
-  {
-   "name": "vaqueros de dallas",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-08T02:20:00Z",
-   "active": false,
-   "startedH": 13.24
-  },
-  {
-   "name": "cooper kupp",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-08T02:20:00Z",
-   "active": false,
-   "startedH": 13.24
+   "startedH": 23.23
   }
  ]
 }
