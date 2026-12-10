@@ -1,190 +1,166 @@
 {
- "fetchedAt": "2026-12-09T14:57:47Z",
+ "fetchedAt": "2026-12-10T05:45:26Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "ricardo anaya",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-10T05:00:00Z",
+   "active": true,
+   "startedH": 0.76
+  },
+  {
+   "name": "juicio",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-10T03:50:00Z",
+   "active": true,
+   "startedH": 1.92
+  },
+  {
+   "name": "yolanda andrade",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-10T03:40:00Z",
+   "active": true,
+   "startedH": 2.09
+  },
+  {
+   "name": "tasa",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-10T03:30:00Z",
+   "active": true,
+   "startedH": 2.26
+  },
+  {
+   "name": "xbox",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-10T03:30:00Z",
+   "active": true,
+   "startedH": 2.26
+  },
+  {
+   "name": "posiciones de independiente santa fe contra deportivo independiente medellín",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-10T03:00:00Z",
+   "active": true,
+   "startedH": 2.76
+  },
+  {
+   "name": "laura bozzo murio",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-10T02:40:00Z",
+   "active": true,
+   "startedH": 3.09
+  },
+  {
+   "name": "america femenil",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-10T02:30:00Z",
+   "active": true,
+   "startedH": 3.26
+  },
+  {
+   "name": "adria arjona",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-10T02:30:00Z",
+   "active": true,
+   "startedH": 3.26
+  },
+  {
+   "name": "tubi",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-10T02:10:00Z",
+   "active": true,
+   "startedH": 3.59
+  },
   {
    "name": "ticketmaster mexico",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-09T14:50:00Z",
-   "active": true,
-   "startedH": 0.13
+   "active": false,
+   "startedH": 14.92
   },
   {
    "name": "eder pacheco",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-09T14:30:00Z",
-   "active": true,
-   "startedH": 0.46
+   "active": false,
+   "startedH": 15.26
   },
   {
    "name": "muerte de jenni rivera",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-09T14:20:00Z",
-   "active": true,
-   "startedH": 0.63
+   "active": false,
+   "startedH": 15.42
   },
   {
    "name": "nexans",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-09T14:00:00Z",
-   "active": true,
-   "startedH": 0.96
+   "active": false,
+   "startedH": 15.76
   },
   {
    "name": "morelos",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-09T13:40:00Z",
-   "active": true,
-   "startedH": 1.3
+   "active": false,
+   "startedH": 16.09
   },
   {
    "name": "rogelio funes mori",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-09T13:10:00Z",
-   "active": true,
-   "startedH": 1.8
+   "active": false,
+   "startedH": 16.59
   },
   {
    "name": "john wick",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-09T13:00:00Z",
-   "active": true,
-   "startedH": 1.96
+   "active": false,
+   "startedH": 16.76
   },
   {
    "name": "joel huiqui",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-09T12:10:00Z",
-   "active": true,
-   "startedH": 2.8
+   "active": false,
+   "startedH": 17.59
   },
   {
    "name": "clima chihuahua",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-09T12:10:00Z",
-   "active": true,
-   "startedH": 2.8
+   "active": false,
+   "startedH": 17.59
   },
   {
    "name": "televisión",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-09T11:30:00Z",
-   "active": true,
-   "startedH": 3.46
-  },
-  {
-   "name": "grizzlies - spurs",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-09T01:40:00Z",
    "active": false,
-   "startedH": 13.3
-  },
-  {
-   "name": "doña alegria",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-09T01:40:00Z",
-   "active": false,
-   "startedH": 13.3
-  },
-  {
-   "name": "árbitro",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-09T01:20:00Z",
-   "active": false,
-   "startedH": 13.63
-  },
-  {
-   "name": "liga colombiana",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-09T01:20:00Z",
-   "active": false,
-   "startedH": 13.63
-  },
-  {
-   "name": "jhon arias",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-09T01:10:00Z",
-   "active": false,
-   "startedH": 13.8
-  },
-  {
-   "name": "paloma cuevas",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-09T01:10:00Z",
-   "active": false,
-   "startedH": 13.8
-  },
-  {
-   "name": "millonarios - deportivo cali",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-09T01:00:00Z",
-   "active": false,
-   "startedH": 13.96
-  },
-  {
-   "name": "américa - bucaramanga",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-09T00:40:00Z",
-   "active": false,
-   "startedH": 14.3
-  },
-  {
-   "name": "j. k. rowling",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-09T00:40:00Z",
-   "active": false,
-   "startedH": 14.3
-  },
-  {
-   "name": "juegos olímpicos",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-09T00:20:00Z",
-   "active": false,
-   "startedH": 14.63
-  },
-  {
-   "name": "al gharafa - al-nassr",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-08T15:10:00Z",
-   "active": false,
-   "startedH": 23.8
-  },
-  {
-   "name": "nintendo switch juegos gratis",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-08T15:00:00Z",
-   "active": false,
-   "startedH": 23.96
-  },
-  {
-   "name": "preventa banamex backstreet boys",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-08T15:00:00Z",
-   "active": false,
-   "startedH": 23.96
+   "startedH": 18.26
   }
  ]
 }
