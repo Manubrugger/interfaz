@@ -1,166 +1,166 @@
 {
- "fetchedAt": "2026-12-13T10:00:16Z",
+ "fetchedAt": "2026-12-14T01:57:58Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "joel huiqui",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-14T01:50:00Z",
+   "active": true,
+   "startedH": 0.13
+  },
+  {
+   "name": "kings - pelicans",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-14T01:50:00Z",
+   "active": true,
+   "startedH": 0.13
+  },
+  {
+   "name": "andres gudiño",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-14T01:50:00Z",
+   "active": true,
+   "startedH": 0.13
+  },
+  {
+   "name": "quiñones",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-14T01:40:00Z",
+   "active": true,
+   "startedH": 0.3
+  },
+  {
+   "name": "adamari lópez",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-14T01:30:00Z",
+   "active": true,
+   "startedH": 0.47
+  },
+  {
+   "name": "guadalajara - cruz azul",
+   "vol": "500K+",
+   "inc": 0,
+   "started": "2026-12-14T01:20:00Z",
+   "active": true,
+   "startedH": 0.63
+  },
+  {
+   "name": "estadísticas de chivas contra club de fútbol cruz azul",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-14T01:20:00Z",
+   "active": true,
+   "startedH": 0.63
+  },
+  {
+   "name": "cotorro gonzález",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-14T01:20:00Z",
+   "active": true,
+   "startedH": 0.63
+  },
+  {
+   "name": "chivas versus cruz azul",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-14T01:10:00Z",
+   "active": true,
+   "startedH": 0.8
+  },
+  {
+   "name": "prime",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-14T01:00:00Z",
+   "active": true,
+   "startedH": 0.97
+  },
   {
    "name": "mexico city news",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-13T09:50:00Z",
-   "active": true,
-   "startedH": 0.17
+   "active": false,
+   "startedH": 16.13
   },
   {
    "name": "posiciones de vancouver whitecaps contra st. louis city sc",
    "vol": "5K+",
    "inc": 0,
    "started": "2026-12-13T09:20:00Z",
-   "active": true,
-   "startedH": 0.67
+   "active": false,
+   "startedH": 16.63
   },
   {
    "name": "go",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-13T08:40:00Z",
-   "active": true,
-   "startedH": 1.34
+   "active": false,
+   "startedH": 17.3
   },
   {
    "name": "s",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-13T08:20:00Z",
-   "active": true,
-   "startedH": 1.67
+   "active": false,
+   "startedH": 17.63
   },
   {
    "name": "lluvia de estrellas gemínidas",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-13T07:30:00Z",
-   "active": true,
-   "startedH": 2.5
+   "active": false,
+   "startedH": 18.47
   },
   {
    "name": "erislandy lara",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-13T06:40:00Z",
-   "active": true,
-   "startedH": 3.34
+   "active": false,
+   "startedH": 19.3
   },
   {
    "name": "arsenal vs bournemouth",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-13T06:30:00Z",
-   "active": true,
-   "startedH": 3.5
+   "active": false,
+   "startedH": 19.47
   },
   {
    "name": "jennifer connelly",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-13T06:20:00Z",
-   "active": true,
-   "startedH": 3.67
+   "active": false,
+   "startedH": 19.63
   },
   {
    "name": "poncho de nigris",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-13T06:10:00Z",
-   "active": true,
-   "startedH": 3.84
+   "active": false,
+   "startedH": 19.8
   },
   {
    "name": "sismo temblor hoy",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-13T06:10:00Z",
-   "active": true,
-   "startedH": 3.84
-  },
-  {
-   "name": "monterrey vs chivas femenil",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-12T22:10:00Z",
    "active": false,
-   "startedH": 11.84
-  },
-  {
-   "name": "posiciones de como 1907 contra bologna fc",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-12T22:00:00Z",
-   "active": false,
-   "startedH": 12.0
-  },
-  {
-   "name": "sporting cp",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-12T22:00:00Z",
-   "active": false,
-   "startedH": 12.0
-  },
-  {
-   "name": "nico paz",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-12T21:50:00Z",
-   "active": false,
-   "startedH": 12.17
-  },
-  {
-   "name": "rosario central - river plate",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-12T21:40:00Z",
-   "active": false,
-   "startedH": 12.34
-  },
-  {
-   "name": "river",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-12T21:40:00Z",
-   "active": false,
-   "startedH": 12.34
-  },
-  {
-   "name": "sporting lisboa",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-12T21:30:00Z",
-   "active": false,
-   "startedH": 12.5
-  },
-  {
-   "name": "grizzlies - bucks",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-12T21:20:00Z",
-   "active": false,
-   "startedH": 12.67
-  },
-  {
-   "name": "acuerdo comercial",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-12T21:20:00Z",
-   "active": false,
-   "startedH": 12.67
-  },
-  {
-   "name": "betis fc",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-12T21:20:00Z",
-   "active": false,
-   "startedH": 12.67
+   "startedH": 19.8
   }
  ]
 }
