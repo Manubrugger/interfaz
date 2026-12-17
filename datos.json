@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-16T18:00:24Z",
+ "fetchedAt": "2026-12-17T00:12:59Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "pistons - suns",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T00:00:00Z",
+   "active": true,
+   "startedH": 0.22
+  },
+  {
+   "name": "raptors - spurs",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-16T23:50:00Z",
+   "active": true,
+   "startedH": 0.38
+  },
+  {
+   "name": "sporting lisboa contra atlético clube de portugal",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-16T23:30:00Z",
+   "active": true,
+   "startedH": 0.72
+  },
+  {
+   "name": "celtics - wizards",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-16T23:30:00Z",
+   "active": true,
+   "startedH": 0.72
+  },
+  {
+   "name": "jitomate",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-16T23:30:00Z",
+   "active": true,
+   "startedH": 0.72
+  },
+  {
+   "name": "ssc napoli contra fiorentina",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-16T23:20:00Z",
+   "active": true,
+   "startedH": 0.88
+  },
+  {
+   "name": "álvaro fidalgo",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-16T23:20:00Z",
+   "active": true,
+   "startedH": 0.88
+  },
+  {
+   "name": "pacers - warriors",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-16T23:10:00Z",
+   "active": true,
+   "startedH": 1.05
+  },
+  {
+   "name": "argentina",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-16T23:00:00Z",
+   "active": true,
+   "startedH": 1.22
+  },
+  {
+   "name": "hija",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-16T22:50:00Z",
+   "active": true,
+   "startedH": 1.38
+  },
   {
    "name": "reus fcr - real sociedad",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-16T17:50:00Z",
-   "active": true,
-   "startedH": 0.17
+   "active": false,
+   "startedH": 6.38
   },
   {
    "name": "cristiano ronaldo",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-16T17:50:00Z",
-   "active": true,
-   "startedH": 0.17
+   "active": false,
+   "startedH": 6.38
   },
   {
    "name": "quentin ndjantou",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-16T17:50:00Z",
-   "active": true,
-   "startedH": 0.17
+   "active": false,
+   "startedH": 6.38
   },
   {
    "name": "crystal palace vs sunderland",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-16T17:50:00Z",
-   "active": true,
-   "startedH": 0.17
+   "active": false,
+   "startedH": 6.38
   },
   {
    "name": "girona - alavés",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-16T17:40:00Z",
-   "active": true,
-   "startedH": 0.34
+   "active": false,
+   "startedH": 6.55
   },
   {
    "name": "al nassr vs",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-16T17:40:00Z",
-   "active": true,
-   "startedH": 0.34
+   "active": false,
+   "startedH": 6.55
   },
   {
    "name": "estrictamente personal",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-16T17:40:00Z",
-   "active": true,
-   "startedH": 0.34
+   "active": false,
+   "startedH": 6.55
   },
   {
    "name": "pag",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-16T17:40:00Z",
-   "active": true,
-   "startedH": 0.34
+   "active": false,
+   "startedH": 6.55
   },
   {
    "name": "nueva york",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-16T17:20:00Z",
-   "active": true,
-   "startedH": 0.67
+   "active": false,
+   "startedH": 6.88
   },
   {
    "name": "david rodriguez san luis",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-16T17:20:00Z",
-   "active": true,
-   "startedH": 0.67
+   "active": false,
+   "startedH": 6.88
   },
   {
    "name": "tobey maguire",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-16T06:40:00Z",
    "active": false,
-   "startedH": 11.34
+   "startedH": 17.55
   },
   {
    "name": "sismo",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-16T06:20:00Z",
    "active": false,
-   "startedH": 11.67
+   "startedH": 17.88
   },
   {
    "name": "007 first light amazon prime",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-16T06:20:00Z",
    "active": false,
-   "startedH": 11.67
+   "startedH": 17.88
   },
   {
    "name": "dof",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-16T06:10:00Z",
    "active": false,
-   "startedH": 11.84
+   "startedH": 18.05
   },
   {
    "name": "temblor hoy",
@@ -120,47 +200,7 @@
    "inc": 0,
    "started": "2026-12-16T06:00:00Z",
    "active": false,
-   "startedH": 12.01
-  },
-  {
-   "name": "lotería nacional sorteo mayor 4040",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-16T05:50:00Z",
-   "active": false,
-   "startedH": 12.17
-  },
-  {
-   "name": "jorge ruvalcaba",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-16T05:40:00Z",
-   "active": false,
-   "startedH": 12.34
-  },
-  {
-   "name": "donovan clingan",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-16T05:40:00Z",
-   "active": false,
-   "startedH": 12.34
-  },
-  {
-   "name": "dune",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-16T05:30:00Z",
-   "active": false,
-   "startedH": 12.51
-  },
-  {
-   "name": "avengers secret wars",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-16T05:30:00Z",
-   "active": false,
-   "startedH": 12.51
+   "startedH": 18.22
   }
  ]
 }
