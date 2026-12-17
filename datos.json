@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-17T06:01:57Z",
+ "fetchedAt": "2026-12-17T13:17:18Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "timberwolves contra lakers",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T12:50:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "clima monclova",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T12:40:00Z",
+   "active": true,
+   "startedH": 0.62
+  },
+  {
+   "name": "banco del bienestar",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T12:30:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "tiempo de hoy",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T12:30:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "evangelio de hoy",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T12:30:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "clima merida",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T12:10:00Z",
+   "active": true,
+   "startedH": 1.12
+  },
+  {
+   "name": "contingencia ambiental hoy cdmx",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T12:00:00Z",
+   "active": true,
+   "startedH": 1.29
+  },
+  {
+   "name": "temperatura torreon",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T12:00:00Z",
+   "active": true,
+   "startedH": 1.29
+  },
+  {
+   "name": "clima cancun",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-17T11:00:00Z",
+   "active": true,
+   "startedH": 2.29
+  },
+  {
+   "name": "club américa femenil",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-17T10:50:00Z",
+   "active": true,
+   "startedH": 2.46
+  },
   {
    "name": "chris hemsworth",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T05:40:00Z",
-   "active": true,
-   "startedH": 0.37
+   "active": false,
+   "startedH": 7.62
   },
   {
    "name": "florence pugh",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T05:30:00Z",
-   "active": true,
-   "startedH": 0.53
+   "active": false,
+   "startedH": 7.79
   },
   {
    "name": "naranjeros de hermosillo",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T05:30:00Z",
-   "active": true,
-   "startedH": 0.53
+   "active": false,
+   "startedH": 7.79
   },
   {
    "name": "dune 1",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T05:30:00Z",
-   "active": true,
-   "startedH": 0.53
+   "active": false,
+   "startedH": 7.79
   },
   {
    "name": "battleworld",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T05:20:00Z",
-   "active": true,
-   "startedH": 0.7
+   "active": false,
+   "startedH": 7.96
   },
   {
    "name": "austin reaves",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T05:00:00Z",
-   "active": true,
-   "startedH": 1.03
+   "active": false,
+   "startedH": 8.29
   },
   {
    "name": "sol de zamora",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T04:50:00Z",
-   "active": true,
-   "startedH": 1.2
+   "active": false,
+   "startedH": 8.46
   },
   {
    "name": "namor",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T04:30:00Z",
-   "active": true,
-   "startedH": 1.53
+   "active": false,
+   "startedH": 8.79
   },
   {
    "name": "tenoch huerta",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T04:30:00Z",
-   "active": true,
-   "startedH": 1.53
+   "active": false,
+   "startedH": 8.79
   },
   {
    "name": "ayo dosunmu",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T04:20:00Z",
-   "active": true,
-   "startedH": 1.7
+   "active": false,
+   "startedH": 8.96
   },
   {
    "name": "pistons - suns",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-17T00:00:00Z",
    "active": false,
-   "startedH": 6.03
+   "startedH": 13.29
   },
   {
    "name": "raptors - spurs",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-16T23:50:00Z",
    "active": false,
-   "startedH": 6.2
+   "startedH": 13.46
   },
   {
    "name": "sporting lisboa contra atlético clube de portugal",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-16T23:30:00Z",
    "active": false,
-   "startedH": 6.53
+   "startedH": 13.79
   },
   {
    "name": "celtics - wizards",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-16T23:30:00Z",
    "active": false,
-   "startedH": 6.53
+   "startedH": 13.79
   },
   {
    "name": "jitomate",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-16T23:30:00Z",
    "active": false,
-   "startedH": 6.53
-  },
-  {
-   "name": "ssc napoli contra fiorentina",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-16T23:20:00Z",
-   "active": false,
-   "startedH": 6.7
-  },
-  {
-   "name": "álvaro fidalgo",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-16T23:20:00Z",
-   "active": false,
-   "startedH": 6.7
-  },
-  {
-   "name": "pacers - warriors",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-16T23:10:00Z",
-   "active": false,
-   "startedH": 6.87
-  },
-  {
-   "name": "argentina",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-16T23:00:00Z",
-   "active": false,
-   "startedH": 7.03
-  },
-  {
-   "name": "hija",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-16T22:50:00Z",
-   "active": false,
-   "startedH": 7.2
-  },
-  {
-   "name": "reus fcr - real sociedad",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-16T17:50:00Z",
-   "active": false,
-   "startedH": 12.2
-  },
-  {
-   "name": "cristiano ronaldo",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-16T17:50:00Z",
-   "active": false,
-   "startedH": 12.2
-  },
-  {
-   "name": "quentin ndjantou",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-16T17:50:00Z",
-   "active": false,
-   "startedH": 12.2
-  },
-  {
-   "name": "crystal palace vs sunderland",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-16T17:50:00Z",
-   "active": false,
-   "startedH": 12.2
-  },
-  {
-   "name": "girona - alavés",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-16T17:40:00Z",
-   "active": false,
-   "startedH": 12.37
+   "startedH": 13.79
   }
  ]
 }
