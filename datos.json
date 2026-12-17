@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-17T00:12:59Z",
+ "fetchedAt": "2026-12-17T06:01:57Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "chris hemsworth",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T05:40:00Z",
+   "active": true,
+   "startedH": 0.37
+  },
+  {
+   "name": "florence pugh",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T05:30:00Z",
+   "active": true,
+   "startedH": 0.53
+  },
+  {
+   "name": "naranjeros de hermosillo",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T05:30:00Z",
+   "active": true,
+   "startedH": 0.53
+  },
+  {
+   "name": "dune 1",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T05:30:00Z",
+   "active": true,
+   "startedH": 0.53
+  },
+  {
+   "name": "battleworld",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T05:20:00Z",
+   "active": true,
+   "startedH": 0.7
+  },
+  {
+   "name": "austin reaves",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-17T05:00:00Z",
+   "active": true,
+   "startedH": 1.03
+  },
+  {
+   "name": "sol de zamora",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T04:50:00Z",
+   "active": true,
+   "startedH": 1.2
+  },
+  {
+   "name": "namor",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T04:30:00Z",
+   "active": true,
+   "startedH": 1.53
+  },
+  {
+   "name": "tenoch huerta",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T04:30:00Z",
+   "active": true,
+   "startedH": 1.53
+  },
+  {
+   "name": "ayo dosunmu",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-17T04:20:00Z",
+   "active": true,
+   "startedH": 1.7
+  },
   {
    "name": "pistons - suns",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T00:00:00Z",
-   "active": true,
-   "startedH": 0.22
+   "active": false,
+   "startedH": 6.03
   },
   {
    "name": "raptors - spurs",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-16T23:50:00Z",
-   "active": true,
-   "startedH": 0.38
+   "active": false,
+   "startedH": 6.2
   },
   {
    "name": "sporting lisboa contra atlético clube de portugal",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-16T23:30:00Z",
-   "active": true,
-   "startedH": 0.72
+   "active": false,
+   "startedH": 6.53
   },
   {
    "name": "celtics - wizards",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-16T23:30:00Z",
-   "active": true,
-   "startedH": 0.72
+   "active": false,
+   "startedH": 6.53
   },
   {
    "name": "jitomate",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-16T23:30:00Z",
-   "active": true,
-   "startedH": 0.72
+   "active": false,
+   "startedH": 6.53
   },
   {
    "name": "ssc napoli contra fiorentina",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-16T23:20:00Z",
-   "active": true,
-   "startedH": 0.88
+   "active": false,
+   "startedH": 6.7
   },
   {
    "name": "álvaro fidalgo",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-16T23:20:00Z",
-   "active": true,
-   "startedH": 0.88
+   "active": false,
+   "startedH": 6.7
   },
   {
    "name": "pacers - warriors",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-16T23:10:00Z",
-   "active": true,
-   "startedH": 1.05
+   "active": false,
+   "startedH": 6.87
   },
   {
    "name": "argentina",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-16T23:00:00Z",
-   "active": true,
-   "startedH": 1.22
+   "active": false,
+   "startedH": 7.03
   },
   {
    "name": "hija",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-16T22:50:00Z",
-   "active": true,
-   "startedH": 1.38
+   "active": false,
+   "startedH": 7.2
   },
   {
    "name": "reus fcr - real sociedad",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-16T17:50:00Z",
    "active": false,
-   "startedH": 6.38
+   "startedH": 12.2
   },
   {
    "name": "cristiano ronaldo",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-16T17:50:00Z",
    "active": false,
-   "startedH": 6.38
+   "startedH": 12.2
   },
   {
    "name": "quentin ndjantou",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-16T17:50:00Z",
    "active": false,
-   "startedH": 6.38
+   "startedH": 12.2
   },
   {
    "name": "crystal palace vs sunderland",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-16T17:50:00Z",
    "active": false,
-   "startedH": 6.38
+   "startedH": 12.2
   },
   {
    "name": "girona - alavés",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-16T17:40:00Z",
    "active": false,
-   "startedH": 6.55
-  },
-  {
-   "name": "al nassr vs",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-16T17:40:00Z",
-   "active": false,
-   "startedH": 6.55
-  },
-  {
-   "name": "estrictamente personal",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-16T17:40:00Z",
-   "active": false,
-   "startedH": 6.55
-  },
-  {
-   "name": "pag",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-16T17:40:00Z",
-   "active": false,
-   "startedH": 6.55
-  },
-  {
-   "name": "nueva york",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-16T17:20:00Z",
-   "active": false,
-   "startedH": 6.88
-  },
-  {
-   "name": "david rodriguez san luis",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-16T17:20:00Z",
-   "active": false,
-   "startedH": 6.88
-  },
-  {
-   "name": "tobey maguire",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-16T06:40:00Z",
-   "active": false,
-   "startedH": 17.55
-  },
-  {
-   "name": "sismo",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-16T06:20:00Z",
-   "active": false,
-   "startedH": 17.88
-  },
-  {
-   "name": "007 first light amazon prime",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-16T06:20:00Z",
-   "active": false,
-   "startedH": 17.88
-  },
-  {
-   "name": "dof",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-16T06:10:00Z",
-   "active": false,
-   "startedH": 18.05
-  },
-  {
-   "name": "temblor hoy",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-16T06:00:00Z",
-   "active": false,
-   "startedH": 18.22
+   "startedH": 12.37
   }
  ]
 }
