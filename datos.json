@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-17T22:51:01Z",
+ "fetchedAt": "2026-12-18T02:25:34Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "ricardo salinas pliego",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-18T02:00:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "chiapas",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-18T02:00:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "mike evans",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T02:00:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "brock purdy",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T02:00:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "joel embiid",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-18T02:00:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "jaylen brown",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-18T02:00:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "arbol abeto",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-18T02:00:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "george kittle",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T01:50:00Z",
+   "active": true,
+   "startedH": 0.59
+  },
+  {
+   "name": "justin herbert",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-18T01:50:00Z",
+   "active": true,
+   "startedH": 0.59
+  },
+  {
+   "name": "keenan allen",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-18T01:50:00Z",
+   "active": true,
+   "startedH": 0.59
+  },
   {
    "name": "director técnico",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T22:40:00Z",
-   "active": true,
-   "startedH": 0.18
+   "active": false,
+   "startedH": 3.76
   },
   {
    "name": "posiciones de as mónaco contra lincoln red imps",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T22:20:00Z",
-   "active": true,
-   "startedH": 0.52
+   "active": false,
+   "startedH": 4.09
   },
   {
    "name": "bloqueos oaxaca",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T22:20:00Z",
-   "active": true,
-   "startedH": 0.52
+   "active": false,
+   "startedH": 4.09
   },
   {
    "name": "posiciones de ajax de ámsterdam contra getafe cf",
    "vol": "5K+",
    "inc": 0,
    "started": "2026-12-17T22:10:00Z",
-   "active": true,
-   "startedH": 0.68
+   "active": false,
+   "startedH": 4.26
   },
   {
    "name": "guillermo ochoa",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-17T22:10:00Z",
-   "active": true,
-   "startedH": 0.68
+   "active": false,
+   "startedH": 4.26
   },
   {
    "name": "andriy lunin",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-17T22:10:00Z",
-   "active": true,
-   "startedH": 0.68
+   "active": false,
+   "startedH": 4.26
   },
   {
    "name": "veto",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T22:10:00Z",
-   "active": true,
-   "startedH": 0.68
+   "active": false,
+   "startedH": 4.26
   },
   {
    "name": "ajax fc",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T22:10:00Z",
-   "active": true,
-   "startedH": 0.68
+   "active": false,
+   "startedH": 4.26
   },
   {
    "name": "lugano vs",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-17T22:00:00Z",
-   "active": true,
-   "startedH": 0.85
+   "active": false,
+   "startedH": 4.43
   },
   {
    "name": "vórtice polar",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-17T21:50:00Z",
-   "active": true,
-   "startedH": 1.02
+   "active": false,
+   "startedH": 4.59
   },
   {
    "name": "excelsior",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-17T18:50:00Z",
    "active": false,
-   "startedH": 4.02
+   "startedH": 7.59
   },
   {
    "name": "dmitry bivol",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-17T18:50:00Z",
    "active": false,
-   "startedH": 4.02
+   "startedH": 7.59
   },
   {
    "name": "taça de portugal",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-17T18:40:00Z",
    "active": false,
-   "startedH": 4.18
+   "startedH": 7.76
   },
   {
    "name": "club león",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-17T18:30:00Z",
    "active": false,
-   "startedH": 4.35
+   "startedH": 7.93
   },
   {
    "name": "andorra fc",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-17T18:30:00Z",
    "active": false,
-   "startedH": 4.35
-  },
-  {
-   "name": "cádiz - sporting gijón",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-17T18:20:00Z",
-   "active": false,
-   "startedH": 4.52
-  },
-  {
-   "name": "andorra vs tenerife",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-17T18:10:00Z",
-   "active": false,
-   "startedH": 4.68
-  },
-  {
-   "name": "copa de holanda",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-17T18:10:00Z",
-   "active": false,
-   "startedH": 4.68
-  },
-  {
-   "name": "nec vs",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-17T18:00:00Z",
-   "active": false,
-   "startedH": 4.85
-  },
-  {
-   "name": "entrenador",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-17T18:00:00Z",
-   "active": false,
-   "startedH": 4.85
-  },
-  {
-   "name": "timberwolves contra lakers",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T12:50:00Z",
-   "active": false,
-   "startedH": 10.02
-  },
-  {
-   "name": "clima monclova",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-17T12:40:00Z",
-   "active": false,
-   "startedH": 10.18
-  },
-  {
-   "name": "banco del bienestar",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-17T12:30:00Z",
-   "active": false,
-   "startedH": 10.35
-  },
-  {
-   "name": "tiempo de hoy",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T12:30:00Z",
-   "active": false,
-   "startedH": 10.35
-  },
-  {
-   "name": "evangelio de hoy",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T12:30:00Z",
-   "active": false,
-   "startedH": 10.35
+   "startedH": 7.93
   }
  ]
 }
