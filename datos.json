@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-18T02:25:34Z",
+ "fetchedAt": "2026-12-18T09:44:15Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "pedro pascal",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T07:20:00Z",
+   "active": true,
+   "startedH": 2.4
+  },
+  {
+   "name": "sydney fc",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T07:00:00Z",
+   "active": true,
+   "startedH": 2.74
+  },
+  {
+   "name": "beyonder",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T06:20:00Z",
+   "active": true,
+   "startedH": 3.4
+  },
+  {
+   "name": "namor",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-18T05:50:00Z",
+   "active": true,
+   "startedH": 3.9
+  },
+  {
+   "name": "james marsden",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-18T05:30:00Z",
+   "active": true,
+   "startedH": 4.24
+  },
+  {
+   "name": "patrick stewart",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T05:20:00Z",
+   "active": true,
+   "startedH": 4.4
+  },
+  {
+   "name": "mercedes formula 1",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-18T05:20:00Z",
+   "active": true,
+   "startedH": 4.4
+  },
+  {
+   "name": "49ers standings",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T04:50:00Z",
+   "active": true,
+   "startedH": 4.9
+  },
+  {
+   "name": "movistar",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T04:40:00Z",
+   "active": true,
+   "startedH": 5.07
+  },
+  {
+   "name": "aaron wiggins",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-18T04:40:00Z",
+   "active": true,
+   "startedH": 5.07
+  },
   {
    "name": "ricardo salinas pliego",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-18T02:00:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 7.74
   },
   {
    "name": "chiapas",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-18T02:00:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 7.74
   },
   {
    "name": "mike evans",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-18T02:00:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 7.74
   },
   {
    "name": "brock purdy",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-18T02:00:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 7.74
   },
   {
    "name": "joel embiid",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T02:00:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 7.74
   },
   {
    "name": "jaylen brown",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T02:00:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 7.74
   },
   {
    "name": "arbol abeto",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-18T02:00:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 7.74
   },
   {
    "name": "george kittle",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-18T01:50:00Z",
-   "active": true,
-   "startedH": 0.59
+   "active": false,
+   "startedH": 7.9
   },
   {
    "name": "justin herbert",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T01:50:00Z",
-   "active": true,
-   "startedH": 0.59
+   "active": false,
+   "startedH": 7.9
   },
   {
    "name": "keenan allen",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T01:50:00Z",
-   "active": true,
-   "startedH": 0.59
+   "active": false,
+   "startedH": 7.9
   },
   {
    "name": "director técnico",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-17T22:40:00Z",
    "active": false,
-   "startedH": 3.76
+   "startedH": 11.07
   },
   {
    "name": "posiciones de as mónaco contra lincoln red imps",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-17T22:20:00Z",
    "active": false,
-   "startedH": 4.09
+   "startedH": 11.4
   },
   {
    "name": "bloqueos oaxaca",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-17T22:20:00Z",
    "active": false,
-   "startedH": 4.09
+   "startedH": 11.4
   },
   {
    "name": "posiciones de ajax de ámsterdam contra getafe cf",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-17T22:10:00Z",
    "active": false,
-   "startedH": 4.26
+   "startedH": 11.57
   },
   {
    "name": "guillermo ochoa",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-17T22:10:00Z",
    "active": false,
-   "startedH": 4.26
-  },
-  {
-   "name": "andriy lunin",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-17T22:10:00Z",
-   "active": false,
-   "startedH": 4.26
-  },
-  {
-   "name": "veto",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T22:10:00Z",
-   "active": false,
-   "startedH": 4.26
-  },
-  {
-   "name": "ajax fc",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T22:10:00Z",
-   "active": false,
-   "startedH": 4.26
-  },
-  {
-   "name": "lugano vs",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T22:00:00Z",
-   "active": false,
-   "startedH": 4.43
-  },
-  {
-   "name": "vórtice polar",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-17T21:50:00Z",
-   "active": false,
-   "startedH": 4.59
-  },
-  {
-   "name": "excelsior",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-17T18:50:00Z",
-   "active": false,
-   "startedH": 7.59
-  },
-  {
-   "name": "dmitry bivol",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T18:50:00Z",
-   "active": false,
-   "startedH": 7.59
-  },
-  {
-   "name": "taça de portugal",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T18:40:00Z",
-   "active": false,
-   "startedH": 7.76
-  },
-  {
-   "name": "club león",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-17T18:30:00Z",
-   "active": false,
-   "startedH": 7.93
-  },
-  {
-   "name": "andorra fc",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-17T18:30:00Z",
-   "active": false,
-   "startedH": 7.93
+   "startedH": 11.57
   }
  ]
 }
