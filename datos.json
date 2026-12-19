@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-19T00:36:07Z",
+ "fetchedAt": "2026-12-19T06:21:20Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "belinda",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-19T05:50:00Z",
+   "active": true,
+   "startedH": 0.52
+  },
+  {
+   "name": "sorteo superior lotería nacional",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-19T05:40:00Z",
+   "active": true,
+   "startedH": 0.69
+  },
+  {
+   "name": "servicio sismológico nacional",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-19T05:40:00Z",
+   "active": true,
+   "startedH": 0.69
+  },
+  {
+   "name": "florence pugh",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-19T05:40:00Z",
+   "active": true,
+   "startedH": 0.69
+  },
+  {
+   "name": "jacky",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-19T05:30:00Z",
+   "active": true,
+   "startedH": 0.86
+  },
+  {
+   "name": "javier duarte de ochoa",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-19T05:30:00Z",
+   "active": true,
+   "startedH": 0.86
+  },
+  {
+   "name": "j league",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-19T05:00:00Z",
+   "active": true,
+   "startedH": 1.36
+  },
+  {
+   "name": "wellington phoenix",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-19T05:00:00Z",
+   "active": true,
+   "startedH": 1.36
+  },
+  {
+   "name": "wellington phoenix - auckland football club",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-19T05:00:00Z",
+   "active": true,
+   "startedH": 1.36
+  },
+  {
+   "name": "supercopa de arabia saudita",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-19T05:00:00Z",
+   "active": true,
+   "startedH": 1.36
+  },
   {
    "name": "spurs - bulls",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-19T00:20:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 6.02
   },
   {
    "name": "warriors vs raptors",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-19T00:20:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 6.02
   },
   {
    "name": "cine",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-19T00:20:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 6.02
   },
   {
    "name": "brian gutiérrez",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-19T00:10:00Z",
-   "active": true,
-   "startedH": 0.44
+   "active": false,
+   "startedH": 6.19
   },
   {
    "name": "celtics - jazz",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-19T00:00:00Z",
-   "active": true,
-   "startedH": 0.6
+   "active": false,
+   "startedH": 6.36
   },
   {
    "name": "parense de manos",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-19T00:00:00Z",
-   "active": true,
-   "startedH": 0.6
+   "active": false,
+   "startedH": 6.36
   },
   {
    "name": "hornets - thunder",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-18T23:50:00Z",
-   "active": true,
-   "startedH": 0.77
+   "active": false,
+   "startedH": 6.52
   },
   {
    "name": "pension imss 2027",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-18T23:50:00Z",
-   "active": true,
-   "startedH": 0.77
+   "active": false,
+   "startedH": 6.52
   },
   {
    "name": "polly weitzman",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-18T23:50:00Z",
-   "active": true,
-   "startedH": 0.77
+   "active": false,
+   "startedH": 6.52
   },
   {
    "name": "wizards - knicks",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-18T23:40:00Z",
-   "active": true,
-   "startedH": 0.94
+   "active": false,
+   "startedH": 6.69
   },
   {
    "name": "iglesia la luz del mundo",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-18T21:00:00Z",
    "active": false,
-   "startedH": 3.6
+   "startedH": 9.36
   },
   {
    "name": "cincinnati vs alabama",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-18T20:30:00Z",
    "active": false,
-   "startedH": 4.1
+   "startedH": 9.86
   },
   {
    "name": "us lecce contra inter milan",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-18T20:20:00Z",
    "active": false,
-   "startedH": 4.27
+   "startedH": 10.02
   },
   {
    "name": "clima zapopan",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-18T20:20:00Z",
    "active": false,
-   "startedH": 4.27
+   "startedH": 10.02
   },
   {
    "name": "antara",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-18T20:10:00Z",
    "active": false,
-   "startedH": 4.44
-  },
-  {
-   "name": "clima guadalajara",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-18T20:10:00Z",
-   "active": false,
-   "startedH": 4.44
-  },
-  {
-   "name": "nantes fc",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-18T20:10:00Z",
-   "active": false,
-   "startedH": 4.44
-  },
-  {
-   "name": "óscar estupiñán",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-18T20:10:00Z",
-   "active": false,
-   "startedH": 4.44
-  },
-  {
-   "name": "bayern munich",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-18T20:10:00Z",
-   "active": false,
-   "startedH": 4.44
-  },
-  {
-   "name": "alice huang",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-18T20:10:00Z",
-   "active": false,
-   "startedH": 4.44
-  },
-  {
-   "name": "israel reyes",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-18T16:10:00Z",
-   "active": false,
-   "startedH": 8.44
-  },
-  {
-   "name": "bayern vs werder bremen",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-18T15:50:00Z",
-   "active": false,
-   "startedH": 8.77
-  },
-  {
-   "name": "club universidad nacional",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-18T14:50:00Z",
-   "active": false,
-   "startedH": 9.77
-  },
-  {
-   "name": "estefania villarreal",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-18T14:50:00Z",
-   "active": false,
-   "startedH": 9.77
-  },
-  {
-   "name": "aguanieve",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-18T14:40:00Z",
-   "active": false,
-   "startedH": 9.94
+   "startedH": 10.19
   }
  ]
 }
