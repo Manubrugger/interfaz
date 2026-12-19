@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-18T21:11:18Z",
+ "fetchedAt": "2026-12-19T00:36:07Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "spurs - bulls",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-19T00:20:00Z",
+   "active": true,
+   "startedH": 0.27
+  },
+  {
+   "name": "warriors vs raptors",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-19T00:20:00Z",
+   "active": true,
+   "startedH": 0.27
+  },
+  {
+   "name": "cine",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-19T00:20:00Z",
+   "active": true,
+   "startedH": 0.27
+  },
+  {
+   "name": "brian gutiérrez",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-19T00:10:00Z",
+   "active": true,
+   "startedH": 0.44
+  },
+  {
+   "name": "celtics - jazz",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-19T00:00:00Z",
+   "active": true,
+   "startedH": 0.6
+  },
+  {
+   "name": "parense de manos",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-19T00:00:00Z",
+   "active": true,
+   "startedH": 0.6
+  },
+  {
+   "name": "hornets - thunder",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T23:50:00Z",
+   "active": true,
+   "startedH": 0.77
+  },
+  {
+   "name": "pension imss 2027",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T23:50:00Z",
+   "active": true,
+   "startedH": 0.77
+  },
+  {
+   "name": "polly weitzman",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-18T23:50:00Z",
+   "active": true,
+   "startedH": 0.77
+  },
+  {
+   "name": "wizards - knicks",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-18T23:40:00Z",
+   "active": true,
+   "startedH": 0.94
+  },
   {
    "name": "iglesia la luz del mundo",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T21:00:00Z",
-   "active": true,
-   "startedH": 0.19
+   "active": false,
+   "startedH": 3.6
   },
   {
    "name": "cincinnati vs alabama",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T20:30:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 4.1
   },
   {
    "name": "us lecce contra inter milan",
    "vol": "5K+",
    "inc": 0,
    "started": "2026-12-18T20:20:00Z",
-   "active": true,
-   "startedH": 0.86
+   "active": false,
+   "startedH": 4.27
   },
   {
    "name": "clima zapopan",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T20:20:00Z",
-   "active": true,
-   "startedH": 0.86
+   "active": false,
+   "startedH": 4.27
   },
   {
    "name": "antara",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-18T20:10:00Z",
-   "active": true,
-   "startedH": 1.02
+   "active": false,
+   "startedH": 4.44
   },
   {
    "name": "clima guadalajara",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-18T20:10:00Z",
-   "active": true,
-   "startedH": 1.02
+   "active": false,
+   "startedH": 4.44
   },
   {
    "name": "nantes fc",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T20:10:00Z",
-   "active": true,
-   "startedH": 1.02
+   "active": false,
+   "startedH": 4.44
   },
   {
    "name": "óscar estupiñán",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T20:10:00Z",
-   "active": true,
-   "startedH": 1.02
+   "active": false,
+   "startedH": 4.44
   },
   {
    "name": "bayern munich",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-18T20:10:00Z",
-   "active": true,
-   "startedH": 1.02
+   "active": false,
+   "startedH": 4.44
   },
   {
    "name": "alice huang",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-18T20:10:00Z",
-   "active": true,
-   "startedH": 1.02
+   "active": false,
+   "startedH": 4.44
   },
   {
    "name": "israel reyes",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-18T16:10:00Z",
    "active": false,
-   "startedH": 5.02
+   "startedH": 8.44
   },
   {
    "name": "bayern vs werder bremen",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-18T15:50:00Z",
    "active": false,
-   "startedH": 5.36
+   "startedH": 8.77
   },
   {
    "name": "club universidad nacional",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-18T14:50:00Z",
    "active": false,
-   "startedH": 6.36
+   "startedH": 9.77
   },
   {
    "name": "estefania villarreal",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-18T14:50:00Z",
    "active": false,
-   "startedH": 6.36
+   "startedH": 9.77
   },
   {
    "name": "aguanieve",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-18T14:40:00Z",
    "active": false,
-   "startedH": 6.52
-  },
-  {
-   "name": "doble hoy no circula cdmx",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-18T14:10:00Z",
-   "active": false,
-   "startedH": 7.02
-  },
-  {
-   "name": "banxico",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-18T13:50:00Z",
-   "active": false,
-   "startedH": 7.36
-  },
-  {
-   "name": "elizabeth holmes",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-18T13:20:00Z",
-   "active": false,
-   "startedH": 7.86
-  },
-  {
-   "name": "weather",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-18T12:50:00Z",
-   "active": false,
-   "startedH": 8.36
-  },
-  {
-   "name": "angélica monsalve",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-18T12:40:00Z",
-   "active": false,
-   "startedH": 8.52
-  },
-  {
-   "name": "pedro pascal",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-18T07:20:00Z",
-   "active": false,
-   "startedH": 13.86
-  },
-  {
-   "name": "sydney fc",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-18T07:00:00Z",
-   "active": false,
-   "startedH": 14.19
-  },
-  {
-   "name": "beyonder",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-18T06:20:00Z",
-   "active": false,
-   "startedH": 14.86
-  },
-  {
-   "name": "namor",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-18T05:50:00Z",
-   "active": false,
-   "startedH": 15.36
-  },
-  {
-   "name": "james marsden",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-18T05:30:00Z",
-   "active": false,
-   "startedH": 15.69
+   "startedH": 9.94
   }
  ]
 }
