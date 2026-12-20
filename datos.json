@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-20T01:05:23Z",
+ "fetchedAt": "2026-12-20T06:28:34Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "omar chávez",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T06:20:00Z",
+   "active": true,
+   "startedH": 0.14
+  },
+  {
+   "name": "la granja v i p",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T06:20:00Z",
+   "active": true,
+   "startedH": 0.14
+  },
+  {
+   "name": "buffalo bills standings",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T05:30:00Z",
+   "active": true,
+   "startedH": 0.98
+  },
+  {
+   "name": "roblox replay",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T05:10:00Z",
+   "active": true,
+   "startedH": 1.31
+  },
+  {
+   "name": "chris hemsworth",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T05:00:00Z",
+   "active": true,
+   "startedH": 1.48
+  },
+  {
+   "name": "nikola jokić",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T04:50:00Z",
+   "active": true,
+   "startedH": 1.64
+  },
+  {
+   "name": "posiciones de nfl",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T04:40:00Z",
+   "active": true,
+   "startedH": 1.81
+  },
+  {
+   "name": "devin haney",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T04:40:00Z",
+   "active": true,
+   "startedH": 1.81
+  },
+  {
+   "name": "quentin grimes",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T04:30:00Z",
+   "active": true,
+   "startedH": 1.98
+  },
+  {
+   "name": "daniel betancourth",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-20T04:10:00Z",
+   "active": true,
+   "startedH": 2.31
+  },
   {
    "name": "angélica monsalve",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T00:50:00Z",
-   "active": true,
-   "startedH": 0.26
+   "active": false,
+   "startedH": 5.64
   },
   {
    "name": "andré-pierre gignac",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T00:40:00Z",
-   "active": true,
-   "startedH": 0.42
+   "active": false,
+   "startedH": 5.81
   },
   {
    "name": "bills - bears",
    "vol": "5K+",
    "inc": 0,
    "started": "2026-12-20T00:30:00Z",
-   "active": true,
-   "startedH": 0.59
+   "active": false,
+   "startedH": 5.98
   },
   {
    "name": "mavericks - bulls",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-20T00:20:00Z",
-   "active": true,
-   "startedH": 0.76
+   "active": false,
+   "startedH": 6.14
   },
   {
    "name": "metro cdmx",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-20T00:20:00Z",
-   "active": true,
-   "startedH": 0.76
+   "active": false,
+   "startedH": 6.14
   },
   {
    "name": "zach charbonnet",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T00:20:00Z",
-   "active": true,
-   "startedH": 0.76
+   "active": false,
+   "startedH": 6.14
   },
   {
    "name": "película",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T00:20:00Z",
-   "active": true,
-   "startedH": 0.76
+   "active": false,
+   "startedH": 6.14
   },
   {
    "name": "armando león",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T00:20:00Z",
-   "active": true,
-   "startedH": 0.76
+   "active": false,
+   "startedH": 6.14
   },
   {
    "name": "hawks - magic",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-20T00:00:00Z",
-   "active": true,
-   "startedH": 1.09
+   "active": false,
+   "startedH": 6.48
   },
   {
    "name": "saquon barkley",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T00:00:00Z",
-   "active": true,
-   "startedH": 1.09
+   "active": false,
+   "startedH": 6.48
   },
   {
    "name": "agua potable",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-19T22:00:00Z",
    "active": false,
-   "startedH": 3.09
+   "startedH": 8.48
   },
   {
    "name": "pittsburgh steelers",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-19T21:50:00Z",
    "active": false,
-   "startedH": 3.26
+   "startedH": 8.64
   },
   {
    "name": "joan garcía",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-19T21:40:00Z",
    "active": false,
-   "startedH": 3.42
+   "startedH": 8.81
   },
   {
    "name": "heerenveen",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-19T21:40:00Z",
    "active": false,
-   "startedH": 3.42
+   "startedH": 8.81
   },
   {
    "name": "nick woltemade",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-19T21:40:00Z",
    "active": false,
-   "startedH": 3.42
-  },
-  {
-   "name": "dominik livaković",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-19T21:30:00Z",
-   "active": false,
-   "startedH": 3.59
-  },
-  {
-   "name": "eagles - seahawks",
-   "vol": "10K+",
-   "inc": 0,
-   "started": "2026-12-19T21:10:00Z",
-   "active": false,
-   "startedH": 3.92
-  },
-  {
-   "name": "balón de oro",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-19T21:00:00Z",
-   "active": false,
-   "startedH": 4.09
-  },
-  {
-   "name": "tennessee vs iowa",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T21:00:00Z",
-   "active": false,
-   "startedH": 4.09
-  },
-  {
-   "name": "almeria vs",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T21:00:00Z",
-   "active": false,
-   "startedH": 4.09
-  },
-  {
-   "name": "mateo chávez",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T18:20:00Z",
-   "active": false,
-   "startedH": 6.76
-  },
-  {
-   "name": "alverca vs gil vicente",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T18:10:00Z",
-   "active": false,
-   "startedH": 6.92
-  },
-  {
-   "name": "iowa vs tennessee",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-19T17:50:00Z",
-   "active": false,
-   "startedH": 7.26
-  },
-  {
-   "name": "dortmund vs",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-19T17:40:00Z",
-   "active": false,
-   "startedH": 7.42
-  },
-  {
-   "name": "burgos - girona",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-19T17:30:00Z",
-   "active": false,
-   "startedH": 7.59
+   "startedH": 8.81
   }
  ]
 }
