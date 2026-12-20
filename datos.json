@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-19T22:13:55Z",
+ "fetchedAt": "2026-12-20T01:05:23Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "angélica monsalve",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T00:50:00Z",
+   "active": true,
+   "startedH": 0.26
+  },
+  {
+   "name": "andré-pierre gignac",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T00:40:00Z",
+   "active": true,
+   "startedH": 0.42
+  },
+  {
+   "name": "bills - bears",
+   "vol": "5K+",
+   "inc": 0,
+   "started": "2026-12-20T00:30:00Z",
+   "active": true,
+   "startedH": 0.59
+  },
+  {
+   "name": "mavericks - bulls",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-20T00:20:00Z",
+   "active": true,
+   "startedH": 0.76
+  },
+  {
+   "name": "metro cdmx",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-20T00:20:00Z",
+   "active": true,
+   "startedH": 0.76
+  },
+  {
+   "name": "zach charbonnet",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T00:20:00Z",
+   "active": true,
+   "startedH": 0.76
+  },
+  {
+   "name": "película",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T00:20:00Z",
+   "active": true,
+   "startedH": 0.76
+  },
+  {
+   "name": "armando león",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T00:20:00Z",
+   "active": true,
+   "startedH": 0.76
+  },
+  {
+   "name": "hawks - magic",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-20T00:00:00Z",
+   "active": true,
+   "startedH": 1.09
+  },
+  {
+   "name": "saquon barkley",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T00:00:00Z",
+   "active": true,
+   "startedH": 1.09
+  },
   {
    "name": "agua potable",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-19T22:00:00Z",
-   "active": true,
-   "startedH": 0.23
+   "active": false,
+   "startedH": 3.09
   },
   {
    "name": "pittsburgh steelers",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-19T21:50:00Z",
-   "active": true,
-   "startedH": 0.4
+   "active": false,
+   "startedH": 3.26
   },
   {
    "name": "joan garcía",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-19T21:40:00Z",
-   "active": true,
-   "startedH": 0.57
+   "active": false,
+   "startedH": 3.42
   },
   {
    "name": "heerenveen",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-19T21:40:00Z",
-   "active": true,
-   "startedH": 0.57
+   "active": false,
+   "startedH": 3.42
   },
   {
    "name": "nick woltemade",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-19T21:40:00Z",
-   "active": true,
-   "startedH": 0.57
+   "active": false,
+   "startedH": 3.42
   },
   {
    "name": "dominik livaković",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-19T21:30:00Z",
-   "active": true,
-   "startedH": 0.73
+   "active": false,
+   "startedH": 3.59
   },
   {
    "name": "eagles - seahawks",
    "vol": "10K+",
    "inc": 0,
    "started": "2026-12-19T21:10:00Z",
-   "active": true,
-   "startedH": 1.07
+   "active": false,
+   "startedH": 3.92
   },
   {
    "name": "balón de oro",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-19T21:00:00Z",
-   "active": true,
-   "startedH": 1.23
+   "active": false,
+   "startedH": 4.09
   },
   {
    "name": "tennessee vs iowa",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-19T21:00:00Z",
-   "active": true,
-   "startedH": 1.23
+   "active": false,
+   "startedH": 4.09
   },
   {
    "name": "almeria vs",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-19T21:00:00Z",
-   "active": true,
-   "startedH": 1.23
+   "active": false,
+   "startedH": 4.09
   },
   {
    "name": "mateo chávez",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-19T18:20:00Z",
    "active": false,
-   "startedH": 3.9
+   "startedH": 6.76
   },
   {
    "name": "alverca vs gil vicente",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-19T18:10:00Z",
    "active": false,
-   "startedH": 4.07
+   "startedH": 6.92
   },
   {
    "name": "iowa vs tennessee",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-19T17:50:00Z",
    "active": false,
-   "startedH": 4.4
+   "startedH": 7.26
   },
   {
    "name": "dortmund vs",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-19T17:40:00Z",
    "active": false,
-   "startedH": 4.57
+   "startedH": 7.42
   },
   {
    "name": "burgos - girona",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-19T17:30:00Z",
    "active": false,
-   "startedH": 4.73
-  },
-  {
-   "name": "zegna",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T17:30:00Z",
-   "active": false,
-   "startedH": 4.73
-  },
-  {
-   "name": "posiciones de mainz 05 contra fc köln",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-19T17:30:00Z",
-   "active": false,
-   "startedH": 4.73
-  },
-  {
-   "name": "copa de francia",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T17:30:00Z",
-   "active": false,
-   "startedH": 4.73
-  },
-  {
-   "name": "posiciones de manchester city contra hull city",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-19T17:20:00Z",
-   "active": false,
-   "startedH": 4.9
-  },
-  {
-   "name": "posiciones de norwich city fc contra wolverhampton wanderers football club",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-19T17:20:00Z",
-   "active": false,
-   "startedH": 4.9
-  },
-  {
-   "name": "tiempo",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-19T12:50:00Z",
-   "active": false,
-   "startedH": 9.4
-  },
-  {
-   "name": "météo",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T12:50:00Z",
-   "active": false,
-   "startedH": 9.4
-  },
-  {
-   "name": "birmingham city - west ham",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-19T12:40:00Z",
-   "active": false,
-   "startedH": 9.57
-  },
-  {
-   "name": "sevilla - racing de santander",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-19T12:20:00Z",
-   "active": false,
-   "startedH": 9.9
-  },
-  {
-   "name": "championship",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T12:10:00Z",
-   "active": false,
-   "startedH": 10.07
+   "startedH": 7.59
   }
  ]
 }
