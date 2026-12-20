@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-20T06:28:34Z",
+ "fetchedAt": "2026-12-20T13:27:27Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "fiorentina contra bologna fc",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-20T13:20:00Z",
+   "active": true,
+   "startedH": 0.12
+  },
+  {
+   "name": "feyenoord - twente",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T13:10:00Z",
+   "active": true,
+   "startedH": 0.29
+  },
+  {
+   "name": "melate retro",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-20T13:00:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "rayo vallecano - málaga",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-20T12:40:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "rayo vallecano",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T12:40:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "apagón eléctrico",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T12:20:00Z",
+   "active": true,
+   "startedH": 1.12
+  },
+  {
+   "name": "terremoto sismo temblor hoy epicentro",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-20T12:00:00Z",
+   "active": true,
+   "startedH": 1.46
+  },
+  {
+   "name": "fiorentina",
+   "vol": "5K+",
+   "inc": 0,
+   "started": "2026-12-20T12:00:00Z",
+   "active": true,
+   "startedH": 1.46
+  },
+  {
+   "name": "fiorentina - bolonia",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-20T11:30:00Z",
+   "active": true,
+   "startedH": 1.96
+  },
+  {
+   "name": "reporte de puentes",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T11:30:00Z",
+   "active": true,
+   "startedH": 1.96
+  },
   {
    "name": "omar chávez",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T06:20:00Z",
-   "active": true,
-   "startedH": 0.14
+   "active": false,
+   "startedH": 7.12
   },
   {
    "name": "la granja v i p",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T06:20:00Z",
-   "active": true,
-   "startedH": 0.14
+   "active": false,
+   "startedH": 7.12
   },
   {
    "name": "buffalo bills standings",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T05:30:00Z",
-   "active": true,
-   "startedH": 0.98
+   "active": false,
+   "startedH": 7.96
   },
   {
    "name": "roblox replay",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T05:10:00Z",
-   "active": true,
-   "startedH": 1.31
+   "active": false,
+   "startedH": 8.29
   },
   {
    "name": "chris hemsworth",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T05:00:00Z",
-   "active": true,
-   "startedH": 1.48
+   "active": false,
+   "startedH": 8.46
   },
   {
    "name": "nikola jokić",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T04:50:00Z",
-   "active": true,
-   "startedH": 1.64
+   "active": false,
+   "startedH": 8.62
   },
   {
    "name": "posiciones de nfl",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T04:40:00Z",
-   "active": true,
-   "startedH": 1.81
+   "active": false,
+   "startedH": 8.79
   },
   {
    "name": "devin haney",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T04:40:00Z",
-   "active": true,
-   "startedH": 1.81
+   "active": false,
+   "startedH": 8.79
   },
   {
    "name": "quentin grimes",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T04:30:00Z",
-   "active": true,
-   "startedH": 1.98
+   "active": false,
+   "startedH": 8.96
   },
   {
    "name": "daniel betancourth",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-20T04:10:00Z",
-   "active": true,
-   "startedH": 2.31
+   "active": false,
+   "startedH": 9.29
   },
   {
    "name": "angélica monsalve",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-20T00:50:00Z",
    "active": false,
-   "startedH": 5.64
+   "startedH": 12.62
   },
   {
    "name": "andré-pierre gignac",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-20T00:40:00Z",
    "active": false,
-   "startedH": 5.81
+   "startedH": 12.79
   },
   {
    "name": "bills - bears",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-20T00:30:00Z",
    "active": false,
-   "startedH": 5.98
+   "startedH": 12.96
   },
   {
    "name": "mavericks - bulls",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-20T00:20:00Z",
    "active": false,
-   "startedH": 6.14
+   "startedH": 13.12
   },
   {
    "name": "metro cdmx",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-20T00:20:00Z",
    "active": false,
-   "startedH": 6.14
-  },
-  {
-   "name": "zach charbonnet",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T00:20:00Z",
-   "active": false,
-   "startedH": 6.14
-  },
-  {
-   "name": "película",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T00:20:00Z",
-   "active": false,
-   "startedH": 6.14
-  },
-  {
-   "name": "armando león",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T00:20:00Z",
-   "active": false,
-   "startedH": 6.14
-  },
-  {
-   "name": "hawks - magic",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-20T00:00:00Z",
-   "active": false,
-   "startedH": 6.48
-  },
-  {
-   "name": "saquon barkley",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T00:00:00Z",
-   "active": false,
-   "startedH": 6.48
-  },
-  {
-   "name": "agua potable",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T22:00:00Z",
-   "active": false,
-   "startedH": 8.48
-  },
-  {
-   "name": "pittsburgh steelers",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-19T21:50:00Z",
-   "active": false,
-   "startedH": 8.64
-  },
-  {
-   "name": "joan garcía",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-19T21:40:00Z",
-   "active": false,
-   "startedH": 8.81
-  },
-  {
-   "name": "heerenveen",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-19T21:40:00Z",
-   "active": false,
-   "startedH": 8.81
-  },
-  {
-   "name": "nick woltemade",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-19T21:40:00Z",
-   "active": false,
-   "startedH": 8.81
+   "startedH": 13.12
   }
  ]
 }
