@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-20T18:30:11Z",
+ "fetchedAt": "2026-12-20T22:29:35Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "deportivo de la coruna vs real madrid standings",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-20T22:10:00Z",
+   "active": true,
+   "startedH": 0.33
+  },
+  {
+   "name": "la granja vip cómo votar",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-20T22:00:00Z",
+   "active": true,
+   "startedH": 0.49
+  },
+  {
+   "name": "vinícius júnior",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T22:00:00Z",
+   "active": true,
+   "startedH": 0.49
+  },
+  {
+   "name": "jude bellingham",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-20T21:50:00Z",
+   "active": true,
+   "startedH": 0.66
+  },
+  {
+   "name": "marc casadó",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T21:50:00Z",
+   "active": true,
+   "startedH": 0.66
+  },
+  {
+   "name": "servicio de control de inmigración y aduanas",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T21:50:00Z",
+   "active": true,
+   "startedH": 0.66
+  },
+  {
+   "name": "nfl playoff picture",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T21:50:00Z",
+   "active": true,
+   "startedH": 0.66
+  },
+  {
+   "name": "logroño united contra fútbol club barcelona femenino",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-20T21:40:00Z",
+   "active": true,
+   "startedH": 0.83
+  },
+  {
+   "name": "20 de diciembre",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T21:40:00Z",
+   "active": true,
+   "startedH": 0.83
+  },
+  {
+   "name": "real",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-20T21:40:00Z",
+   "active": true,
+   "startedH": 0.83
+  },
   {
    "name": "schalke 04 - mönchengladbach",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T18:20:00Z",
-   "active": true,
-   "startedH": 0.17
+   "active": false,
+   "startedH": 4.16
   },
   {
    "name": "psv - zwolle",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T18:20:00Z",
-   "active": true,
-   "startedH": 0.17
+   "active": false,
+   "startedH": 4.16
   },
   {
    "name": "dominik szoboszlai",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T18:20:00Z",
-   "active": true,
-   "startedH": 0.17
+   "active": false,
+   "startedH": 4.16
   },
   {
    "name": "deportivo la coruña",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T18:00:00Z",
-   "active": true,
-   "startedH": 0.5
+   "active": false,
+   "startedH": 4.49
   },
   {
    "name": "texans - jaguars",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-20T17:50:00Z",
-   "active": true,
-   "startedH": 0.67
+   "active": false,
+   "startedH": 4.66
   },
   {
    "name": "washington - falcons",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-20T17:50:00Z",
-   "active": true,
-   "startedH": 0.67
+   "active": false,
+   "startedH": 4.66
   },
   {
    "name": "alineaciones de arsenal contra manchester united",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-20T17:50:00Z",
-   "active": true,
-   "startedH": 0.67
+   "active": false,
+   "startedH": 4.66
   },
   {
    "name": "cubanos",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-20T17:50:00Z",
-   "active": true,
-   "startedH": 0.67
+   "active": false,
+   "startedH": 4.66
   },
   {
    "name": "doomsday cinepolis",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-20T17:50:00Z",
-   "active": true,
-   "startedH": 0.67
+   "active": false,
+   "startedH": 4.66
   },
   {
    "name": "union saint-gilloise - club brujas",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-20T17:40:00Z",
-   "active": true,
-   "startedH": 0.84
+   "active": false,
+   "startedH": 4.83
   },
   {
    "name": "fiorentina contra bologna fc",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-20T13:20:00Z",
    "active": false,
-   "startedH": 5.17
+   "startedH": 9.16
   },
   {
    "name": "feyenoord - twente",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-20T13:10:00Z",
    "active": false,
-   "startedH": 5.34
+   "startedH": 9.33
   },
   {
    "name": "melate retro",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-20T13:00:00Z",
    "active": false,
-   "startedH": 5.5
+   "startedH": 9.49
   },
   {
    "name": "rayo vallecano - málaga",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-20T12:40:00Z",
    "active": false,
-   "startedH": 5.84
+   "startedH": 9.83
   },
   {
    "name": "rayo vallecano",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-20T12:40:00Z",
    "active": false,
-   "startedH": 5.84
-  },
-  {
-   "name": "apagón eléctrico",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T12:20:00Z",
-   "active": false,
-   "startedH": 6.17
-  },
-  {
-   "name": "terremoto sismo temblor hoy epicentro",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-20T12:00:00Z",
-   "active": false,
-   "startedH": 6.5
-  },
-  {
-   "name": "fiorentina",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-20T12:00:00Z",
-   "active": false,
-   "startedH": 6.5
-  },
-  {
-   "name": "fiorentina - bolonia",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-20T11:30:00Z",
-   "active": false,
-   "startedH": 7.0
-  },
-  {
-   "name": "reporte de puentes",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T11:30:00Z",
-   "active": false,
-   "startedH": 7.0
-  },
-  {
-   "name": "omar chávez",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T06:20:00Z",
-   "active": false,
-   "startedH": 12.17
-  },
-  {
-   "name": "la granja v i p",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T06:20:00Z",
-   "active": false,
-   "startedH": 12.17
-  },
-  {
-   "name": "buffalo bills standings",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T05:30:00Z",
-   "active": false,
-   "startedH": 13.0
-  },
-  {
-   "name": "roblox replay",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T05:10:00Z",
-   "active": false,
-   "startedH": 13.34
-  },
-  {
-   "name": "chris hemsworth",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T05:00:00Z",
-   "active": false,
-   "startedH": 13.5
+   "startedH": 9.83
   }
  ]
 }
