@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-21T02:13:57Z",
+ "fetchedAt": "2026-12-21T09:08:01Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "clima mexicali",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T08:00:00Z",
+   "active": true,
+   "startedH": 1.13
+  },
+  {
+   "name": "florence pugh",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-21T07:40:00Z",
+   "active": true,
+   "startedH": 1.47
+  },
+  {
+   "name": "chris hemsworth",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T07:00:00Z",
+   "active": true,
+   "startedH": 2.13
+  },
+  {
+   "name": "paul rudd",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-21T06:20:00Z",
+   "active": true,
+   "startedH": 2.8
+  },
+  {
+   "name": "luna llena diciembre 2026",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T06:20:00Z",
+   "active": true,
+   "startedH": 2.8
+  },
+  {
+   "name": "trabzonspor",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T06:20:00Z",
+   "active": true,
+   "startedH": 2.8
+  },
+  {
+   "name": "kathryn newton",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T05:50:00Z",
+   "active": true,
+   "startedH": 3.3
+  },
+  {
+   "name": "solsticio de invierno 2026",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-21T05:40:00Z",
+   "active": true,
+   "startedH": 3.47
+  },
+  {
+   "name": "christian giménez",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T05:30:00Z",
+   "active": true,
+   "startedH": 3.63
+  },
+  {
+   "name": "melate 4307",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T05:30:00Z",
+   "active": true,
+   "startedH": 3.63
+  },
   {
    "name": "jahmyr gibbs",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-21T02:00:00Z",
-   "active": true,
-   "startedH": 0.23
+   "active": false,
+   "startedH": 7.13
   },
   {
    "name": "taf",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T01:50:00Z",
-   "active": true,
-   "startedH": 0.4
+   "active": false,
+   "startedH": 7.3
   },
   {
    "name": "pronostico tijuana",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-21T01:50:00Z",
-   "active": true,
-   "startedH": 0.4
+   "active": false,
+   "startedH": 7.3
   },
   {
    "name": "cuarto domingo de adviento 2026",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-21T01:30:00Z",
-   "active": true,
-   "startedH": 0.73
+   "active": false,
+   "startedH": 7.63
   },
   {
    "name": "tom cruise",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-21T01:20:00Z",
-   "active": true,
-   "startedH": 0.9
+   "active": false,
+   "startedH": 7.8
   },
   {
    "name": "exatlón méxico",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-21T01:20:00Z",
-   "active": true,
-   "startedH": 0.9
+   "active": false,
+   "startedH": 7.8
   },
   {
    "name": "tormenta de nieve",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T01:20:00Z",
-   "active": true,
-   "startedH": 0.9
+   "active": false,
+   "startedH": 7.8
   },
   {
    "name": "chris evans",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-21T01:10:00Z",
-   "active": true,
-   "startedH": 1.07
+   "active": false,
+   "startedH": 7.97
   },
   {
    "name": "nicole saphier",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-21T01:10:00Z",
-   "active": true,
-   "startedH": 1.07
+   "active": false,
+   "startedH": 7.97
   },
   {
    "name": "clima tijuana",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-21T01:00:00Z",
-   "active": true,
-   "startedH": 1.23
+   "active": false,
+   "startedH": 8.13
   },
   {
    "name": "deportivo de la coruna vs real madrid standings",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-20T22:10:00Z",
    "active": false,
-   "startedH": 4.07
+   "startedH": 10.97
   },
   {
    "name": "la granja vip cómo votar",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-20T22:00:00Z",
    "active": false,
-   "startedH": 4.23
+   "startedH": 11.13
   },
   {
    "name": "vinícius júnior",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-20T22:00:00Z",
    "active": false,
-   "startedH": 4.23
+   "startedH": 11.13
   },
   {
    "name": "jude bellingham",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-20T21:50:00Z",
    "active": false,
-   "startedH": 4.4
+   "startedH": 11.3
   },
   {
    "name": "marc casadó",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-20T21:50:00Z",
    "active": false,
-   "startedH": 4.4
-  },
-  {
-   "name": "servicio de control de inmigración y aduanas",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T21:50:00Z",
-   "active": false,
-   "startedH": 4.4
-  },
-  {
-   "name": "nfl playoff picture",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T21:50:00Z",
-   "active": false,
-   "startedH": 4.4
-  },
-  {
-   "name": "logroño united contra fútbol club barcelona femenino",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-20T21:40:00Z",
-   "active": false,
-   "startedH": 4.57
-  },
-  {
-   "name": "20 de diciembre",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T21:40:00Z",
-   "active": false,
-   "startedH": 4.57
-  },
-  {
-   "name": "real",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T21:40:00Z",
-   "active": false,
-   "startedH": 4.57
-  },
-  {
-   "name": "schalke 04 - mönchengladbach",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T18:20:00Z",
-   "active": false,
-   "startedH": 7.9
-  },
-  {
-   "name": "psv - zwolle",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T18:20:00Z",
-   "active": false,
-   "startedH": 7.9
-  },
-  {
-   "name": "dominik szoboszlai",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T18:20:00Z",
-   "active": false,
-   "startedH": 7.9
-  },
-  {
-   "name": "deportivo la coruña",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T18:00:00Z",
-   "active": false,
-   "startedH": 8.23
-  },
-  {
-   "name": "texans - jaguars",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-20T17:50:00Z",
-   "active": false,
-   "startedH": 8.4
+   "startedH": 11.3
   }
  ]
 }
