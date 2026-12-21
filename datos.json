@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-21T09:08:01Z",
+ "fetchedAt": "2026-12-21T19:05:41Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "precio",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-21T18:40:00Z",
+   "active": true,
+   "startedH": 0.43
+  },
+  {
+   "name": "obed vargas",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T18:10:00Z",
+   "active": true,
+   "startedH": 0.93
+  },
+  {
+   "name": "rio ave - benfica",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-21T18:00:00Z",
+   "active": true,
+   "startedH": 1.09
+  },
+  {
+   "name": "iván alonso",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T17:50:00Z",
+   "active": true,
+   "startedH": 1.26
+  },
+  {
+   "name": "tren maya",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T17:20:00Z",
+   "active": true,
+   "startedH": 1.76
+  },
+  {
+   "name": "clima tijuana hoy",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T17:20:00Z",
+   "active": true,
+   "startedH": 1.76
+  },
+  {
+   "name": "scarlett camberos",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T17:20:00Z",
+   "active": true,
+   "startedH": 1.76
+  },
+  {
+   "name": "liga turca",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-21T17:10:00Z",
+   "active": true,
+   "startedH": 1.93
+  },
+  {
+   "name": "samsung galaxy s27 ultra",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T17:10:00Z",
+   "active": true,
+   "startedH": 1.93
+  },
+  {
+   "name": "hermanos russo",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-21T17:00:00Z",
+   "active": true,
+   "startedH": 2.09
+  },
   {
    "name": "clima mexicali",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T08:00:00Z",
-   "active": true,
-   "startedH": 1.13
+   "active": false,
+   "startedH": 11.09
   },
   {
    "name": "florence pugh",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-21T07:40:00Z",
-   "active": true,
-   "startedH": 1.47
+   "active": false,
+   "startedH": 11.43
   },
   {
    "name": "chris hemsworth",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T07:00:00Z",
-   "active": true,
-   "startedH": 2.13
+   "active": false,
+   "startedH": 12.09
   },
   {
    "name": "paul rudd",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-21T06:20:00Z",
-   "active": true,
-   "startedH": 2.8
+   "active": false,
+   "startedH": 12.76
   },
   {
    "name": "luna llena diciembre 2026",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T06:20:00Z",
-   "active": true,
-   "startedH": 2.8
+   "active": false,
+   "startedH": 12.76
   },
   {
    "name": "trabzonspor",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T06:20:00Z",
-   "active": true,
-   "startedH": 2.8
+   "active": false,
+   "startedH": 12.76
   },
   {
    "name": "kathryn newton",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T05:50:00Z",
-   "active": true,
-   "startedH": 3.3
+   "active": false,
+   "startedH": 13.26
   },
   {
    "name": "solsticio de invierno 2026",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-21T05:40:00Z",
-   "active": true,
-   "startedH": 3.47
+   "active": false,
+   "startedH": 13.43
   },
   {
    "name": "christian giménez",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T05:30:00Z",
-   "active": true,
-   "startedH": 3.63
+   "active": false,
+   "startedH": 13.59
   },
   {
    "name": "melate 4307",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-21T05:30:00Z",
-   "active": true,
-   "startedH": 3.63
+   "active": false,
+   "startedH": 13.59
   },
   {
    "name": "jahmyr gibbs",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-21T02:00:00Z",
    "active": false,
-   "startedH": 7.13
+   "startedH": 17.09
   },
   {
    "name": "taf",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-21T01:50:00Z",
    "active": false,
-   "startedH": 7.3
+   "startedH": 17.26
   },
   {
    "name": "pronostico tijuana",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-21T01:50:00Z",
    "active": false,
-   "startedH": 7.3
+   "startedH": 17.26
   },
   {
    "name": "cuarto domingo de adviento 2026",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-21T01:30:00Z",
    "active": false,
-   "startedH": 7.63
+   "startedH": 17.59
   },
   {
    "name": "tom cruise",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-21T01:20:00Z",
    "active": false,
-   "startedH": 7.8
-  },
-  {
-   "name": "exatlón méxico",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-21T01:20:00Z",
-   "active": false,
-   "startedH": 7.8
-  },
-  {
-   "name": "tormenta de nieve",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-21T01:20:00Z",
-   "active": false,
-   "startedH": 7.8
-  },
-  {
-   "name": "chris evans",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-21T01:10:00Z",
-   "active": false,
-   "startedH": 7.97
-  },
-  {
-   "name": "nicole saphier",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-21T01:10:00Z",
-   "active": false,
-   "startedH": 7.97
-  },
-  {
-   "name": "clima tijuana",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-21T01:00:00Z",
-   "active": false,
-   "startedH": 8.13
-  },
-  {
-   "name": "deportivo de la coruna vs real madrid standings",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-20T22:10:00Z",
-   "active": false,
-   "startedH": 10.97
-  },
-  {
-   "name": "la granja vip cómo votar",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-20T22:00:00Z",
-   "active": false,
-   "startedH": 11.13
-  },
-  {
-   "name": "vinícius júnior",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T22:00:00Z",
-   "active": false,
-   "startedH": 11.13
-  },
-  {
-   "name": "jude bellingham",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-20T21:50:00Z",
-   "active": false,
-   "startedH": 11.3
-  },
-  {
-   "name": "marc casadó",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-20T21:50:00Z",
-   "active": false,
-   "startedH": 11.3
+   "startedH": 17.76
   }
  ]
 }
