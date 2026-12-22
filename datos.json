@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-22T09:00:25Z",
+ "fetchedAt": "2026-12-22T16:52:48Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "pan",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T16:40:00Z",
+   "active": true,
+   "startedH": 0.21
+  },
+  {
+   "name": "clima cd juarez",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-22T16:20:00Z",
+   "active": true,
+   "startedH": 0.55
+  },
+  {
+   "name": "se cayó xbox hoy",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-22T16:00:00Z",
+   "active": true,
+   "startedH": 0.88
+  },
+  {
+   "name": "clima cd juárez",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T15:50:00Z",
+   "active": true,
+   "startedH": 1.05
+  },
+  {
+   "name": "cadillac en fórmula 1",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-22T15:40:00Z",
+   "active": true,
+   "startedH": 1.21
+  },
+  {
+   "name": "jennifer hermoso",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-22T15:30:00Z",
+   "active": true,
+   "startedH": 1.38
+  },
+  {
+   "name": "la granja v i p",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-22T15:10:00Z",
+   "active": true,
+   "startedH": 1.71
+  },
+  {
+   "name": "zelda",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-22T15:00:00Z",
+   "active": true,
+   "startedH": 1.88
+  },
+  {
+   "name": "22 de diciembre",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-22T14:50:00Z",
+   "active": true,
+   "startedH": 2.05
+  },
+  {
+   "name": "rubén rocha moya",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T14:40:00Z",
+   "active": true,
+   "startedH": 2.21
+  },
   {
    "name": "playstation",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T07:50:00Z",
-   "active": true,
-   "startedH": 1.17
+   "active": false,
+   "startedH": 9.05
   },
   {
    "name": "at&t",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-22T06:20:00Z",
-   "active": true,
-   "startedH": 2.67
+   "active": false,
+   "startedH": 10.55
   },
   {
    "name": "sporting braga",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T06:20:00Z",
-   "active": true,
-   "startedH": 2.67
+   "active": false,
+   "startedH": 10.55
   },
   {
    "name": "austin reaves",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T05:20:00Z",
-   "active": true,
-   "startedH": 3.67
+   "active": false,
+   "startedH": 11.55
   },
   {
    "name": "kuwait",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T05:00:00Z",
-   "active": true,
-   "startedH": 4.01
+   "active": false,
+   "startedH": 11.88
   },
   {
    "name": "apuesta",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T05:00:00Z",
-   "active": true,
-   "startedH": 4.01
+   "active": false,
+   "startedH": 11.88
   },
   {
    "name": "fútbol",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T04:40:00Z",
-   "active": true,
-   "startedH": 4.34
+   "active": false,
+   "startedH": 12.21
   },
   {
    "name": "posiciones de nfl",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T04:40:00Z",
-   "active": true,
-   "startedH": 4.34
+   "active": false,
+   "startedH": 12.21
   },
   {
    "name": "federación mexicana de fútbol asociación",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-22T04:30:00Z",
-   "active": true,
-   "startedH": 4.51
+   "active": false,
+   "startedH": 12.38
   },
   {
    "name": "nfl standings",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T04:30:00Z",
-   "active": true,
-   "startedH": 4.51
+   "active": false,
+   "startedH": 12.38
   },
   {
    "name": "pelicans - grizzlies",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-22T01:20:00Z",
    "active": false,
-   "startedH": 7.67
+   "startedH": 15.55
   },
   {
    "name": "juego gratis epic games",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-22T01:20:00Z",
    "active": false,
-   "startedH": 7.67
+   "startedH": 15.55
   },
   {
    "name": "final femenil",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-22T01:20:00Z",
    "active": false,
-   "startedH": 7.67
+   "startedH": 15.55
   },
   {
    "name": "beca",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-22T01:00:00Z",
    "active": false,
-   "startedH": 8.01
+   "startedH": 15.88
   },
   {
    "name": "portmore united",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-22T01:00:00Z",
    "active": false,
-   "startedH": 8.01
-  },
-  {
-   "name": "herencia",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T01:00:00Z",
-   "active": false,
-   "startedH": 8.01
-  },
-  {
-   "name": "dandadan",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-22T01:00:00Z",
-   "active": false,
-   "startedH": 8.01
-  },
-  {
-   "name": "concachampions",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T00:50:00Z",
-   "active": false,
-   "startedH": 8.17
-  },
-  {
-   "name": "timberwolves - suns",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-22T00:40:00Z",
-   "active": false,
-   "startedH": 8.34
-  },
-  {
-   "name": "seattle",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-22T00:40:00Z",
-   "active": false,
-   "startedH": 8.34
-  },
-  {
-   "name": "precio",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-21T18:40:00Z",
-   "active": false,
-   "startedH": 14.34
-  },
-  {
-   "name": "obed vargas",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-21T18:10:00Z",
-   "active": false,
-   "startedH": 14.84
-  },
-  {
-   "name": "rio ave - benfica",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-21T18:00:00Z",
-   "active": false,
-   "startedH": 15.01
-  },
-  {
-   "name": "iván alonso",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-21T17:50:00Z",
-   "active": false,
-   "startedH": 15.17
-  },
-  {
-   "name": "tren maya",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-21T17:20:00Z",
-   "active": false,
-   "startedH": 15.67
+   "startedH": 15.88
   }
  ]
 }
