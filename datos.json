@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-22T16:52:48Z",
+ "fetchedAt": "2026-12-22T22:03:27Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "jacqueline bracamontes",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T21:50:00Z",
+   "active": true,
+   "startedH": 0.22
+  },
+  {
+   "name": "viva",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-22T21:50:00Z",
+   "active": true,
+   "startedH": 0.22
+  },
+  {
+   "name": "josé juan macías",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T21:40:00Z",
+   "active": true,
+   "startedH": 0.39
+  },
+  {
+   "name": "lazio fc",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T21:30:00Z",
+   "active": true,
+   "startedH": 0.56
+  },
+  {
+   "name": "jubilación",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-22T21:20:00Z",
+   "active": true,
+   "startedH": 0.72
+  },
+  {
+   "name": "davide frattesi",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T21:20:00Z",
+   "active": true,
+   "startedH": 0.72
+  },
+  {
+   "name": "ofertas walmart hoy frutas y verduras",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-22T21:20:00Z",
+   "active": true,
+   "startedH": 0.72
+  },
+  {
+   "name": "serie de televisión",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T21:20:00Z",
+   "active": true,
+   "startedH": 0.72
+  },
+  {
+   "name": "despierta américa",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-22T21:10:00Z",
+   "active": true,
+   "startedH": 0.89
+  },
+  {
+   "name": "tormenta invernal estados unidos",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-22T21:10:00Z",
+   "active": true,
+   "startedH": 0.89
+  },
   {
    "name": "pan",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T16:40:00Z",
-   "active": true,
-   "startedH": 0.21
+   "active": false,
+   "startedH": 5.39
   },
   {
    "name": "clima cd juarez",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-22T16:20:00Z",
-   "active": true,
-   "startedH": 0.55
+   "active": false,
+   "startedH": 5.72
   },
   {
    "name": "se cayó xbox hoy",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T16:00:00Z",
-   "active": true,
-   "startedH": 0.88
+   "active": false,
+   "startedH": 6.06
   },
   {
    "name": "clima cd juárez",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T15:50:00Z",
-   "active": true,
-   "startedH": 1.05
+   "active": false,
+   "startedH": 6.22
   },
   {
    "name": "cadillac en fórmula 1",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-22T15:40:00Z",
-   "active": true,
-   "startedH": 1.21
+   "active": false,
+   "startedH": 6.39
   },
   {
    "name": "jennifer hermoso",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-22T15:30:00Z",
-   "active": true,
-   "startedH": 1.38
+   "active": false,
+   "startedH": 6.56
   },
   {
    "name": "la granja v i p",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T15:10:00Z",
-   "active": true,
-   "startedH": 1.71
+   "active": false,
+   "startedH": 6.89
   },
   {
    "name": "zelda",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T15:00:00Z",
-   "active": true,
-   "startedH": 1.88
+   "active": false,
+   "startedH": 7.06
   },
   {
    "name": "22 de diciembre",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T14:50:00Z",
-   "active": true,
-   "startedH": 2.05
+   "active": false,
+   "startedH": 7.22
   },
   {
    "name": "rubén rocha moya",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T14:40:00Z",
-   "active": true,
-   "startedH": 2.21
+   "active": false,
+   "startedH": 7.39
   },
   {
    "name": "playstation",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-22T07:50:00Z",
    "active": false,
-   "startedH": 9.05
+   "startedH": 14.22
   },
   {
    "name": "at&t",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-22T06:20:00Z",
    "active": false,
-   "startedH": 10.55
+   "startedH": 15.72
   },
   {
    "name": "sporting braga",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-22T06:20:00Z",
    "active": false,
-   "startedH": 10.55
+   "startedH": 15.72
   },
   {
    "name": "austin reaves",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-22T05:20:00Z",
    "active": false,
-   "startedH": 11.55
+   "startedH": 16.72
   },
   {
    "name": "kuwait",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-22T05:00:00Z",
    "active": false,
-   "startedH": 11.88
-  },
-  {
-   "name": "apuesta",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-22T05:00:00Z",
-   "active": false,
-   "startedH": 11.88
-  },
-  {
-   "name": "fútbol",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T04:40:00Z",
-   "active": false,
-   "startedH": 12.21
-  },
-  {
-   "name": "posiciones de nfl",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T04:40:00Z",
-   "active": false,
-   "startedH": 12.21
-  },
-  {
-   "name": "federación mexicana de fútbol asociación",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-22T04:30:00Z",
-   "active": false,
-   "startedH": 12.38
-  },
-  {
-   "name": "nfl standings",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T04:30:00Z",
-   "active": false,
-   "startedH": 12.38
-  },
-  {
-   "name": "pelicans - grizzlies",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T01:20:00Z",
-   "active": false,
-   "startedH": 15.55
-  },
-  {
-   "name": "juego gratis epic games",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T01:20:00Z",
-   "active": false,
-   "startedH": 15.55
-  },
-  {
-   "name": "final femenil",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-22T01:20:00Z",
-   "active": false,
-   "startedH": 15.55
-  },
-  {
-   "name": "beca",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-22T01:00:00Z",
-   "active": false,
-   "startedH": 15.88
-  },
-  {
-   "name": "portmore united",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T01:00:00Z",
-   "active": false,
-   "startedH": 15.88
+   "startedH": 17.06
   }
  ]
 }
