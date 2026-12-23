@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-22T22:03:27Z",
+ "fetchedAt": "2026-12-23T02:29:10Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "clint eastwood de que murio",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-23T02:20:00Z",
+   "active": true,
+   "startedH": 0.15
+  },
+  {
+   "name": "arizona state vs washington",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-23T02:20:00Z",
+   "active": true,
+   "startedH": 0.15
+  },
+  {
+   "name": "estadísticas de jugadores de partidos de washington wizards contra toronto raptors",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-23T02:20:00Z",
+   "active": true,
+   "startedH": 0.15
+  },
+  {
+   "name": "scarlett camberos",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-23T02:10:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "immanuel quickley",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-23T02:10:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "livia brito",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-23T02:00:00Z",
+   "active": true,
+   "startedH": 0.49
+  },
+  {
+   "name": "channing tatum",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-23T01:50:00Z",
+   "active": true,
+   "startedH": 0.65
+  },
+  {
+   "name": "collin murray-boyles",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-23T01:40:00Z",
+   "active": true,
+   "startedH": 0.82
+  },
+  {
+   "name": "seguridad",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-23T01:30:00Z",
+   "active": true,
+   "startedH": 0.99
+  },
+  {
+   "name": "mauricio sulaimán",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-23T01:30:00Z",
+   "active": true,
+   "startedH": 0.99
+  },
   {
    "name": "jacqueline bracamontes",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T21:50:00Z",
-   "active": true,
-   "startedH": 0.22
+   "active": false,
+   "startedH": 4.65
   },
   {
    "name": "viva",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-22T21:50:00Z",
-   "active": true,
-   "startedH": 0.22
+   "active": false,
+   "startedH": 4.65
   },
   {
    "name": "josé juan macías",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T21:40:00Z",
-   "active": true,
-   "startedH": 0.39
+   "active": false,
+   "startedH": 4.82
   },
   {
    "name": "lazio fc",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T21:30:00Z",
-   "active": true,
-   "startedH": 0.56
+   "active": false,
+   "startedH": 4.99
   },
   {
    "name": "jubilación",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-22T21:20:00Z",
-   "active": true,
-   "startedH": 0.72
+   "active": false,
+   "startedH": 5.15
   },
   {
    "name": "davide frattesi",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T21:20:00Z",
-   "active": true,
-   "startedH": 0.72
+   "active": false,
+   "startedH": 5.15
   },
   {
    "name": "ofertas walmart hoy frutas y verduras",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-22T21:20:00Z",
-   "active": true,
-   "startedH": 0.72
+   "active": false,
+   "startedH": 5.15
   },
   {
    "name": "serie de televisión",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T21:20:00Z",
-   "active": true,
-   "startedH": 0.72
+   "active": false,
+   "startedH": 5.15
   },
   {
    "name": "despierta américa",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-22T21:10:00Z",
-   "active": true,
-   "startedH": 0.89
+   "active": false,
+   "startedH": 5.32
   },
   {
    "name": "tormenta invernal estados unidos",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-22T21:10:00Z",
-   "active": true,
-   "startedH": 0.89
+   "active": false,
+   "startedH": 5.32
   },
   {
    "name": "pan",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-22T16:40:00Z",
    "active": false,
-   "startedH": 5.39
+   "startedH": 9.82
   },
   {
    "name": "clima cd juarez",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-22T16:20:00Z",
    "active": false,
-   "startedH": 5.72
+   "startedH": 10.15
   },
   {
    "name": "se cayó xbox hoy",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-22T16:00:00Z",
    "active": false,
-   "startedH": 6.06
+   "startedH": 10.49
   },
   {
    "name": "clima cd juárez",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-22T15:50:00Z",
    "active": false,
-   "startedH": 6.22
+   "startedH": 10.65
   },
   {
    "name": "cadillac en fórmula 1",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-22T15:40:00Z",
    "active": false,
-   "startedH": 6.39
-  },
-  {
-   "name": "jennifer hermoso",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-22T15:30:00Z",
-   "active": false,
-   "startedH": 6.56
-  },
-  {
-   "name": "la granja v i p",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T15:10:00Z",
-   "active": false,
-   "startedH": 6.89
-  },
-  {
-   "name": "zelda",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T15:00:00Z",
-   "active": false,
-   "startedH": 7.06
-  },
-  {
-   "name": "22 de diciembre",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T14:50:00Z",
-   "active": false,
-   "startedH": 7.22
-  },
-  {
-   "name": "rubén rocha moya",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-22T14:40:00Z",
-   "active": false,
-   "startedH": 7.39
-  },
-  {
-   "name": "playstation",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-22T07:50:00Z",
-   "active": false,
-   "startedH": 14.22
-  },
-  {
-   "name": "at&t",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-22T06:20:00Z",
-   "active": false,
-   "startedH": 15.72
-  },
-  {
-   "name": "sporting braga",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T06:20:00Z",
-   "active": false,
-   "startedH": 15.72
-  },
-  {
-   "name": "austin reaves",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-22T05:20:00Z",
-   "active": false,
-   "startedH": 16.72
-  },
-  {
-   "name": "kuwait",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-22T05:00:00Z",
-   "active": false,
-   "startedH": 17.06
+   "startedH": 10.82
   }
  ]
 }
