@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-23T23:05:12Z",
+ "fetchedAt": "2026-12-24T03:22:11Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "sismo hoy",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-24T03:10:00Z",
+   "active": true,
+   "startedH": 0.2
+  },
+  {
+   "name": "tiempo de mañana",
+   "vol": "200K+",
+   "inc": 0,
+   "started": "2026-12-24T03:00:00Z",
+   "active": true,
+   "startedH": 0.37
+  },
+  {
+   "name": "weather tomorrow",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-24T03:00:00Z",
+   "active": true,
+   "startedH": 0.37
+  },
+  {
+   "name": "kings - mavericks",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-24T03:00:00Z",
+   "active": true,
+   "startedH": 0.37
+  },
+  {
+   "name": "clippers - warriors",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-24T02:40:00Z",
+   "active": true,
+   "startedH": 0.7
+  },
+  {
+   "name": "mi pobre angelito",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-24T02:30:00Z",
+   "active": true,
+   "startedH": 0.87
+  },
+  {
+   "name": "lda - cartaginés",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-24T02:20:00Z",
+   "active": true,
+   "startedH": 1.04
+  },
+  {
+   "name": "lakers - nuggets",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-24T02:10:00Z",
+   "active": true,
+   "startedH": 1.2
+  },
+  {
+   "name": "accidente pirotecnia",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-24T02:10:00Z",
+   "active": true,
+   "startedH": 1.2
+  },
+  {
+   "name": "celtics",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-24T02:00:00Z",
+   "active": true,
+   "startedH": 1.37
+  },
   {
    "name": "amlo",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-23T22:40:00Z",
-   "active": true,
-   "startedH": 0.42
+   "active": false,
+   "startedH": 4.7
   },
   {
    "name": "s&p 500",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-23T22:30:00Z",
-   "active": true,
-   "startedH": 0.59
+   "active": false,
+   "startedH": 4.87
   },
   {
    "name": "america vs venados",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-23T22:20:00Z",
-   "active": true,
-   "startedH": 0.75
+   "active": false,
+   "startedH": 5.04
   },
   {
    "name": "norovirus",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-23T22:20:00Z",
-   "active": true,
-   "startedH": 0.75
+   "active": false,
+   "startedH": 5.04
   },
   {
    "name": "adria arjona",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-23T22:20:00Z",
-   "active": true,
-   "startedH": 0.75
+   "active": false,
+   "startedH": 5.04
   },
   {
    "name": "juez",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-23T22:10:00Z",
-   "active": true,
-   "startedH": 0.92
+   "active": false,
+   "startedH": 5.2
   },
   {
    "name": "cuesta de enero",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-23T22:00:00Z",
-   "active": true,
-   "startedH": 1.09
+   "active": false,
+   "startedH": 5.37
   },
   {
    "name": "joe russo",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-23T22:00:00Z",
-   "active": true,
-   "startedH": 1.09
+   "active": false,
+   "startedH": 5.37
   },
   {
    "name": "alexis vega",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-23T21:40:00Z",
-   "active": true,
-   "startedH": 1.42
+   "active": false,
+   "startedH": 5.7
   },
   {
    "name": "metrobús",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-23T21:30:00Z",
-   "active": true,
-   "startedH": 1.59
+   "active": false,
+   "startedH": 5.87
   },
   {
    "name": "galatasaray - muş 1984 muşspor",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-23T17:20:00Z",
    "active": false,
-   "startedH": 5.75
+   "startedH": 10.04
   },
   {
    "name": "olympiacos vs aek",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-23T17:20:00Z",
    "active": false,
-   "startedH": 5.75
+   "startedH": 10.04
   },
   {
    "name": "ivan toney",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-23T17:20:00Z",
    "active": false,
-   "startedH": 5.75
+   "startedH": 10.04
   },
   {
    "name": "viva aerobus volaris",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-23T17:00:00Z",
    "active": false,
-   "startedH": 6.09
+   "startedH": 10.37
   },
   {
    "name": "al nassar",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-23T16:50:00Z",
    "active": false,
-   "startedH": 6.25
-  },
-  {
-   "name": "rakan khalid al-ghamdi",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-23T16:20:00Z",
-   "active": false,
-   "startedH": 6.75
-  },
-  {
-   "name": "xerox",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-23T16:20:00Z",
-   "active": false,
-   "startedH": 6.75
-  },
-  {
-   "name": "jason momoa",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-23T16:20:00Z",
-   "active": false,
-   "startedH": 6.75
-  },
-  {
-   "name": "supercopa de arabia saudita",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-23T16:10:00Z",
-   "active": false,
-   "startedH": 6.92
-  },
-  {
-   "name": "alanyaspor - 1461 trabzon fk",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-23T16:10:00Z",
-   "active": false,
-   "startedH": 6.92
-  },
-  {
-   "name": "demi moore",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-23T07:10:00Z",
-   "active": false,
-   "startedH": 15.92
-  },
-  {
-   "name": "flores",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-23T07:10:00Z",
-   "active": false,
-   "startedH": 15.92
-  },
-  {
-   "name": "coronavirus mers cov",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-23T06:40:00Z",
-   "active": false,
-   "startedH": 16.42
-  },
-  {
-   "name": "sorteos lotería nacional",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-23T06:20:00Z",
-   "active": false,
-   "startedH": 16.75
-  },
-  {
-   "name": "navidad",
-   "vol": "50K+",
-   "inc": 0,
-   "started": "2026-12-23T06:10:00Z",
-   "active": false,
-   "startedH": 16.92
+   "startedH": 10.54
   }
  ]
 }
