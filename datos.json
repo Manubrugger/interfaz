@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-24T03:22:11Z",
+ "fetchedAt": "2026-12-24T11:36:08Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "clima para hoy",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-24T11:20:00Z",
+   "active": true,
+   "startedH": 0.27
+  },
+  {
+   "name": "lluvia",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-24T11:10:00Z",
+   "active": true,
+   "startedH": 0.44
+  },
+  {
+   "name": "iphone 16",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-24T09:20:00Z",
+   "active": true,
+   "startedH": 2.27
+  },
+  {
+   "name": "clima mexicali",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-24T08:20:00Z",
+   "active": true,
+   "startedH": 3.27
+  },
+  {
+   "name": "combustible",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-24T07:30:00Z",
+   "active": true,
+   "startedH": 4.1
+  },
+  {
+   "name": "24 de diciembre",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-24T06:50:00Z",
+   "active": true,
+   "startedH": 4.77
+  },
+  {
+   "name": "louis tomlinson",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-24T06:30:00Z",
+   "active": true,
+   "startedH": 5.1
+  },
+  {
+   "name": "que se celebra el 24 de diciembre",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-24T06:20:00Z",
+   "active": true,
+   "startedH": 5.27
+  },
+  {
+   "name": "super luna llena",
+   "vol": "5K+",
+   "inc": 0,
+   "started": "2026-12-24T06:10:00Z",
+   "active": true,
+   "startedH": 5.44
+  },
+  {
+   "name": "estadísticas de jugadores de partidos de clippers contra golden state warriors",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-24T06:00:00Z",
+   "active": true,
+   "startedH": 5.6
+  },
   {
    "name": "sismo hoy",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-24T03:10:00Z",
-   "active": true,
-   "startedH": 0.2
+   "active": false,
+   "startedH": 8.44
   },
   {
    "name": "tiempo de mañana",
    "vol": "200K+",
    "inc": 0,
    "started": "2026-12-24T03:00:00Z",
-   "active": true,
-   "startedH": 0.37
+   "active": false,
+   "startedH": 8.6
   },
   {
    "name": "weather tomorrow",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-24T03:00:00Z",
-   "active": true,
-   "startedH": 0.37
+   "active": false,
+   "startedH": 8.6
   },
   {
    "name": "kings - mavericks",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-24T03:00:00Z",
-   "active": true,
-   "startedH": 0.37
+   "active": false,
+   "startedH": 8.6
   },
   {
    "name": "clippers - warriors",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-24T02:40:00Z",
-   "active": true,
-   "startedH": 0.7
+   "active": false,
+   "startedH": 8.94
   },
   {
    "name": "mi pobre angelito",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-24T02:30:00Z",
-   "active": true,
-   "startedH": 0.87
+   "active": false,
+   "startedH": 9.1
   },
   {
    "name": "lda - cartaginés",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-24T02:20:00Z",
-   "active": true,
-   "startedH": 1.04
+   "active": false,
+   "startedH": 9.27
   },
   {
    "name": "lakers - nuggets",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-24T02:10:00Z",
-   "active": true,
-   "startedH": 1.2
+   "active": false,
+   "startedH": 9.44
   },
   {
    "name": "accidente pirotecnia",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-24T02:10:00Z",
-   "active": true,
-   "startedH": 1.2
+   "active": false,
+   "startedH": 9.44
   },
   {
    "name": "celtics",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-24T02:00:00Z",
-   "active": true,
-   "startedH": 1.37
+   "active": false,
+   "startedH": 9.6
   },
   {
    "name": "amlo",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-23T22:40:00Z",
    "active": false,
-   "startedH": 4.7
+   "startedH": 12.94
   },
   {
    "name": "s&p 500",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-23T22:30:00Z",
    "active": false,
-   "startedH": 4.87
+   "startedH": 13.1
   },
   {
    "name": "america vs venados",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-23T22:20:00Z",
    "active": false,
-   "startedH": 5.04
+   "startedH": 13.27
   },
   {
    "name": "norovirus",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-23T22:20:00Z",
    "active": false,
-   "startedH": 5.04
+   "startedH": 13.27
   },
   {
    "name": "adria arjona",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-23T22:20:00Z",
    "active": false,
-   "startedH": 5.04
-  },
-  {
-   "name": "juez",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-23T22:10:00Z",
-   "active": false,
-   "startedH": 5.2
-  },
-  {
-   "name": "cuesta de enero",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-23T22:00:00Z",
-   "active": false,
-   "startedH": 5.37
-  },
-  {
-   "name": "joe russo",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-23T22:00:00Z",
-   "active": false,
-   "startedH": 5.37
-  },
-  {
-   "name": "alexis vega",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-23T21:40:00Z",
-   "active": false,
-   "startedH": 5.7
-  },
-  {
-   "name": "metrobús",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-23T21:30:00Z",
-   "active": false,
-   "startedH": 5.87
-  },
-  {
-   "name": "galatasaray - muş 1984 muşspor",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-23T17:20:00Z",
-   "active": false,
-   "startedH": 10.04
-  },
-  {
-   "name": "olympiacos vs aek",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-23T17:20:00Z",
-   "active": false,
-   "startedH": 10.04
-  },
-  {
-   "name": "ivan toney",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-23T17:20:00Z",
-   "active": false,
-   "startedH": 10.04
-  },
-  {
-   "name": "viva aerobus volaris",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-23T17:00:00Z",
-   "active": false,
-   "startedH": 10.37
-  },
-  {
-   "name": "al nassar",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-23T16:50:00Z",
-   "active": false,
-   "startedH": 10.54
+   "startedH": 13.27
   }
  ]
 }
