@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-25T06:14:27Z",
+ "fetchedAt": "2026-12-25T14:00:28Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "miguel angel robles actor venezolano",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T12:20:00Z",
+   "active": true,
+   "startedH": 1.67
+  },
+  {
+   "name": "palacio de hierro",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T11:10:00Z",
+   "active": true,
+   "startedH": 2.84
+  },
+  {
+   "name": "f",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T11:10:00Z",
+   "active": true,
+   "startedH": 2.84
+  },
+  {
+   "name": "apple",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T10:30:00Z",
+   "active": true,
+   "startedH": 3.51
+  },
+  {
+   "name": "no",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T10:20:00Z",
+   "active": true,
+   "startedH": 3.67
+  },
+  {
+   "name": "tesla cybercab",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-25T08:50:00Z",
+   "active": true,
+   "startedH": 5.17
+  },
+  {
+   "name": "clima mexicali",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-25T08:00:00Z",
+   "active": true,
+   "startedH": 6.01
+  },
+  {
+   "name": "radio",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T08:00:00Z",
+   "active": true,
+   "startedH": 6.01
+  },
+  {
+   "name": "play store",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-25T07:30:00Z",
+   "active": true,
+   "startedH": 6.51
+  },
+  {
+   "name": "ciberataque",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T07:30:00Z",
+   "active": true,
+   "startedH": 6.51
+  },
   {
    "name": "árbol",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-25T06:00:00Z",
-   "active": true,
-   "startedH": 0.24
+   "active": false,
+   "startedH": 8.01
   },
   {
    "name": "corrupción",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T05:30:00Z",
-   "active": true,
-   "startedH": 0.74
+   "active": false,
+   "startedH": 8.51
   },
   {
    "name": "zac efron",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T05:30:00Z",
-   "active": true,
-   "startedH": 0.74
+   "active": false,
+   "startedH": 8.51
   },
   {
    "name": "dua lipa",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T05:00:00Z",
-   "active": true,
-   "startedH": 1.24
+   "active": false,
+   "startedH": 9.01
   },
   {
    "name": "ricky martin",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T04:50:00Z",
-   "active": true,
-   "startedH": 1.41
+   "active": false,
+   "startedH": 9.17
   },
   {
    "name": "yuri",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T04:50:00Z",
-   "active": true,
-   "startedH": 1.41
+   "active": false,
+   "startedH": 9.17
   },
   {
    "name": "superman",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T04:50:00Z",
-   "active": true,
-   "startedH": 1.41
+   "active": false,
+   "startedH": 9.17
   },
   {
    "name": "horario walmart navidad",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-25T04:30:00Z",
-   "active": true,
-   "startedH": 1.74
+   "active": false,
+   "startedH": 9.51
   },
   {
    "name": "semana santa 2027",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T04:30:00Z",
-   "active": true,
-   "startedH": 1.74
+   "active": false,
+   "startedH": 9.51
   },
   {
    "name": "morena",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-25T04:20:00Z",
-   "active": true,
-   "startedH": 1.91
+   "active": false,
+   "startedH": 9.67
   },
   {
    "name": "china coronavirus mers",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-24T23:20:00Z",
    "active": false,
-   "startedH": 6.91
+   "startedH": 14.67
   },
   {
    "name": "texans vs eagles",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-24T23:20:00Z",
    "active": false,
-   "startedH": 6.91
+   "startedH": 14.67
   },
   {
    "name": "clima cancun",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-24T23:10:00Z",
    "active": false,
-   "startedH": 7.07
+   "startedH": 14.84
   },
   {
    "name": "bayern de múnich",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-24T23:10:00Z",
    "active": false,
-   "startedH": 7.07
+   "startedH": 14.84
   },
   {
    "name": "meghan, duquesa de sussex",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-24T23:00:00Z",
    "active": false,
-   "startedH": 7.24
-  },
-  {
-   "name": "mateo gamarra",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T22:50:00Z",
-   "active": false,
-   "startedH": 7.41
-  },
-  {
-   "name": "nintendo",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T22:30:00Z",
-   "active": false,
-   "startedH": 7.74
-  },
-  {
-   "name": "rescate financiero",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T22:20:00Z",
-   "active": false,
-   "startedH": 7.91
-  },
-  {
-   "name": "promedio industrial dow jones",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T22:10:00Z",
-   "active": false,
-   "startedH": 8.07
-  },
-  {
-   "name": "maxi romero",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-24T22:00:00Z",
-   "active": false,
-   "startedH": 8.24
-  },
-  {
-   "name": "michoacán",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T18:30:00Z",
-   "active": false,
-   "startedH": 11.74
-  },
-  {
-   "name": "pittsburgh steelers",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T18:30:00Z",
-   "active": false,
-   "startedH": 11.74
-  },
-  {
-   "name": "nfl schedule",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T18:30:00Z",
-   "active": false,
-   "startedH": 11.74
-  },
-  {
-   "name": "santiago giménez",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T18:10:00Z",
-   "active": false,
-   "startedH": 12.07
-  },
-  {
-   "name": "lakers contra denver nuggets",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-24T17:40:00Z",
-   "active": false,
-   "startedH": 12.57
+   "startedH": 15.01
   }
  ]
 }
