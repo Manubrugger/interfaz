@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-24T23:30:44Z",
+ "fetchedAt": "2026-12-25T06:14:27Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "árbol",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-25T06:00:00Z",
+   "active": true,
+   "startedH": 0.24
+  },
+  {
+   "name": "corrupción",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T05:30:00Z",
+   "active": true,
+   "startedH": 0.74
+  },
+  {
+   "name": "zac efron",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T05:30:00Z",
+   "active": true,
+   "startedH": 0.74
+  },
+  {
+   "name": "dua lipa",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T05:00:00Z",
+   "active": true,
+   "startedH": 1.24
+  },
+  {
+   "name": "ricky martin",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T04:50:00Z",
+   "active": true,
+   "startedH": 1.41
+  },
+  {
+   "name": "yuri",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T04:50:00Z",
+   "active": true,
+   "startedH": 1.41
+  },
+  {
+   "name": "superman",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T04:50:00Z",
+   "active": true,
+   "startedH": 1.41
+  },
+  {
+   "name": "horario walmart navidad",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-25T04:30:00Z",
+   "active": true,
+   "startedH": 1.74
+  },
+  {
+   "name": "semana santa 2027",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T04:30:00Z",
+   "active": true,
+   "startedH": 1.74
+  },
+  {
+   "name": "morena",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-25T04:20:00Z",
+   "active": true,
+   "startedH": 1.91
+  },
   {
    "name": "china coronavirus mers",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-24T23:20:00Z",
-   "active": true,
-   "startedH": 0.18
+   "active": false,
+   "startedH": 6.91
   },
   {
    "name": "texans vs eagles",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-24T23:20:00Z",
-   "active": true,
-   "startedH": 0.18
+   "active": false,
+   "startedH": 6.91
   },
   {
    "name": "clima cancun",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-24T23:10:00Z",
-   "active": true,
-   "startedH": 0.35
+   "active": false,
+   "startedH": 7.07
   },
   {
    "name": "bayern de múnich",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-24T23:10:00Z",
-   "active": true,
-   "startedH": 0.35
+   "active": false,
+   "startedH": 7.07
   },
   {
    "name": "meghan, duquesa de sussex",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-24T23:00:00Z",
-   "active": true,
-   "startedH": 0.51
+   "active": false,
+   "startedH": 7.24
   },
   {
    "name": "mateo gamarra",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-24T22:50:00Z",
-   "active": true,
-   "startedH": 0.68
+   "active": false,
+   "startedH": 7.41
   },
   {
    "name": "nintendo",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-24T22:30:00Z",
-   "active": true,
-   "startedH": 1.01
+   "active": false,
+   "startedH": 7.74
   },
   {
    "name": "rescate financiero",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-24T22:20:00Z",
-   "active": true,
-   "startedH": 1.18
+   "active": false,
+   "startedH": 7.91
   },
   {
    "name": "promedio industrial dow jones",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-24T22:10:00Z",
-   "active": true,
-   "startedH": 1.35
+   "active": false,
+   "startedH": 8.07
   },
   {
    "name": "maxi romero",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-24T22:00:00Z",
-   "active": true,
-   "startedH": 1.51
+   "active": false,
+   "startedH": 8.24
   },
   {
    "name": "michoacán",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-24T18:30:00Z",
    "active": false,
-   "startedH": 5.01
+   "startedH": 11.74
   },
   {
    "name": "pittsburgh steelers",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-24T18:30:00Z",
    "active": false,
-   "startedH": 5.01
+   "startedH": 11.74
   },
   {
    "name": "nfl schedule",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-24T18:30:00Z",
    "active": false,
-   "startedH": 5.01
+   "startedH": 11.74
   },
   {
    "name": "santiago giménez",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-24T18:10:00Z",
    "active": false,
-   "startedH": 5.35
+   "startedH": 12.07
   },
   {
    "name": "lakers contra denver nuggets",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-24T17:40:00Z",
    "active": false,
-   "startedH": 5.85
-  },
-  {
-   "name": "cena navideña",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T17:40:00Z",
-   "active": false,
-   "startedH": 5.85
-  },
-  {
-   "name": "obituario",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T17:30:00Z",
-   "active": false,
-   "startedH": 6.01
-  },
-  {
-   "name": "beşiktaş - eskişehirspor",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-24T17:20:00Z",
-   "active": false,
-   "startedH": 6.18
-  },
-  {
-   "name": "sharjah fc - al ain",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T17:10:00Z",
-   "active": false,
-   "startedH": 6.35
-  },
-  {
-   "name": "navidad es el 24 o 25",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T16:40:00Z",
-   "active": false,
-   "startedH": 6.85
-  },
-  {
-   "name": "clima para hoy",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T11:20:00Z",
-   "active": false,
-   "startedH": 12.18
-  },
-  {
-   "name": "lluvia",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T11:10:00Z",
-   "active": false,
-   "startedH": 12.35
-  },
-  {
-   "name": "iphone 16",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T09:20:00Z",
-   "active": false,
-   "startedH": 14.18
-  },
-  {
-   "name": "clima mexicali",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-24T08:20:00Z",
-   "active": false,
-   "startedH": 15.18
-  },
-  {
-   "name": "combustible",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T07:30:00Z",
-   "active": false,
-   "startedH": 16.01
+   "startedH": 12.57
   }
  ]
 }
