@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-25T14:00:28Z",
+ "fetchedAt": "2026-12-25T19:54:34Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "amazon usa",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-25T19:30:00Z",
+   "active": true,
+   "startedH": 0.41
+  },
+  {
+   "name": "jalen brunson",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T19:30:00Z",
+   "active": true,
+   "startedH": 0.41
+  },
+  {
+   "name": "blade",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T19:30:00Z",
+   "active": true,
+   "startedH": 0.41
+  },
+  {
+   "name": "pan",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T19:20:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "rome odunze",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T19:20:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "chicago vs packers",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T19:20:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "josh jacobs",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T19:20:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "cine",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T19:20:00Z",
+   "active": true,
+   "startedH": 0.58
+  },
+  {
+   "name": "victor wembanyama",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T19:10:00Z",
+   "active": true,
+   "startedH": 0.74
+  },
+  {
+   "name": "d'andre swift",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-25T19:10:00Z",
+   "active": true,
+   "startedH": 0.74
+  },
   {
    "name": "miguel angel robles actor venezolano",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T12:20:00Z",
-   "active": true,
-   "startedH": 1.67
+   "active": false,
+   "startedH": 7.58
   },
   {
    "name": "palacio de hierro",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T11:10:00Z",
-   "active": true,
-   "startedH": 2.84
+   "active": false,
+   "startedH": 8.74
   },
   {
    "name": "f",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T11:10:00Z",
-   "active": true,
-   "startedH": 2.84
+   "active": false,
+   "startedH": 8.74
   },
   {
    "name": "apple",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T10:30:00Z",
-   "active": true,
-   "startedH": 3.51
+   "active": false,
+   "startedH": 9.41
   },
   {
    "name": "no",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T10:20:00Z",
-   "active": true,
-   "startedH": 3.67
+   "active": false,
+   "startedH": 9.58
   },
   {
    "name": "tesla cybercab",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-25T08:50:00Z",
-   "active": true,
-   "startedH": 5.17
+   "active": false,
+   "startedH": 11.08
   },
   {
    "name": "clima mexicali",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-25T08:00:00Z",
-   "active": true,
-   "startedH": 6.01
+   "active": false,
+   "startedH": 11.91
   },
   {
    "name": "radio",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T08:00:00Z",
-   "active": true,
-   "startedH": 6.01
+   "active": false,
+   "startedH": 11.91
   },
   {
    "name": "play store",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-25T07:30:00Z",
-   "active": true,
-   "startedH": 6.51
+   "active": false,
+   "startedH": 12.41
   },
   {
    "name": "ciberataque",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T07:30:00Z",
-   "active": true,
-   "startedH": 6.51
+   "active": false,
+   "startedH": 12.41
   },
   {
    "name": "árbol",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-25T06:00:00Z",
    "active": false,
-   "startedH": 8.01
+   "startedH": 13.91
   },
   {
    "name": "corrupción",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-25T05:30:00Z",
    "active": false,
-   "startedH": 8.51
+   "startedH": 14.41
   },
   {
    "name": "zac efron",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-25T05:30:00Z",
    "active": false,
-   "startedH": 8.51
+   "startedH": 14.41
   },
   {
    "name": "dua lipa",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-25T05:00:00Z",
    "active": false,
-   "startedH": 9.01
+   "startedH": 14.91
   },
   {
    "name": "ricky martin",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-25T04:50:00Z",
    "active": false,
-   "startedH": 9.17
-  },
-  {
-   "name": "yuri",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T04:50:00Z",
-   "active": false,
-   "startedH": 9.17
-  },
-  {
-   "name": "superman",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-25T04:50:00Z",
-   "active": false,
-   "startedH": 9.17
-  },
-  {
-   "name": "horario walmart navidad",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-25T04:30:00Z",
-   "active": false,
-   "startedH": 9.51
-  },
-  {
-   "name": "semana santa 2027",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T04:30:00Z",
-   "active": false,
-   "startedH": 9.51
-  },
-  {
-   "name": "morena",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-25T04:20:00Z",
-   "active": false,
-   "startedH": 9.67
-  },
-  {
-   "name": "china coronavirus mers",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-24T23:20:00Z",
-   "active": false,
-   "startedH": 14.67
-  },
-  {
-   "name": "texans vs eagles",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T23:20:00Z",
-   "active": false,
-   "startedH": 14.67
-  },
-  {
-   "name": "clima cancun",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-24T23:10:00Z",
-   "active": false,
-   "startedH": 14.84
-  },
-  {
-   "name": "bayern de múnich",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T23:10:00Z",
-   "active": false,
-   "startedH": 14.84
-  },
-  {
-   "name": "meghan, duquesa de sussex",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-24T23:00:00Z",
-   "active": false,
-   "startedH": 15.01
+   "startedH": 15.08
   }
  ]
 }
