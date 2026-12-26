@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-26T18:13:32Z",
+ "fetchedAt": "2026-12-26T21:59:21Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "samaje perine",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T21:50:00Z",
+   "active": true,
+   "startedH": 0.16
+  },
+  {
+   "name": "jazz - pacers",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T21:40:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "cade cowell",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-26T21:40:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "agustín marchesín",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-26T21:30:00Z",
+   "active": true,
+   "startedH": 0.49
+  },
+  {
+   "name": "erling haaland",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T21:00:00Z",
+   "active": true,
+   "startedH": 0.99
+  },
+  {
+   "name": "roberto sandoval castañeda",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-26T20:50:00Z",
+   "active": true,
+   "startedH": 1.16
+  },
+  {
+   "name": "colts - bengals",
+   "vol": "10K+",
+   "inc": 0,
+   "started": "2026-12-26T20:40:00Z",
+   "active": true,
+   "startedH": 1.32
+  },
+  {
+   "name": "estadísticas de newcastle contra manchester city",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-26T20:30:00Z",
+   "active": true,
+   "startedH": 1.49
+  },
+  {
+   "name": "hawks - hornets",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-26T20:20:00Z",
+   "active": true,
+   "startedH": 1.66
+  },
+  {
+   "name": "avión cisterna",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-26T20:10:00Z",
+   "active": true,
+   "startedH": 1.82
+  },
   {
    "name": "wizards - trail blazers",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-26T17:30:00Z",
-   "active": true,
-   "startedH": 0.73
+   "active": false,
+   "startedH": 4.49
   },
   {
    "name": "germán berterame",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T17:20:00Z",
-   "active": true,
-   "startedH": 0.89
+   "active": false,
+   "startedH": 4.66
   },
   {
    "name": "denis villeneuve",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-26T17:20:00Z",
-   "active": true,
-   "startedH": 0.89
+   "active": false,
+   "startedH": 4.66
   },
   {
    "name": "union saint-gilloise",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-26T17:10:00Z",
-   "active": true,
-   "startedH": 1.06
+   "active": false,
+   "startedH": 4.82
   },
   {
    "name": "manchester city vs. hull city",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T17:00:00Z",
-   "active": true,
-   "startedH": 1.23
+   "active": false,
+   "startedH": 4.99
   },
   {
    "name": "liga belga",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T17:00:00Z",
-   "active": true,
-   "startedH": 1.23
+   "active": false,
+   "startedH": 4.99
   },
   {
    "name": "hull city",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-26T16:50:00Z",
-   "active": true,
-   "startedH": 1.39
+   "active": false,
+   "startedH": 5.16
   },
   {
    "name": "leicester city - afc wimbledon",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-26T16:50:00Z",
-   "active": true,
-   "startedH": 1.39
+   "active": false,
+   "startedH": 5.16
   },
   {
    "name": "hull city - liverpool",
    "vol": "10K+",
    "inc": 0,
    "started": "2026-12-26T16:40:00Z",
-   "active": true,
-   "startedH": 1.56
+   "active": false,
+   "startedH": 5.32
   },
   {
    "name": "newcastle vs manchester city",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T16:40:00Z",
-   "active": true,
-   "startedH": 1.56
+   "active": false,
+   "startedH": 5.32
   },
   {
    "name": "apagón eléctrico",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-26T12:40:00Z",
    "active": false,
-   "startedH": 5.56
+   "startedH": 9.32
   },
   {
    "name": "grupo bronco muerte",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-26T12:10:00Z",
    "active": false,
-   "startedH": 6.06
+   "startedH": 9.82
   },
   {
    "name": "aston villa - leeds",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-26T11:50:00Z",
    "active": false,
-   "startedH": 6.39
+   "startedH": 10.16
   },
   {
    "name": "peso mexicano",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-26T11:40:00Z",
    "active": false,
-   "startedH": 6.56
+   "startedH": 10.32
   },
   {
    "name": "championship",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-26T09:00:00Z",
    "active": false,
-   "startedH": 9.23
-  },
-  {
-   "name": "cuba",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-26T07:40:00Z",
-   "active": false,
-   "startedH": 10.56
-  },
-  {
-   "name": "alud",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-26T07:40:00Z",
-   "active": false,
-   "startedH": 10.56
-  },
-  {
-   "name": "christa pike",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-26T07:10:00Z",
-   "active": false,
-   "startedH": 11.06
-  },
-  {
-   "name": "leeds vs. fulham",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-26T07:10:00Z",
-   "active": false,
-   "startedH": 11.06
-  },
-  {
-   "name": "jennifer lawrence",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-26T06:40:00Z",
-   "active": false,
-   "startedH": 11.56
-  },
-  {
-   "name": "hoy no circula 26 de diciembre 2026",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-26T05:30:00Z",
-   "active": false,
-   "startedH": 12.73
-  },
-  {
-   "name": "aston villa vs leeds",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-26T05:20:00Z",
-   "active": false,
-   "startedH": 12.89
-  },
-  {
-   "name": "buque de guerra",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-26T04:40:00Z",
-   "active": false,
-   "startedH": 13.56
-  },
-  {
-   "name": "stephen curry",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-26T04:30:00Z",
-   "active": false,
-   "startedH": 13.73
-  },
-  {
-   "name": "liverpool horario navidad",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-26T04:10:00Z",
-   "active": false,
-   "startedH": 14.06
+   "startedH": 12.99
   }
  ]
 }
