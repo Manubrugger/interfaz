@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-26T06:01:51Z",
+ "fetchedAt": "2026-12-26T13:16:06Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "apagón eléctrico",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-26T12:40:00Z",
+   "active": true,
+   "startedH": 0.6
+  },
+  {
+   "name": "grupo bronco muerte",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T12:10:00Z",
+   "active": true,
+   "startedH": 1.1
+  },
+  {
+   "name": "aston villa - leeds",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-26T11:50:00Z",
+   "active": true,
+   "startedH": 1.44
+  },
+  {
+   "name": "peso mexicano",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-26T11:40:00Z",
+   "active": true,
+   "startedH": 1.6
+  },
+  {
+   "name": "championship",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T09:00:00Z",
+   "active": true,
+   "startedH": 4.27
+  },
+  {
+   "name": "cuba",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-26T07:40:00Z",
+   "active": true,
+   "startedH": 5.6
+  },
+  {
+   "name": "alud",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-26T07:40:00Z",
+   "active": true,
+   "startedH": 5.6
+  },
+  {
+   "name": "christa pike",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T07:10:00Z",
+   "active": true,
+   "startedH": 6.1
+  },
+  {
+   "name": "leeds vs. fulham",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-26T07:10:00Z",
+   "active": true,
+   "startedH": 6.1
+  },
+  {
+   "name": "jennifer lawrence",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T06:40:00Z",
+   "active": true,
+   "startedH": 6.6
+  },
   {
    "name": "hoy no circula 26 de diciembre 2026",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-26T05:30:00Z",
-   "active": true,
-   "startedH": 0.53
+   "active": false,
+   "startedH": 7.77
   },
   {
    "name": "aston villa vs leeds",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-26T05:20:00Z",
-   "active": true,
-   "startedH": 0.7
+   "active": false,
+   "startedH": 7.94
   },
   {
    "name": "buque de guerra",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-26T04:40:00Z",
-   "active": true,
-   "startedH": 1.36
+   "active": false,
+   "startedH": 8.6
   },
   {
    "name": "stephen curry",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-26T04:30:00Z",
-   "active": true,
-   "startedH": 1.53
+   "active": false,
+   "startedH": 8.77
   },
   {
    "name": "liverpool horario navidad",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-26T04:10:00Z",
-   "active": true,
-   "startedH": 1.86
+   "active": false,
+   "startedH": 9.1
   },
   {
    "name": "irina baeva",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T04:00:00Z",
-   "active": true,
-   "startedH": 2.03
+   "active": false,
+   "startedH": 9.27
   },
   {
    "name": "sismos cdmx",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-26T04:00:00Z",
-   "active": true,
-   "startedH": 2.03
+   "active": false,
+   "startedH": 9.27
   },
   {
    "name": "cooper kupp",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T03:40:00Z",
-   "active": true,
-   "startedH": 2.36
+   "active": false,
+   "startedH": 9.6
   },
   {
    "name": "kyren williams",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-26T03:40:00Z",
-   "active": true,
-   "startedH": 2.36
+   "active": false,
+   "startedH": 9.6
   },
   {
    "name": "maría victoria",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-26T03:20:00Z",
-   "active": true,
-   "startedH": 2.7
+   "active": false,
+   "startedH": 9.94
   },
   {
    "name": "tyrese maxey",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-26T00:00:00Z",
    "active": false,
-   "startedH": 6.03
+   "startedH": 13.27
   },
   {
    "name": "pat bryant",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-26T00:00:00Z",
    "active": false,
-   "startedH": 6.03
+   "startedH": 13.27
   },
   {
    "name": "jaylen brown",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-25T23:10:00Z",
    "active": false,
-   "startedH": 6.86
+   "startedH": 14.1
   },
   {
    "name": "quentin grimes",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-25T22:30:00Z",
    "active": false,
-   "startedH": 7.53
+   "startedH": 14.77
   },
   {
    "name": "james cook",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-25T22:30:00Z",
    "active": false,
-   "startedH": 7.53
-  },
-  {
-   "name": "ucrania",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-25T22:20:00Z",
-   "active": false,
-   "startedH": 7.7
-  },
-  {
-   "name": "jonah coleman",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T22:20:00Z",
-   "active": false,
-   "startedH": 7.7
-  },
-  {
-   "name": "emma watson",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T21:40:00Z",
-   "active": false,
-   "startedH": 8.36
-  },
-  {
-   "name": "hailee steinfeld",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T21:40:00Z",
-   "active": false,
-   "startedH": 8.36
-  },
-  {
-   "name": "bills",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-25T21:20:00Z",
-   "active": false,
-   "startedH": 8.7
-  },
-  {
-   "name": "amazon usa",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-25T19:30:00Z",
-   "active": false,
-   "startedH": 10.53
-  },
-  {
-   "name": "jalen brunson",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-25T19:30:00Z",
-   "active": false,
-   "startedH": 10.53
-  },
-  {
-   "name": "blade",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-25T19:30:00Z",
-   "active": false,
-   "startedH": 10.53
-  },
-  {
-   "name": "pan",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T19:20:00Z",
-   "active": false,
-   "startedH": 10.7
-  },
-  {
-   "name": "rome odunze",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T19:20:00Z",
-   "active": false,
-   "startedH": 10.7
+   "startedH": 14.77
   }
  ]
 }
