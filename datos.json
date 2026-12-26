@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-26T13:16:06Z",
+ "fetchedAt": "2026-12-26T18:13:32Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "wizards - trail blazers",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-26T17:30:00Z",
+   "active": true,
+   "startedH": 0.73
+  },
+  {
+   "name": "germán berterame",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T17:20:00Z",
+   "active": true,
+   "startedH": 0.89
+  },
+  {
+   "name": "denis villeneuve",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-26T17:20:00Z",
+   "active": true,
+   "startedH": 0.89
+  },
+  {
+   "name": "union saint-gilloise",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-26T17:10:00Z",
+   "active": true,
+   "startedH": 1.06
+  },
+  {
+   "name": "manchester city vs. hull city",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T17:00:00Z",
+   "active": true,
+   "startedH": 1.23
+  },
+  {
+   "name": "liga belga",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T17:00:00Z",
+   "active": true,
+   "startedH": 1.23
+  },
+  {
+   "name": "hull city",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-26T16:50:00Z",
+   "active": true,
+   "startedH": 1.39
+  },
+  {
+   "name": "leicester city - afc wimbledon",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-26T16:50:00Z",
+   "active": true,
+   "startedH": 1.39
+  },
+  {
+   "name": "hull city - liverpool",
+   "vol": "10K+",
+   "inc": 0,
+   "started": "2026-12-26T16:40:00Z",
+   "active": true,
+   "startedH": 1.56
+  },
+  {
+   "name": "newcastle vs manchester city",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-26T16:40:00Z",
+   "active": true,
+   "startedH": 1.56
+  },
   {
    "name": "apagón eléctrico",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-26T12:40:00Z",
-   "active": true,
-   "startedH": 0.6
+   "active": false,
+   "startedH": 5.56
   },
   {
    "name": "grupo bronco muerte",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T12:10:00Z",
-   "active": true,
-   "startedH": 1.1
+   "active": false,
+   "startedH": 6.06
   },
   {
    "name": "aston villa - leeds",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-26T11:50:00Z",
-   "active": true,
-   "startedH": 1.44
+   "active": false,
+   "startedH": 6.39
   },
   {
    "name": "peso mexicano",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-26T11:40:00Z",
-   "active": true,
-   "startedH": 1.6
+   "active": false,
+   "startedH": 6.56
   },
   {
    "name": "championship",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T09:00:00Z",
-   "active": true,
-   "startedH": 4.27
+   "active": false,
+   "startedH": 9.23
   },
   {
    "name": "cuba",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-26T07:40:00Z",
-   "active": true,
-   "startedH": 5.6
+   "active": false,
+   "startedH": 10.56
   },
   {
    "name": "alud",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-26T07:40:00Z",
-   "active": true,
-   "startedH": 5.6
+   "active": false,
+   "startedH": 10.56
   },
   {
    "name": "christa pike",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T07:10:00Z",
-   "active": true,
-   "startedH": 6.1
+   "active": false,
+   "startedH": 11.06
   },
   {
    "name": "leeds vs. fulham",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-26T07:10:00Z",
-   "active": true,
-   "startedH": 6.1
+   "active": false,
+   "startedH": 11.06
   },
   {
    "name": "jennifer lawrence",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-26T06:40:00Z",
-   "active": true,
-   "startedH": 6.6
+   "active": false,
+   "startedH": 11.56
   },
   {
    "name": "hoy no circula 26 de diciembre 2026",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-26T05:30:00Z",
    "active": false,
-   "startedH": 7.77
+   "startedH": 12.73
   },
   {
    "name": "aston villa vs leeds",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-26T05:20:00Z",
    "active": false,
-   "startedH": 7.94
+   "startedH": 12.89
   },
   {
    "name": "buque de guerra",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-26T04:40:00Z",
    "active": false,
-   "startedH": 8.6
+   "startedH": 13.56
   },
   {
    "name": "stephen curry",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-26T04:30:00Z",
    "active": false,
-   "startedH": 8.77
+   "startedH": 13.73
   },
   {
    "name": "liverpool horario navidad",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-26T04:10:00Z",
    "active": false,
-   "startedH": 9.1
-  },
-  {
-   "name": "irina baeva",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-26T04:00:00Z",
-   "active": false,
-   "startedH": 9.27
-  },
-  {
-   "name": "sismos cdmx",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-26T04:00:00Z",
-   "active": false,
-   "startedH": 9.27
-  },
-  {
-   "name": "cooper kupp",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-26T03:40:00Z",
-   "active": false,
-   "startedH": 9.6
-  },
-  {
-   "name": "kyren williams",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-26T03:40:00Z",
-   "active": false,
-   "startedH": 9.6
-  },
-  {
-   "name": "maría victoria",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-26T03:20:00Z",
-   "active": false,
-   "startedH": 9.94
-  },
-  {
-   "name": "tyrese maxey",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-26T00:00:00Z",
-   "active": false,
-   "startedH": 13.27
-  },
-  {
-   "name": "pat bryant",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-26T00:00:00Z",
-   "active": false,
-   "startedH": 13.27
-  },
-  {
-   "name": "jaylen brown",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-25T23:10:00Z",
-   "active": false,
-   "startedH": 14.1
-  },
-  {
-   "name": "quentin grimes",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-25T22:30:00Z",
-   "active": false,
-   "startedH": 14.77
-  },
-  {
-   "name": "james cook",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T22:30:00Z",
-   "active": false,
-   "startedH": 14.77
+   "startedH": 14.06
   }
  ]
 }
