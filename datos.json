@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-25T19:54:34Z",
+ "fetchedAt": "2026-12-26T00:07:57Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "tyrese maxey",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-26T00:00:00Z",
+   "active": true,
+   "startedH": 0.13
+  },
+  {
+   "name": "pat bryant",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-26T00:00:00Z",
+   "active": true,
+   "startedH": 0.13
+  },
+  {
+   "name": "jaylen brown",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-25T23:10:00Z",
+   "active": true,
+   "startedH": 0.97
+  },
+  {
+   "name": "quentin grimes",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-25T22:30:00Z",
+   "active": true,
+   "startedH": 1.63
+  },
+  {
+   "name": "james cook",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T22:30:00Z",
+   "active": true,
+   "startedH": 1.63
+  },
+  {
+   "name": "ucrania",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-25T22:20:00Z",
+   "active": true,
+   "startedH": 1.8
+  },
+  {
+   "name": "jonah coleman",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T22:20:00Z",
+   "active": true,
+   "startedH": 1.8
+  },
+  {
+   "name": "emma watson",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T21:40:00Z",
+   "active": true,
+   "startedH": 2.47
+  },
+  {
+   "name": "hailee steinfeld",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-25T21:40:00Z",
+   "active": true,
+   "startedH": 2.47
+  },
+  {
+   "name": "bills",
+   "vol": "5K+",
+   "inc": 0,
+   "started": "2026-12-25T21:20:00Z",
+   "active": true,
+   "startedH": 2.8
+  },
   {
    "name": "amazon usa",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-25T19:30:00Z",
-   "active": true,
-   "startedH": 0.41
+   "active": false,
+   "startedH": 4.63
   },
   {
    "name": "jalen brunson",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T19:30:00Z",
-   "active": true,
-   "startedH": 0.41
+   "active": false,
+   "startedH": 4.63
   },
   {
    "name": "blade",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T19:30:00Z",
-   "active": true,
-   "startedH": 0.41
+   "active": false,
+   "startedH": 4.63
   },
   {
    "name": "pan",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T19:20:00Z",
-   "active": true,
-   "startedH": 0.58
+   "active": false,
+   "startedH": 4.8
   },
   {
    "name": "rome odunze",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-25T19:20:00Z",
-   "active": true,
-   "startedH": 0.58
+   "active": false,
+   "startedH": 4.8
   },
   {
    "name": "chicago vs packers",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T19:20:00Z",
-   "active": true,
-   "startedH": 0.58
+   "active": false,
+   "startedH": 4.8
   },
   {
    "name": "josh jacobs",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T19:20:00Z",
-   "active": true,
-   "startedH": 0.58
+   "active": false,
+   "startedH": 4.8
   },
   {
    "name": "cine",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T19:20:00Z",
-   "active": true,
-   "startedH": 0.58
+   "active": false,
+   "startedH": 4.8
   },
   {
    "name": "victor wembanyama",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-25T19:10:00Z",
-   "active": true,
-   "startedH": 0.74
+   "active": false,
+   "startedH": 4.97
   },
   {
    "name": "d'andre swift",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-25T19:10:00Z",
-   "active": true,
-   "startedH": 0.74
+   "active": false,
+   "startedH": 4.97
   },
   {
    "name": "miguel angel robles actor venezolano",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-25T12:20:00Z",
    "active": false,
-   "startedH": 7.58
+   "startedH": 11.8
   },
   {
    "name": "palacio de hierro",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-25T11:10:00Z",
    "active": false,
-   "startedH": 8.74
+   "startedH": 12.97
   },
   {
    "name": "f",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-25T11:10:00Z",
    "active": false,
-   "startedH": 8.74
+   "startedH": 12.97
   },
   {
    "name": "apple",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-25T10:30:00Z",
    "active": false,
-   "startedH": 9.41
+   "startedH": 13.63
   },
   {
    "name": "no",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-25T10:20:00Z",
    "active": false,
-   "startedH": 9.58
-  },
-  {
-   "name": "tesla cybercab",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-25T08:50:00Z",
-   "active": false,
-   "startedH": 11.08
-  },
-  {
-   "name": "clima mexicali",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-25T08:00:00Z",
-   "active": false,
-   "startedH": 11.91
-  },
-  {
-   "name": "radio",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-25T08:00:00Z",
-   "active": false,
-   "startedH": 11.91
-  },
-  {
-   "name": "play store",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-25T07:30:00Z",
-   "active": false,
-   "startedH": 12.41
-  },
-  {
-   "name": "ciberataque",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T07:30:00Z",
-   "active": false,
-   "startedH": 12.41
-  },
-  {
-   "name": "árbol",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-25T06:00:00Z",
-   "active": false,
-   "startedH": 13.91
-  },
-  {
-   "name": "corrupción",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T05:30:00Z",
-   "active": false,
-   "startedH": 14.41
-  },
-  {
-   "name": "zac efron",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-25T05:30:00Z",
-   "active": false,
-   "startedH": 14.41
-  },
-  {
-   "name": "dua lipa",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-25T05:00:00Z",
-   "active": false,
-   "startedH": 14.91
-  },
-  {
-   "name": "ricky martin",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-25T04:50:00Z",
-   "active": false,
-   "startedH": 15.08
+   "startedH": 13.8
   }
  ]
 }
