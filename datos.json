@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-27T08:55:42Z",
+ "fetchedAt": "2026-12-27T16:17:21Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "49ers vs chiefs",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-27T16:10:00Z",
+   "active": true,
+   "startedH": 0.12
+  },
+  {
+   "name": "crystal palace vs. manchester united",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-27T16:00:00Z",
+   "active": true,
+   "startedH": 0.29
+  },
+  {
+   "name": "estados unidos",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-27T15:50:00Z",
+   "active": true,
+   "startedH": 0.46
+  },
+  {
+   "name": "manchester united - nottingham forest",
+   "vol": "10K+",
+   "inc": 0,
+   "started": "2026-12-27T15:40:00Z",
+   "active": true,
+   "startedH": 0.62
+  },
+  {
+   "name": "entella vs benevento",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-27T15:40:00Z",
+   "active": true,
+   "startedH": 0.62
+  },
+  {
+   "name": "frank ocean",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-27T15:40:00Z",
+   "active": true,
+   "startedH": 0.62
+  },
+  {
+   "name": "evangelio hoy",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-27T15:40:00Z",
+   "active": true,
+   "startedH": 0.62
+  },
+  {
+   "name": "santa clara vs",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-27T15:30:00Z",
+   "active": true,
+   "startedH": 0.79
+  },
+  {
+   "name": "joão pedro",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-27T15:20:00Z",
+   "active": true,
+   "startedH": 0.96
+  },
+  {
+   "name": "al-nassr - al wasl",
+   "vol": "10K+",
+   "inc": 0,
+   "started": "2026-12-27T15:10:00Z",
+   "active": true,
+   "startedH": 1.12
+  },
   {
    "name": "pensión bienestar adultos mayores",
    "vol": "5K+",
    "inc": 0,
    "started": "2026-12-27T08:30:00Z",
-   "active": true,
-   "startedH": 0.43
+   "active": false,
+   "startedH": 7.79
   },
   {
    "name": "melbourne city - auckland football club",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-27T07:50:00Z",
-   "active": true,
-   "startedH": 1.1
+   "active": false,
+   "startedH": 8.46
   },
   {
    "name": "pastelerías esperanza",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-27T05:50:00Z",
-   "active": true,
-   "startedH": 3.1
+   "active": false,
+   "startedH": 10.46
   },
   {
    "name": "ejército",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-27T05:00:00Z",
-   "active": true,
-   "startedH": 3.93
+   "active": false,
+   "startedH": 11.29
   },
   {
    "name": "club necaxa",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-27T04:50:00Z",
-   "active": true,
-   "startedH": 4.1
+   "active": false,
+   "startedH": 11.46
   },
   {
    "name": "nfl playoff picture",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-27T04:50:00Z",
-   "active": true,
-   "startedH": 4.1
+   "active": false,
+   "startedH": 11.46
   },
   {
    "name": "ozempic",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-27T04:20:00Z",
-   "active": true,
-   "startedH": 4.6
+   "active": false,
+   "startedH": 11.96
   },
   {
    "name": "luna de hoy",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-27T03:50:00Z",
-   "active": true,
-   "startedH": 5.1
+   "active": false,
+   "startedH": 12.46
   },
   {
    "name": "stefon diggs",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-27T03:40:00Z",
-   "active": true,
-   "startedH": 5.26
+   "active": false,
+   "startedH": 12.62
   },
   {
    "name": "seguridad privada",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-27T03:30:00Z",
-   "active": true,
-   "startedH": 5.43
+   "active": false,
+   "startedH": 12.79
   },
   {
    "name": "kirk cousins",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-27T01:30:00Z",
    "active": false,
-   "startedH": 7.43
+   "startedH": 14.79
   },
   {
    "name": "aaron jones",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-27T01:30:00Z",
    "active": false,
-   "startedH": 7.43
+   "startedH": 14.79
   },
   {
    "name": "frente frío 15",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-27T01:00:00Z",
    "active": false,
-   "startedH": 7.93
+   "startedH": 15.29
   },
   {
    "name": "zara rebajas",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-27T01:00:00Z",
    "active": false,
-   "startedH": 7.93
+   "startedH": 15.29
   },
   {
    "name": "vikings vs. commanders",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-27T00:50:00Z",
    "active": false,
-   "startedH": 8.1
-  },
-  {
-   "name": "playstation",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-27T00:50:00Z",
-   "active": false,
-   "startedH": 8.1
-  },
-  {
-   "name": "nhl",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-27T00:50:00Z",
-   "active": false,
-   "startedH": 8.1
-  },
-  {
-   "name": "canelo álvarez",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-27T00:50:00Z",
-   "active": false,
-   "startedH": 8.1
-  },
-  {
-   "name": "mavericks - suns",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-27T00:40:00Z",
-   "active": false,
-   "startedH": 8.26
-  },
-  {
-   "name": "club de futbol cruz azul femenil",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-27T00:40:00Z",
-   "active": false,
-   "startedH": 8.26
-  },
-  {
-   "name": "samaje perine",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-26T21:50:00Z",
-   "active": false,
-   "startedH": 11.1
-  },
-  {
-   "name": "jazz - pacers",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-26T21:40:00Z",
-   "active": false,
-   "startedH": 11.26
-  },
-  {
-   "name": "cade cowell",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-26T21:40:00Z",
-   "active": false,
-   "startedH": 11.26
-  },
-  {
-   "name": "agustín marchesín",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-26T21:30:00Z",
-   "active": false,
-   "startedH": 11.43
-  },
-  {
-   "name": "erling haaland",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-26T21:00:00Z",
-   "active": false,
-   "startedH": 11.93
+   "startedH": 15.46
   }
  ]
 }
