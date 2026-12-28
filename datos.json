@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-28T02:11:53Z",
+ "fetchedAt": "2026-12-28T09:53:40Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "sydney fc",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-28T08:20:00Z",
+   "active": true,
+   "startedH": 1.56
+  },
+  {
+   "name": "ataque a cuba",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-28T08:10:00Z",
+   "active": true,
+   "startedH": 1.73
+  },
+  {
+   "name": "sismológico nacional sismo hoy",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-28T08:00:00Z",
+   "active": true,
+   "startedH": 1.89
+  },
+  {
+   "name": "cuando pagan la pensión del imss de enero 2027",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-28T05:30:00Z",
+   "active": true,
+   "startedH": 4.39
+  },
+  {
+   "name": "luna de hoy",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-28T05:10:00Z",
+   "active": true,
+   "startedH": 4.73
+  },
+  {
+   "name": "chivas femenil",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-28T05:10:00Z",
+   "active": true,
+   "startedH": 4.73
+  },
+  {
+   "name": "27 de diciembre",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-28T04:50:00Z",
+   "active": true,
+   "startedH": 5.06
+  },
+  {
+   "name": "j.k. dobbins",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-28T04:50:00Z",
+   "active": true,
+   "startedH": 5.06
+  },
+  {
+   "name": "fray tormenta",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-28T04:40:00Z",
+   "active": true,
+   "startedH": 5.23
+  },
+  {
+   "name": "anne hathaway",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2026-12-28T04:30:00Z",
+   "active": true,
+   "startedH": 5.39
+  },
   {
    "name": "dallas cowboys contra jacksonville jaguars",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-28T01:50:00Z",
-   "active": true,
-   "startedH": 0.36
+   "active": false,
+   "startedH": 8.06
   },
   {
    "name": "clippers - 76ers",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-28T01:50:00Z",
-   "active": true,
-   "startedH": 0.36
+   "active": false,
+   "startedH": 8.06
   },
   {
    "name": "bhayshul tuten",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-28T01:50:00Z",
-   "active": true,
-   "startedH": 0.36
+   "active": false,
+   "startedH": 8.06
   },
   {
    "name": "parker washington",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-28T01:40:00Z",
-   "active": true,
-   "startedH": 0.53
+   "active": false,
+   "startedH": 8.23
   },
   {
    "name": "dak prescott",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-28T01:40:00Z",
-   "active": true,
-   "startedH": 0.53
+   "active": false,
+   "startedH": 8.23
   },
   {
    "name": "amlo",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-28T01:30:00Z",
-   "active": true,
-   "startedH": 0.7
+   "active": false,
+   "startedH": 8.39
   },
   {
    "name": "tijuana",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-28T01:20:00Z",
-   "active": true,
-   "startedH": 0.86
+   "active": false,
+   "startedH": 8.56
   },
   {
    "name": "trevor lawrence",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-28T01:20:00Z",
-   "active": true,
-   "startedH": 0.86
+   "active": false,
+   "startedH": 8.56
   },
   {
    "name": "lakers - grizzlies",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-28T01:10:00Z",
-   "active": true,
-   "startedH": 1.03
+   "active": false,
+   "startedH": 8.73
   },
   {
    "name": "canelo álvarez",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-28T01:00:00Z",
-   "active": true,
-   "startedH": 1.2
+   "active": false,
+   "startedH": 8.89
   },
   {
    "name": "kansas city chiefs contra 49ers",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-27T21:10:00Z",
    "active": false,
-   "startedH": 5.03
+   "startedH": 12.73
   },
   {
    "name": "springer nature",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-27T21:00:00Z",
    "active": false,
-   "startedH": 5.2
+   "startedH": 12.89
   },
   {
    "name": "chiefs - 49ers",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-27T20:40:00Z",
    "active": false,
-   "startedH": 5.53
+   "startedH": 13.23
   },
   {
    "name": "drew allar",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-27T20:40:00Z",
    "active": false,
-   "startedH": 5.53
+   "startedH": 13.23
   },
   {
    "name": "muere mujer en forum buenavista",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-27T20:40:00Z",
    "active": false,
-   "startedH": 5.53
-  },
-  {
-   "name": "grand theft auto vi",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-27T20:40:00Z",
-   "active": false,
-   "startedH": 5.53
-  },
-  {
-   "name": "raiders - titans",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-27T20:20:00Z",
-   "active": false,
-   "startedH": 5.86
-  },
-  {
-   "name": "rockets - thunder",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-27T20:00:00Z",
-   "active": false,
-   "startedH": 6.2
-  },
-  {
-   "name": "patriotas",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-27T20:00:00Z",
-   "active": false,
-   "startedH": 6.2
-  },
-  {
-   "name": "resultados del chispazo",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-27T20:00:00Z",
-   "active": false,
-   "startedH": 6.2
-  },
-  {
-   "name": "49ers vs chiefs",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-27T16:10:00Z",
-   "active": false,
-   "startedH": 10.03
-  },
-  {
-   "name": "crystal palace vs. manchester united",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-27T16:00:00Z",
-   "active": false,
-   "startedH": 10.2
-  },
-  {
-   "name": "estados unidos",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-27T15:50:00Z",
-   "active": false,
-   "startedH": 10.36
-  },
-  {
-   "name": "manchester united - nottingham forest",
-   "vol": "10K+",
-   "inc": 0,
-   "started": "2026-12-27T15:40:00Z",
-   "active": false,
-   "startedH": 10.53
-  },
-  {
-   "name": "entella vs benevento",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-27T15:40:00Z",
-   "active": false,
-   "startedH": 10.53
+   "startedH": 13.23
   }
  ]
 }
