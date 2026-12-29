@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-29T12:40:38Z",
+ "fetchedAt": "2026-12-29T20:49:20Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "primetime",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-29T20:40:00Z",
+   "active": true,
+   "startedH": 0.16
+  },
+  {
+   "name": "julian herranz cardenal",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-29T20:30:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "charalampos kostoulas",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-29T20:30:00Z",
+   "active": true,
+   "startedH": 0.32
+  },
+  {
+   "name": "gerónimo rulli",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-29T20:20:00Z",
+   "active": true,
+   "startedH": 0.49
+  },
+  {
+   "name": "wolves",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-29T20:20:00Z",
+   "active": true,
+   "startedH": 0.49
+  },
+  {
+   "name": "omar marmoush",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-29T20:00:00Z",
+   "active": true,
+   "startedH": 0.82
+  },
+  {
+   "name": "apagon masivo cfe",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-29T19:50:00Z",
+   "active": true,
+   "startedH": 0.99
+  },
+  {
+   "name": "southampton - west ham",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-29T19:40:00Z",
+   "active": true,
+   "startedH": 1.16
+  },
+  {
+   "name": "new york cosmos",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-29T19:40:00Z",
+   "active": true,
+   "startedH": 1.16
+  },
+  {
+   "name": "everton - manchester city",
+   "vol": "20K+",
+   "inc": 0,
+   "started": "2026-12-29T19:30:00Z",
+   "active": true,
+   "startedH": 1.32
+  },
   {
    "name": "meteorología",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-29T11:30:00Z",
-   "active": true,
-   "startedH": 1.18
+   "active": false,
+   "startedH": 9.32
   },
   {
    "name": "año escolar",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-29T07:40:00Z",
-   "active": true,
-   "startedH": 5.01
+   "active": false,
+   "startedH": 13.16
   },
   {
    "name": "ascenso y descenso",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-29T07:40:00Z",
-   "active": true,
-   "startedH": 5.01
+   "active": false,
+   "startedH": 13.16
   },
   {
    "name": "ofertas walmart martes de frescura",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-29T07:10:00Z",
-   "active": true,
-   "startedH": 5.51
+   "active": false,
+   "startedH": 13.66
   },
   {
    "name": "gilda mendez",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-29T06:20:00Z",
-   "active": true,
-   "startedH": 6.34
+   "active": false,
+   "startedH": 14.49
   },
   {
    "name": "estadísticas de jugadores de partidos de denver nuggets contra timberwolves",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-29T06:00:00Z",
-   "active": true,
-   "startedH": 6.68
+   "active": false,
+   "startedH": 14.82
   },
   {
    "name": "tottenham vs brighton",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-29T05:20:00Z",
-   "active": true,
-   "startedH": 7.34
+   "active": false,
+   "startedH": 15.49
   },
   {
    "name": "everton vs manchester city",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-29T05:20:00Z",
-   "active": true,
-   "startedH": 7.34
+   "active": false,
+   "startedH": 15.49
   },
   {
    "name": "clima ensenada",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-29T05:00:00Z",
-   "active": true,
-   "startedH": 7.68
+   "active": false,
+   "startedH": 15.82
   },
   {
    "name": "vengadores secret wars",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-29T04:40:00Z",
-   "active": true,
-   "startedH": 8.01
+   "active": false,
+   "startedH": 16.16
   },
   {
    "name": "actor",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-29T03:30:00Z",
    "active": false,
-   "startedH": 9.18
+   "startedH": 17.32
   },
   {
    "name": "méxico",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-29T03:20:00Z",
    "active": false,
-   "startedH": 9.34
+   "startedH": 17.49
   },
   {
    "name": "payton pritchard",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-29T03:20:00Z",
    "active": false,
-   "startedH": 9.34
+   "startedH": 17.49
   },
   {
    "name": "jayson tatum",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-29T03:20:00Z",
    "active": false,
-   "startedH": 9.34
+   "startedH": 17.49
   },
   {
    "name": "brandon williams",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-29T03:00:00Z",
    "active": false,
-   "startedH": 9.68
-  },
-  {
-   "name": "lily collins",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-29T03:00:00Z",
-   "active": false,
-   "startedH": 9.68
-  },
-  {
-   "name": "nuggets - timberwolves",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-29T02:50:00Z",
-   "active": false,
-   "startedH": 9.84
-  },
-  {
-   "name": "unicornio negro",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2026-12-29T02:30:00Z",
-   "active": false,
-   "startedH": 10.18
-  },
-  {
-   "name": "detroit lions contra new york giants",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-29T02:30:00Z",
-   "active": false,
-   "startedH": 10.18
-  },
-  {
-   "name": "amon-ra st. brown",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-29T02:30:00Z",
-   "active": false,
-   "startedH": 10.18
-  },
-  {
-   "name": "secretario",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-28T20:30:00Z",
-   "active": false,
-   "startedH": 16.18
-  },
-  {
-   "name": "empresario",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-28T20:30:00Z",
-   "active": false,
-   "startedH": 16.18
-  },
-  {
-   "name": "iván tona",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-28T20:30:00Z",
-   "active": false,
-   "startedH": 16.18
-  },
-  {
-   "name": "porto vs",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-28T20:20:00Z",
-   "active": false,
-   "startedH": 16.34
-  },
-  {
-   "name": "porto vs nacional",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-28T20:20:00Z",
-   "active": false,
-   "startedH": 16.34
+   "startedH": 17.82
   }
  ]
 }
