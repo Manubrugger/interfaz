@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-30T09:25:30Z",
+ "fetchedAt": "2026-12-30T17:42:12Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "paola santoy",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-30T17:30:00Z",
+   "active": true,
+   "startedH": 0.2
+  },
+  {
+   "name": "fulham vs arsenal",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-30T17:20:00Z",
+   "active": true,
+   "startedH": 0.37
+  },
+  {
+   "name": "six kings slam",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-30T17:10:00Z",
+   "active": true,
+   "startedH": 0.54
+  },
+  {
+   "name": "subsidio al empleo 2027",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-30T17:10:00Z",
+   "active": true,
+   "startedH": 0.54
+  },
+  {
+   "name": "rodrigo dourado",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-30T17:10:00Z",
+   "active": true,
+   "startedH": 0.54
+  },
+  {
+   "name": "hype fighting",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-30T16:50:00Z",
+   "active": true,
+   "startedH": 0.87
+  },
+  {
+   "name": "normas de tránsito",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-30T16:30:00Z",
+   "active": true,
+   "startedH": 1.2
+  },
+  {
+   "name": "america vs santos",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-30T16:30:00Z",
+   "active": true,
+   "startedH": 1.2
+  },
+  {
+   "name": "kevin feige",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-30T16:10:00Z",
+   "active": true,
+   "startedH": 1.54
+  },
+  {
+   "name": "salario minimo 2027",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2026-12-30T16:00:00Z",
+   "active": true,
+   "startedH": 1.7
+  },
   {
    "name": "aaron taylor-johnson",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-30T07:10:00Z",
-   "active": true,
-   "startedH": 2.26
+   "active": false,
+   "startedH": 10.54
   },
   {
    "name": "alerta meteorológica",
    "vol": "2K+",
    "inc": 0,
    "started": "2026-12-30T06:50:00Z",
-   "active": true,
-   "startedH": 2.59
+   "active": false,
+   "startedH": 10.87
   },
   {
    "name": "vinicius",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-30T06:30:00Z",
-   "active": true,
-   "startedH": 2.93
+   "active": false,
+   "startedH": 11.2
   },
   {
    "name": "rockstar games",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-30T06:20:00Z",
-   "active": true,
-   "startedH": 3.09
+   "active": false,
+   "startedH": 11.37
   },
   {
    "name": "estadísticas de jugadores de partidos de lakers contra houston rockets",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-30T05:50:00Z",
-   "active": true,
-   "startedH": 3.59
+   "active": false,
+   "startedH": 11.87
   },
   {
    "name": "alperen şengün",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-30T05:10:00Z",
-   "active": true,
-   "startedH": 4.26
+   "active": false,
+   "startedH": 12.54
   },
   {
    "name": "librería porrúa - justo sierra",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-30T05:00:00Z",
-   "active": true,
-   "startedH": 4.43
+   "active": false,
+   "startedH": 12.7
   },
   {
    "name": "blanca soto y fernando colunga",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-30T04:40:00Z",
-   "active": true,
-   "startedH": 4.76
+   "active": false,
+   "startedH": 13.04
   },
   {
    "name": "erupción volcán kilauea",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-30T04:00:00Z",
-   "active": true,
-   "startedH": 5.43
+   "active": false,
+   "startedH": 13.7
   },
   {
    "name": "claude anthropic",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-30T04:00:00Z",
-   "active": true,
-   "startedH": 5.43
+   "active": false,
+   "startedH": 13.7
   },
   {
    "name": "high potential",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-30T01:40:00Z",
    "active": false,
-   "startedH": 7.76
+   "startedH": 16.04
   },
   {
    "name": "diego simeone",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-30T01:40:00Z",
    "active": false,
-   "startedH": 7.76
+   "startedH": 16.04
   },
   {
    "name": "desmond bane",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-30T01:30:00Z",
    "active": false,
-   "startedH": 7.93
+   "startedH": 16.2
   },
   {
    "name": "partido amistoso",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-30T01:20:00Z",
    "active": false,
-   "startedH": 8.09
+   "startedH": 16.37
   },
   {
    "name": "kevin álvarez",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-30T01:20:00Z",
    "active": false,
-   "startedH": 8.09
-  },
-  {
-   "name": "club atlético de madrid",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-30T01:20:00Z",
-   "active": false,
-   "startedH": 8.09
-  },
-  {
-   "name": "kim jong-un",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-30T01:00:00Z",
-   "active": false,
-   "startedH": 8.43
-  },
-  {
-   "name": "acciones anthropic",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-30T01:00:00Z",
-   "active": false,
-   "startedH": 8.43
-  },
-  {
-   "name": "thunder - bucks",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-30T00:50:00Z",
-   "active": false,
-   "startedH": 8.59
-  },
-  {
-   "name": "paraguay",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-30T00:50:00Z",
-   "active": false,
-   "startedH": 8.59
-  },
-  {
-   "name": "primetime",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-29T20:40:00Z",
-   "active": false,
-   "startedH": 12.76
-  },
-  {
-   "name": "julian herranz cardenal",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-29T20:30:00Z",
-   "active": false,
-   "startedH": 12.93
-  },
-  {
-   "name": "charalampos kostoulas",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-29T20:30:00Z",
-   "active": false,
-   "startedH": 12.93
-  },
-  {
-   "name": "gerónimo rulli",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-29T20:20:00Z",
-   "active": false,
-   "startedH": 13.09
-  },
-  {
-   "name": "wolves",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-29T20:20:00Z",
-   "active": false,
-   "startedH": 13.09
+   "startedH": 16.37
   }
  ]
 }
