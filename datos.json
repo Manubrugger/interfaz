@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2026-12-31T15:21:20Z",
+ "fetchedAt": "2026-12-31T21:53:30Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "nuevo iphone",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-31T21:40:00Z",
+   "active": true,
+   "startedH": 0.23
+  },
+  {
+   "name": "diego simeone",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-31T21:20:00Z",
+   "active": true,
+   "startedH": 0.56
+  },
+  {
+   "name": "carolina jaramillo",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-31T21:00:00Z",
+   "active": true,
+   "startedH": 0.89
+  },
+  {
+   "name": "dea",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-31T21:00:00Z",
+   "active": true,
+   "startedH": 0.89
+  },
+  {
+   "name": "usc vs ole miss",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-31T20:50:00Z",
+   "active": true,
+   "startedH": 1.06
+  },
+  {
+   "name": "inapam",
+   "vol": "10K+",
+   "inc": 0,
+   "started": "2026-12-31T20:40:00Z",
+   "active": true,
+   "startedH": 1.23
+  },
+  {
+   "name": "endrick",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-31T20:40:00Z",
+   "active": true,
+   "startedH": 1.23
+  },
+  {
+   "name": "al-hilal saudi football club",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2026-12-31T20:30:00Z",
+   "active": true,
+   "startedH": 1.39
+  },
+  {
+   "name": "timberwolves - nuggets",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2026-12-31T20:20:00Z",
+   "active": true,
+   "startedH": 1.56
+  },
+  {
+   "name": "mercado de fichajes",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2026-12-31T20:10:00Z",
+   "active": true,
+   "startedH": 1.73
+  },
   {
    "name": "miguel díaz-canel",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-31T15:00:00Z",
-   "active": true,
-   "startedH": 0.36
+   "active": false,
+   "startedH": 6.89
   },
   {
    "name": "happy new year",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-31T14:50:00Z",
-   "active": true,
-   "startedH": 0.52
+   "active": false,
+   "startedH": 7.06
   },
   {
    "name": "al-kholood club - al-hazm",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-31T14:40:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 7.23
   },
   {
    "name": "golden state warriors contra houston rockets",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-31T14:40:00Z",
-   "active": true,
-   "startedH": 0.69
+   "active": false,
+   "startedH": 7.23
   },
   {
    "name": "schumacher",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-31T14:30:00Z",
-   "active": true,
-   "startedH": 0.86
+   "active": false,
+   "startedH": 7.39
   },
   {
    "name": "nueva zelanda",
    "vol": "200+",
    "inc": 0,
    "started": "2026-12-31T14:10:00Z",
-   "active": true,
-   "startedH": 1.19
+   "active": false,
+   "startedH": 7.73
   },
   {
    "name": "hoy no circula 31 de diciembre 2026",
    "vol": "100+",
    "inc": 0,
    "started": "2026-12-31T14:00:00Z",
-   "active": true,
-   "startedH": 1.36
+   "active": false,
+   "startedH": 7.89
   },
   {
    "name": "primera división de arabia saudita",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-31T13:30:00Z",
-   "active": true,
-   "startedH": 1.86
+   "active": false,
+   "startedH": 8.39
   },
   {
    "name": "al-ettifaq - al feiha",
    "vol": "1K+",
    "inc": 0,
    "started": "2026-12-31T13:10:00Z",
-   "active": true,
-   "startedH": 2.19
+   "active": false,
+   "startedH": 8.73
   },
   {
    "name": "donald trump",
    "vol": "500+",
    "inc": 0,
    "started": "2026-12-31T13:10:00Z",
-   "active": true,
-   "startedH": 2.19
+   "active": false,
+   "startedH": 8.73
   },
   {
    "name": "australian open",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-31T06:20:00Z",
    "active": false,
-   "startedH": 9.02
+   "startedH": 15.56
   },
   {
    "name": "melbourne city",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-31T06:20:00Z",
    "active": false,
-   "startedH": 9.02
+   "startedH": 15.56
   },
   {
    "name": "new year's eve",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-31T06:10:00Z",
    "active": false,
-   "startedH": 9.19
+   "startedH": 15.73
   },
   {
    "name": "ali avila",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-31T06:00:00Z",
    "active": false,
-   "startedH": 9.36
+   "startedH": 15.89
   },
   {
    "name": "rusia",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-31T05:40:00Z",
    "active": false,
-   "startedH": 9.69
-  },
-  {
-   "name": "charles bassey",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-31T05:30:00Z",
-   "active": false,
-   "startedH": 9.86
-  },
-  {
-   "name": "liga mexicana del pacífico",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-31T05:20:00Z",
-   "active": false,
-   "startedH": 10.02
-  },
-  {
-   "name": "peter walker",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-31T04:40:00Z",
-   "active": false,
-   "startedH": 10.69
-  },
-  {
-   "name": "lmp",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-31T04:40:00Z",
-   "active": false,
-   "startedH": 10.69
-  },
-  {
-   "name": "zendaya",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-31T04:40:00Z",
-   "active": false,
-   "startedH": 10.69
-  },
-  {
-   "name": "ricardo salinas pliego",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-30T23:30:00Z",
-   "active": false,
-   "startedH": 15.86
-  },
-  {
-   "name": "cubanos",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-30T23:30:00Z",
-   "active": false,
-   "startedH": 15.86
-  },
-  {
-   "name": "pistons - pelicans",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-30T23:20:00Z",
-   "active": false,
-   "startedH": 16.02
-  },
-  {
-   "name": "31 de diciembre",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-30T23:10:00Z",
-   "active": false,
-   "startedH": 16.19
-  },
-  {
-   "name": "penn state vs kentucky",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-30T23:00:00Z",
-   "active": false,
-   "startedH": 16.36
+   "startedH": 16.23
   }
  ]
 }
