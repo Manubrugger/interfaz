@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2027-01-01T02:47:05Z",
+ "fetchedAt": "2027-01-01T11:14:22Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "e",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2027-01-01T09:40:00Z",
+   "active": true,
+   "startedH": 1.57
+  },
+  {
+   "name": "ws wanderers - macarthur football club",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-01T08:10:00Z",
+   "active": true,
+   "startedH": 3.07
+  },
+  {
+   "name": "poker",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-01T07:10:00Z",
+   "active": true,
+   "startedH": 4.07
+  },
+  {
+   "name": "2028",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2027-01-01T07:00:00Z",
+   "active": true,
+   "startedH": 4.24
+  },
+  {
+   "name": "gemini google",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2027-01-01T07:00:00Z",
+   "active": true,
+   "startedH": 4.24
+  },
+  {
+   "name": "people",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-01T06:50:00Z",
+   "active": true,
+   "startedH": 4.41
+  },
+  {
+   "name": "andrea legarreta",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-01T06:20:00Z",
+   "active": true,
+   "startedH": 4.91
+  },
+  {
+   "name": "hoy",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-01T06:20:00Z",
+   "active": true,
+   "startedH": 4.91
+  },
+  {
+   "name": "new year's day",
+   "vol": "5K+",
+   "inc": 0,
+   "started": "2027-01-01T06:10:00Z",
+   "active": true,
+   "startedH": 5.07
+  },
+  {
+   "name": "dia",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2027-01-01T06:10:00Z",
+   "active": true,
+   "startedH": 5.07
+  },
   {
    "name": "donald trump cuba",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-01T02:40:00Z",
-   "active": true,
-   "startedH": 0.12
+   "active": false,
+   "startedH": 8.57
   },
   {
    "name": "lucero",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-01T02:40:00Z",
-   "active": true,
-   "startedH": 0.12
+   "active": false,
+   "startedH": 8.57
   },
   {
    "name": "pacôme dadiet",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-01T02:30:00Z",
-   "active": true,
-   "startedH": 0.28
+   "active": false,
+   "startedH": 8.74
   },
   {
    "name": "horario walmart 31 de diciembre",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-01T02:30:00Z",
-   "active": true,
-   "startedH": 0.28
+   "active": false,
+   "startedH": 8.74
   },
   {
    "name": "california",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-01T02:30:00Z",
-   "active": true,
-   "startedH": 0.28
+   "active": false,
+   "startedH": 8.74
   },
   {
    "name": "jalen green",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-01T02:20:00Z",
-   "active": true,
-   "startedH": 0.45
+   "active": false,
+   "startedH": 8.91
   },
   {
    "name": "justice hill",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-01T02:20:00Z",
-   "active": true,
-   "startedH": 0.45
+   "active": false,
+   "startedH": 8.91
   },
   {
    "name": "giannis antetokounmpo",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-01T02:20:00Z",
-   "active": true,
-   "startedH": 0.45
+   "active": false,
+   "startedH": 8.91
   },
   {
    "name": "shai gilgeous-alexander",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-01T02:20:00Z",
-   "active": true,
-   "startedH": 0.45
+   "active": false,
+   "startedH": 8.91
   },
   {
    "name": "cuetes",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-01T02:10:00Z",
-   "active": true,
-   "startedH": 0.62
+   "active": false,
+   "startedH": 9.07
   },
   {
    "name": "nuevo iphone",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2026-12-31T21:40:00Z",
    "active": false,
-   "startedH": 5.12
+   "startedH": 13.57
   },
   {
    "name": "diego simeone",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2026-12-31T21:20:00Z",
    "active": false,
-   "startedH": 5.45
+   "startedH": 13.91
   },
   {
    "name": "carolina jaramillo",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2026-12-31T21:00:00Z",
    "active": false,
-   "startedH": 5.78
+   "startedH": 14.24
   },
   {
    "name": "dea",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2026-12-31T21:00:00Z",
    "active": false,
-   "startedH": 5.78
+   "startedH": 14.24
   },
   {
    "name": "usc vs ole miss",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2026-12-31T20:50:00Z",
    "active": false,
-   "startedH": 5.95
-  },
-  {
-   "name": "inapam",
-   "vol": "10K+",
-   "inc": 0,
-   "started": "2026-12-31T20:40:00Z",
-   "active": false,
-   "startedH": 6.12
-  },
-  {
-   "name": "endrick",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-31T20:40:00Z",
-   "active": false,
-   "startedH": 6.12
-  },
-  {
-   "name": "al-hilal saudi football club",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-31T20:30:00Z",
-   "active": false,
-   "startedH": 6.28
-  },
-  {
-   "name": "timberwolves - nuggets",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2026-12-31T20:20:00Z",
-   "active": false,
-   "startedH": 6.45
-  },
-  {
-   "name": "mercado de fichajes",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-31T20:10:00Z",
-   "active": false,
-   "startedH": 6.62
-  },
-  {
-   "name": "miguel díaz-canel",
-   "vol": "1K+",
-   "inc": 0,
-   "started": "2026-12-31T15:00:00Z",
-   "active": false,
-   "startedH": 11.78
-  },
-  {
-   "name": "happy new year",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-31T14:50:00Z",
-   "active": false,
-   "startedH": 11.95
-  },
-  {
-   "name": "al-kholood club - al-hazm",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2026-12-31T14:40:00Z",
-   "active": false,
-   "startedH": 12.12
-  },
-  {
-   "name": "golden state warriors contra houston rockets",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2026-12-31T14:40:00Z",
-   "active": false,
-   "startedH": 12.12
-  },
-  {
-   "name": "schumacher",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2026-12-31T14:30:00Z",
-   "active": false,
-   "startedH": 12.28
+   "startedH": 14.41
   }
  ]
 }
