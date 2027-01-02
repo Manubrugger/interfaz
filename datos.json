@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2027-01-02T00:46:18Z",
+ "fetchedAt": "2027-01-02T07:47:49Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "jessica alba",
+   "vol": "100+",
+   "inc": 0,
+   "started": "2027-01-02T06:50:00Z",
+   "active": true,
+   "startedH": 0.96
+  },
+  {
+   "name": "aramco",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-02T06:40:00Z",
+   "active": true,
+   "startedH": 1.13
+  },
+  {
+   "name": "brighton vs manchester united",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-02T05:50:00Z",
+   "active": true,
+   "startedH": 1.96
+  },
+  {
+   "name": "ricky martin",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2027-01-02T04:10:00Z",
+   "active": true,
+   "startedH": 3.63
+  },
+  {
+   "name": "wellington phoenix - newcastle jets",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2027-01-02T04:10:00Z",
+   "active": true,
+   "startedH": 3.63
+  },
+  {
+   "name": "dubai",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2027-01-02T03:50:00Z",
+   "active": true,
+   "startedH": 3.96
+  },
+  {
+   "name": "h&m",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2027-01-02T03:30:00Z",
+   "active": true,
+   "startedH": 4.3
+  },
+  {
+   "name": "cubanos",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2027-01-02T03:20:00Z",
+   "active": true,
+   "startedH": 4.46
+  },
+  {
+   "name": "marcus sasser",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-02T03:10:00Z",
+   "active": true,
+   "startedH": 4.63
+  },
+  {
+   "name": "claude anthropic",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2027-01-02T02:20:00Z",
+   "active": true,
+   "startedH": 5.46
+  },
   {
    "name": "erik lira",
    "vol": "500+",
    "inc": 0,
    "started": "2027-01-02T00:30:00Z",
-   "active": true,
-   "startedH": 0.27
+   "active": false,
+   "startedH": 7.3
   },
   {
    "name": "raptors - clippers",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-02T00:20:00Z",
-   "active": true,
-   "startedH": 0.44
+   "active": false,
+   "startedH": 7.46
   },
   {
    "name": "pistons - magic",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-02T00:20:00Z",
-   "active": true,
-   "startedH": 0.44
+   "active": false,
+   "startedH": 7.46
   },
   {
    "name": "bucks - 76ers",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-02T00:20:00Z",
-   "active": true,
-   "startedH": 0.44
+   "active": false,
+   "startedH": 7.46
   },
   {
    "name": "aj dybantsa",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-02T00:00:00Z",
-   "active": true,
-   "startedH": 0.77
+   "active": false,
+   "startedH": 7.8
   },
   {
    "name": "estadísticas de jugadores de partidos de washington wizards contra spurs",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-01T23:30:00Z",
-   "active": true,
-   "startedH": 1.27
+   "active": false,
+   "startedH": 8.3
   },
   {
    "name": "bill gates",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-01T23:30:00Z",
-   "active": true,
-   "startedH": 1.27
+   "active": false,
+   "startedH": 8.3
   },
   {
    "name": "trae young",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-01T23:20:00Z",
-   "active": true,
-   "startedH": 1.44
+   "active": false,
+   "startedH": 8.46
   },
   {
    "name": "iran",
    "vol": "2K+",
    "inc": 0,
    "started": "2027-01-01T23:10:00Z",
-   "active": true,
-   "startedH": 1.61
+   "active": false,
+   "startedH": 8.63
   },
   {
    "name": "lionel messi",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-01T23:10:00Z",
-   "active": true,
-   "startedH": 1.61
+   "active": false,
+   "startedH": 8.63
   },
   {
    "name": "hull city vs. leeds",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2027-01-01T18:40:00Z",
    "active": false,
-   "startedH": 6.11
+   "startedH": 13.13
   },
   {
    "name": "crysencio summerville",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2027-01-01T18:30:00Z",
    "active": false,
-   "startedH": 6.27
+   "startedH": 13.3
   },
   {
    "name": "burnley - sheffield united",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2027-01-01T17:50:00Z",
    "active": false,
-   "startedH": 6.94
+   "startedH": 13.96
   },
   {
    "name": "yassine bounou",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2027-01-01T17:40:00Z",
    "active": false,
-   "startedH": 7.11
+   "startedH": 14.13
   },
   {
    "name": "posiciones de bristol city contra west ham",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2027-01-01T17:30:00Z",
    "active": false,
-   "startedH": 7.27
-  },
-  {
-   "name": "ncaaf",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2027-01-01T17:30:00Z",
-   "active": false,
-   "startedH": 7.27
-  },
-  {
-   "name": "rose bowl 2027",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T17:20:00Z",
-   "active": false,
-   "startedH": 7.44
-  },
-  {
-   "name": "ollie watkins",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T17:10:00Z",
-   "active": false,
-   "startedH": 7.61
-  },
-  {
-   "name": "al nassr",
-   "vol": "5K+",
-   "inc": 0,
-   "started": "2027-01-01T17:00:00Z",
-   "active": false,
-   "startedH": 7.77
-  },
-  {
-   "name": "gabriel martinelli",
-   "vol": "500+",
-   "inc": 0,
-   "started": "2027-01-01T17:00:00Z",
-   "active": false,
-   "startedH": 7.77
-  },
-  {
-   "name": "e",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2027-01-01T09:40:00Z",
-   "active": false,
-   "startedH": 15.11
-  },
-  {
-   "name": "ws wanderers - macarthur football club",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T08:10:00Z",
-   "active": false,
-   "startedH": 16.61
-  },
-  {
-   "name": "poker",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T07:10:00Z",
-   "active": false,
-   "startedH": 17.61
-  },
-  {
-   "name": "2028",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2027-01-01T07:00:00Z",
-   "active": false,
-   "startedH": 17.77
-  },
-  {
-   "name": "gemini google",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2027-01-01T07:00:00Z",
-   "active": false,
-   "startedH": 17.77
+   "startedH": 14.3
   }
  ]
 }
