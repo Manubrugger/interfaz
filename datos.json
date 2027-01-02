@@ -1,86 +1,166 @@
 {
- "fetchedAt": "2027-01-02T07:47:49Z",
+ "fetchedAt": "2027-01-02T15:24:31Z",
  "source": "https://trends.google.com/trending/rss?geo=MX",
  "items": [
+  {
+   "name": "al qadisiya",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-02T14:40:00Z",
+   "active": true,
+   "startedH": 0.74
+  },
+  {
+   "name": "levante - valencia c. f.",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2027-01-02T14:30:00Z",
+   "active": true,
+   "startedH": 0.91
+  },
+  {
+   "name": "brentford - crystal palace",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2027-01-02T14:30:00Z",
+   "active": true,
+   "startedH": 0.91
+  },
+  {
+   "name": "sunderland afc - hull city",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2027-01-02T14:30:00Z",
+   "active": true,
+   "startedH": 0.91
+  },
+  {
+   "name": "arsenal - ipswich",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2027-01-02T14:20:00Z",
+   "active": true,
+   "startedH": 1.08
+  },
+  {
+   "name": "liverpool - coventry city",
+   "vol": "2K+",
+   "inc": 0,
+   "started": "2027-01-02T14:20:00Z",
+   "active": true,
+   "startedH": 1.08
+  },
+  {
+   "name": "nottingham forest - fulham",
+   "vol": "1K+",
+   "inc": 0,
+   "started": "2027-01-02T14:20:00Z",
+   "active": true,
+   "startedH": 1.08
+  },
+  {
+   "name": "torino - venezia",
+   "vol": "500+",
+   "inc": 0,
+   "started": "2027-01-02T14:20:00Z",
+   "active": true,
+   "startedH": 1.08
+  },
+  {
+   "name": "fiorentina - lazio",
+   "vol": "5K+",
+   "inc": 0,
+   "started": "2027-01-02T13:50:00Z",
+   "active": true,
+   "startedH": 1.58
+  },
+  {
+   "name": "ben stiller",
+   "vol": "200+",
+   "inc": 0,
+   "started": "2027-01-02T13:50:00Z",
+   "active": true,
+   "startedH": 1.58
+  },
   {
    "name": "jessica alba",
    "vol": "100+",
    "inc": 0,
    "started": "2027-01-02T06:50:00Z",
-   "active": true,
-   "startedH": 0.96
+   "active": false,
+   "startedH": 8.58
   },
   {
    "name": "aramco",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-02T06:40:00Z",
-   "active": true,
-   "startedH": 1.13
+   "active": false,
+   "startedH": 8.74
   },
   {
    "name": "brighton vs manchester united",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-02T05:50:00Z",
-   "active": true,
-   "startedH": 1.96
+   "active": false,
+   "startedH": 9.58
   },
   {
    "name": "ricky martin",
    "vol": "1K+",
    "inc": 0,
    "started": "2027-01-02T04:10:00Z",
-   "active": true,
-   "startedH": 3.63
+   "active": false,
+   "startedH": 11.24
   },
   {
    "name": "wellington phoenix - newcastle jets",
    "vol": "1K+",
    "inc": 0,
    "started": "2027-01-02T04:10:00Z",
-   "active": true,
-   "startedH": 3.63
+   "active": false,
+   "startedH": 11.24
   },
   {
    "name": "dubai",
    "vol": "1K+",
    "inc": 0,
    "started": "2027-01-02T03:50:00Z",
-   "active": true,
-   "startedH": 3.96
+   "active": false,
+   "startedH": 11.58
   },
   {
    "name": "h&m",
    "vol": "1K+",
    "inc": 0,
    "started": "2027-01-02T03:30:00Z",
-   "active": true,
-   "startedH": 4.3
+   "active": false,
+   "startedH": 11.91
   },
   {
    "name": "cubanos",
    "vol": "500+",
    "inc": 0,
    "started": "2027-01-02T03:20:00Z",
-   "active": true,
-   "startedH": 4.46
+   "active": false,
+   "startedH": 12.08
   },
   {
    "name": "marcus sasser",
    "vol": "200+",
    "inc": 0,
    "started": "2027-01-02T03:10:00Z",
-   "active": true,
-   "startedH": 4.63
+   "active": false,
+   "startedH": 12.24
   },
   {
    "name": "claude anthropic",
    "vol": "1K+",
    "inc": 0,
    "started": "2027-01-02T02:20:00Z",
-   "active": true,
-   "startedH": 5.46
+   "active": false,
+   "startedH": 13.08
   },
   {
    "name": "erik lira",
@@ -88,7 +168,7 @@
    "inc": 0,
    "started": "2027-01-02T00:30:00Z",
    "active": false,
-   "startedH": 7.3
+   "startedH": 14.91
   },
   {
    "name": "raptors - clippers",
@@ -96,7 +176,7 @@
    "inc": 0,
    "started": "2027-01-02T00:20:00Z",
    "active": false,
-   "startedH": 7.46
+   "startedH": 15.08
   },
   {
    "name": "pistons - magic",
@@ -104,7 +184,7 @@
    "inc": 0,
    "started": "2027-01-02T00:20:00Z",
    "active": false,
-   "startedH": 7.46
+   "startedH": 15.08
   },
   {
    "name": "bucks - 76ers",
@@ -112,7 +192,7 @@
    "inc": 0,
    "started": "2027-01-02T00:20:00Z",
    "active": false,
-   "startedH": 7.46
+   "startedH": 15.08
   },
   {
    "name": "aj dybantsa",
@@ -120,87 +200,7 @@
    "inc": 0,
    "started": "2027-01-02T00:00:00Z",
    "active": false,
-   "startedH": 7.8
-  },
-  {
-   "name": "estadísticas de jugadores de partidos de washington wizards contra spurs",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T23:30:00Z",
-   "active": false,
-   "startedH": 8.3
-  },
-  {
-   "name": "bill gates",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2027-01-01T23:30:00Z",
-   "active": false,
-   "startedH": 8.3
-  },
-  {
-   "name": "trae young",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T23:20:00Z",
-   "active": false,
-   "startedH": 8.46
-  },
-  {
-   "name": "iran",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2027-01-01T23:10:00Z",
-   "active": false,
-   "startedH": 8.63
-  },
-  {
-   "name": "lionel messi",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T23:10:00Z",
-   "active": false,
-   "startedH": 8.63
-  },
-  {
-   "name": "hull city vs. leeds",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2027-01-01T18:40:00Z",
-   "active": false,
-   "startedH": 13.13
-  },
-  {
-   "name": "crysencio summerville",
-   "vol": "100+",
-   "inc": 0,
-   "started": "2027-01-01T18:30:00Z",
-   "active": false,
-   "startedH": 13.3
-  },
-  {
-   "name": "burnley - sheffield united",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T17:50:00Z",
-   "active": false,
-   "startedH": 13.96
-  },
-  {
-   "name": "yassine bounou",
-   "vol": "200+",
-   "inc": 0,
-   "started": "2027-01-01T17:40:00Z",
-   "active": false,
-   "startedH": 14.13
-  },
-  {
-   "name": "posiciones de bristol city contra west ham",
-   "vol": "2K+",
-   "inc": 0,
-   "started": "2027-01-01T17:30:00Z",
-   "active": false,
-   "startedH": 14.3
+   "startedH": 15.41
   }
  ]
 }
